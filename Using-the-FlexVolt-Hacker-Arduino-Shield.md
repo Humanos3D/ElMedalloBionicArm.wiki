@@ -1,6 +1,7 @@
 ## Introduction
 
-What it does, etc.  Why we want to use it. Mention Brendan.  Point to website.
+The [FlexVolt EMG System](https://www.flexvoltbiosensor.com) is a low-cost device that records and visualizes (via a Chrome plugin) sticker-based EMG signals. It is potentially very useful for baselining myoelectric signals, performing sensor proof of concept, etc. It also has the advantage that @bryn-davis knows the engineer/owner at FlexVolt.  We have had several of the [Arduino-based "hacker" boards](https://www.flexvoltbiosensor.com/hardware) donated - this model is well suited to our R&D needs, as you can get direct access to the signals and use them to control other hardware components using an Arduino board.
+
 
 ## Physical Hardware Setup
 
@@ -21,4 +22,3 @@ Provides convenient amplifier and software.  Not necessarily representative - us
 ## Use as a Baseline Muscle Evaluation Tool
 
 Why this is a good choice (sticker electrodes are a gold standard).  Refer to TBD protocol.
-
