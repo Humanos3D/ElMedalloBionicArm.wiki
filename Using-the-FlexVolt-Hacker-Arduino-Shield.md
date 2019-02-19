@@ -12,22 +12,24 @@ To get started you need the following hardware
 1. FlexVolt leads (note that they come in both three- and two-clip versions; you'll need at least one 3-clip).
 1. Sticker electrodes
 
-To take basic measurements follow these steps.
+## Software Setup
 
-1. Attach the shield to the Arduino
-1. Prepare your computer and the Arduino (see the **Software** section below)
-1. Attach three sticker electrodes - two along the muscle you want to measure and one at a reference location (on top of a near-surface bone is a good candidate, although anywhere somewhat removed from the measurement seems to work OK).
-1. Take a 3-clip lead and attach it to the desired channel input on the FlexVolt Hacker.  Then clip the white clip to the reference electrode, and the red and black to the other two (in either order is fine).
-1. Use the Chrome app (see below) to view and record data.
-1. If desired, use the `read_flexvolt` function in [this file](https://github.com/enable-medellin/robotic-arm/blob/master/emg/flex_volt/python/flexvolt_tools.py) to pull data into Python for more detailed analysis.
+There are two fairly straightforward steps to getting the FlexVolt Hacker setup.
 
-## Software
-
-Point to Arduino code in the repository.  Chrome plugin.  Recording data.
+1. Connect the Arduino board and install the FlexVolt driver using the Arduino IDE. The driver is kept [in our repository](https://github.com/enable-medellin/robotic-arm/blob/master/emg/flex_volt/arduino/FlexVolt_Hacker_release_V1_3/FlexVolt_Hacker_release_V1_3.ino).
+2. Install the [Chrome plugin](https://chrome.google.com/webstore/detail/flexvolt-viewer/oggkjipknfjppalhffdjjmbedlleamii) on your Chrome browser. You can read and manipulate the data on the Arduino, but this is a very convenient way of visualizing and recording signals (including the raw data).
 
 ## Taking Measurements
 
-Color coding for the leads.  Reference electrode.  Shared reference between channels.
+To take basic measurements follow these steps.
+
+1. Attach the shield to the Arduino
+1. Prepare your computer and the Arduino (see the **Software** section above)
+1. Attach three sticker electrodes - two along the muscle you want to measure and one at a reference location (on top of a near-surface bone is a good candidate, although anywhere somewhat removed from the measurement seems to work OK).
+1. Take a 3-clip lead and attach it to the desired channel input on the FlexVolt Hacker.  Then clip the white clip to the reference electrode, and the red and black to the other two (in either order is fine).
+1. You can take up to four channels simultaneously.  If desired add additional sets of electrodes in suitable locations and connect to the FlexVolt Hacker.  Note that the reference signals are physically connected on the Arduino shield, so it's not necessary to add additional reference electrodes if you'd prefer not to.  Just add pairs of electrodes at the measurement location(s) and use 2-clip leads to connect.  
+1. Use the Chrome app (see above) to view and record data.
+1. If desired, use the `read_flexvolt` function in [this file](https://github.com/enable-medellin/robotic-arm/blob/master/emg/flex_volt/python/flexvolt_tools.py) to pull data into Python for more detailed analysis.
 
 ## Use With Other Sensors
 
@@ -35,4 +37,4 @@ Provides convenient amplifier and software.  Not necessarily representative - us
 
 ## Use as a Baseline Muscle Evaluation Tool
 
-Why this is a good choice (sticker electrodes are a gold standard).  Refer to TBD protocol.
+Gel-based sticker electrodes are a gold-standard for signal strength and quality, and so the FlexVolt potentially serves as a good system for experimentation and baselining. For example, we use it in our [patient evaluation](https://github.com/enable-medellin/robotic-arm/wiki/Patient-Sensor-Evaluation).
