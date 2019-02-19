@@ -33,7 +33,8 @@ To take basic measurements follow these steps.
 
 ## Use With Other Sensors
 
-Provides convenient amplifier and software.  Not necessarily representative - use as qualitative only.
+The FlexVolt electronics are primarily signal conditioning (differential amplification, etc.).  As a result we can try using it with other EMG sensors.  For example, the OYMotion 3-electrode board can be (at least qualitatively) read, with the FlexVolt used to replace the OYMotion amplifier board.  Very reasonable signals can be read by clipping a FlexVolt lead on to the OYMotion audio jack.  For example, try hooking up a standard 3 wet-electrode system to channel 1, and then using a two-lead clip to hook the OYMotion sensor into channel 2 (you'll only be using 2 of the 3 electrodes but that doesn't seem to matter much).  In the Chrome app you'll see highly correlated signals if the electrodes are close together.  Note however that the OYMotion sensor is sharing the reference electrode and so gives a cleaner signal than it might otherwise.
+
 
 ## Use as a Baseline Muscle Evaluation Tool
 
