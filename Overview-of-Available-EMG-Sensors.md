@@ -12,9 +12,9 @@ This is widely used for robotic hands we’ve looked at (e.g., [Limbitless](http
 
 This is a dry electrode sensor that comes with signal conditioning electronics.  In theory, these could be mounted in the cuff at patient-specific locations (depending on anatomy and remaining muscle function) and be a fairly seamless interface.  The patient preparation shouldn’t go any further than cleaning the contact site (and shaving, if necessary).  The main question will be whether we can get a reliable signal.  We can use sticker-based sensors as a baseline.  The OYMotion sensor uses three electrodes to generate a single EMG signal.  Signal conditioning is done on a small, arduino-compatible breakout board.
 
-### Local Dry EMG
+### [Protesis Avanzadas](https://www.protesisavanzadas.co) EMG Sensor
 
-A local prosthetic company has provided some of their custom sensors.  At first glance the principle seems to be the same as the OYMotion device - 3 dry electrodes of similar size and layout are used.  A difference is that the conditioning electronics seems to be colocated with the electrodes.  Three output pins are provided (GND, PWR and Signal?) but this is largely a black box to us at this point.  It’s probably worth opening one up and seeing what’s inside.  This sensor and the OYMotion seem to be in direct competition - we may want to characterize cost and performance quantitatively.
+Protesis Avanzadas is located in Medellin and has provided some of their custom sensors.  At first glance the principle seems to be the same as the OYMotion device - 3 dry electrodes of similar size and layout are used.  A difference is that the conditioning electronics seems to be colocated with the electrodes.  Three pins are used by the sensor module (GND, PWR and Signal).  This sensor and the OYMotion seem to be in direct competition - we will want to characterize cost and performance quantitatively.
 
 ### [Myo Armband](https://support.getmyo.com/hc/en-us/articles/203398347-Getting-started-with-your-Myo-armband)
 
