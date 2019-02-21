@@ -6,6 +6,12 @@ Jorge from Protesis Avanzadas has loaned us a few of their EMG sensors to try ou
 
 **Electrode (Front) Side of Sensor**
 
+<img src="https://raw.githubusercontent.com/wiki/enable-medellin/robotic-arm/images/pa-emg-front.jpg" width="300">
+
+**Back Side of Sensor**
+
+<img src="https://raw.githubusercontent.com/wiki/enable-medellin/robotic-arm/images/pa-emg-back.jpg" width="300">
+
 Photo of outside and both sides of board.  Describe rationale for figuring out pins.
 
 ## Functionality so far
