@@ -19,3 +19,40 @@ Protesis Avanzadas is located in Medellin and has provided some of their custom 
 ### [Myo Armband](https://support.getmyo.com/hc/en-us/articles/203398347-Getting-started-with-your-Myo-armband)
 
 An array of dry electrode sensor used for gesture control.  There are 8 signals provided, with each requiring 3 dry electrodes.  This was used in the [MyPo robotic arm project](https://www.thingiverse.com/thing:2409406) but has been recently discontinued.  Price would have likely been prohibitive anyway.
+
+
+## Comparison
+
+### Pros
+
+**Sticker Electrode (e.g., Myoware, FlexVolt)**
+- Likely best signal quality due to good skin conduction
+
+**Protesis Avanzadas**
+- Local manufacturer will be available for discussions, feedback, etc.
+
+**OYMotion**
+- Commercial product available off the shelf
+- Potential to wire pads together across sensor boards to create a distributed reference signal
+
+**Myo**
+- Commercial off-the-shelf product with wide range of gestures
+- Open source API (although there have been complaints it's not open enough).
+
+### Cons
+
+**Protesis Avanzadas**
+- Single source sensors - subject to risk of P.A. closing or becoming unwilling to cooperate
+
+**OYMotion**
+- Single source sensors - subject to risk of being discontinued.
+
+**Myo**
+- Prohibitively expensive ($300+)
+- Discontinued
+
+**Sticker Electrode (e.g., Myoware, FlexVolt)**
+- Disposable electrodes are likely cost prohibitive
+- Need to replace and/or reconnect stickers every time arm is worn
+- High probability that adhesives will result in a skin sensitivity over long term use
+
