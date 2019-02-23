@@ -17,8 +17,8 @@ The three pins are for power (+5V on center pin, GND on pin furthest from the ga
 
 We have also looked inside the sensor and confirmed what you'd expect.  I.e., the pin furthest from the adjustment screw is connected to what appears to be a ground plane, the center pin connects to many components (consistent with powering them), and the pin closest to the screw connects to two components (generally consistent with an amplifier output).
 
-<img src="https://raw.githubusercontent.com/wiki/enable-medellin/robotic-arm/images/pa-emg-open1.jpg" width="300">
-<img src="https://raw.githubusercontent.com/wiki/enable-medellin/robotic-arm/images/pa-emg-open2.jpg" width="300">
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/pa-emg-open1.jpg" width="300">
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/pa-emg-open2.jpg" width="300">
 
 Note that the IC chip names have been removed (I presume to stop us reverse engineering the electronics).
 
@@ -29,11 +29,11 @@ I have powered the sensor using the 5V output from an Arduino board.  The LEDs d
 
 An Arduino can be used to easily power and read the device (see below and [this sketch](https://github.com/enable-medellin/robotic-arm/blob/master/emg/protesis_avanzada/arduino/ReadAnalogVoltage/ReadAnalogVoltage.ino)).  Note that the Arduino Uno shown has a FlexVolt Hacker shield attached, but I've used pins that are just pass throughs (i.e., not modified by the FlexVolt).
 
-<img src="https://raw.githubusercontent.com/wiki/enable-medellin/robotic-arm/images/pa-emg-arduino.jpg" width="600">
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images//pa-emg-arduino.jpg" width="600">
 
 Here I'm using the GND and 5V power provided by the Arduino, and reading the output through the A5 pin (this FlexVolt shield only outputs on A0-A3).  The data can be visualized using the Arduino IDE's Serial Plotter.  In simple testing at my forearm I see a resting voltage very close to zero (and not too noisy) and signal jumping up over 1V (see screenshot below).
 
-<img src="https://raw.githubusercontent.com/wiki/enable-medellin/robotic-arm/images/pa-emg-screenshot.png" width="800">
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/pa-emg-screenshot.png" width="800">
 
 ## Other Points From Jorge
 
