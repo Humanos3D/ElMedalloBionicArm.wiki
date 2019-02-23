@@ -8,8 +8,8 @@ The sensors and electronics are housed in a nice little printed case, as shown b
 
 **Protesis Avanzadas Sensor - Front (Left) and Back (Right)**
 
-<img src="https://raw.githubusercontent.com/wiki/enable-medellin/robotic-arm/images/pa-emg-front.jpg" width="300">
-<img src="https://raw.githubusercontent.com/wiki/enable-medellin/robotic-arm/images/pa-emg-back.jpg" width="300">
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/pa-emg-front.jpg" width="300">
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/pa-emg-back.jpg" width="300">
 
 The front side of the sensor includes three dry electrodes, while the back has a screw to adjust the gain of the differential amplifier, and three LEDs to give an easy visualization of the signal.
 
