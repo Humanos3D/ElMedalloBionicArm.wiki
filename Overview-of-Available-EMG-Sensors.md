@@ -14,7 +14,7 @@ This is a dry electrode sensor that comes with signal conditioning electronics. 
 
 ### [Protesis Avanzadas](https://www.protesisavanzadas.co) EMG Sensor
 
-Protesis Avanzadas is located in Medellin and has provided some of their custom sensors.  At first glance the principle seems to be the same as the OYMotion device - 3 dry electrodes of similar size and layout are used.  A difference is that the conditioning electronics seems to be colocated with the electrodes.  Three pins are used by the sensor module (GND, PWR and Signal).  This sensor and the OYMotion seem to be in direct competition - we will want to characterize cost and performance quantitatively.
+Protesis Avanzadas is located in Medellin and has provided some of their custom sensors.  At first glance the principle seems to be the same as the OYMotion device - 3 dry electrodes of similar size and layout are used.  A difference is that the conditioning electronics are colocated with the electrodes.  Three pins are used by the sensor module (GND, PWR and Signal).  This sensor and the OYMotion seem to be in direct competition - we will want to characterize cost and performance quantitatively.
 
 ### [Myo Armband](https://support.getmyo.com/hc/en-us/articles/203398347-Getting-started-with-your-Myo-armband)
 
@@ -25,15 +25,22 @@ An array of dry electrode sensor used for gesture control.  There are 8 signals 
 
 ### Pros
 
-**Sticker Electrode (e.g., Myoware, FlexVolt)**
-- Likely best signal quality due to good skin conduction
-
 **Protesis Avanzadas**
 - Local manufacturer will be available for discussions, feedback, etc.
+- All electronics are packaged together giving a nice single module and (presumably) minimal noise from the electrode-to-amplifier wiring
+- Adjustable amplifier gain must/can be tuned to each patient (also arguably a con)
+- Signal conditioning (filtering, rectification, etc.) seems to be carried out electronically, meaning we don't need to implement this on our controller.
 
 **OYMotion**
 - Commercial product available off the shelf
 - Potential to wire pads together across sensor boards to create a distributed reference signal
+- Very compact electrodes
+- Separate amplifier can be placed where it's convenient (c.f., Protesis Avanzadas sensor where we have a comparatively large module to place at the muscle.)
+- Ability to customize signal conditioning in software.
+- Off-the-shelf component means we may have luck posting questions/problems to online forums
+
+**Sticker Electrode (e.g., Myoware, FlexVolt)**
+- Likely best signal quality due to good skin conduction
 
 **Myo**
 - Commercial off-the-shelf product with wide range of gestures
@@ -42,10 +49,17 @@ An array of dry electrode sensor used for gesture control.  There are 8 signals 
 ### Cons
 
 **Protesis Avanzadas**
-- Single source sensors - subject to risk of P.A. closing or becoming unwilling to cooperate
+- Single source sensors - subject to risk of Protesis Avanzadas closing or becoming unwilling to cooperate.
+- Colocated amplifier results in a comparatively large package, which may be more difficult to place/integrate in the arm.
+- Adjustable amplifier gain must/can be tuned to each patient (also arguably a pro)
+- No ability to adjust signal conditioning (filtering, rectification, etc.) as it is performed on board.
+- Subject to dry electrode concerns regarding sweat, variable skin resistance, etc.
 
 **OYMotion**
 - Single source sensors - subject to risk of being discontinued.
+- Separate amplifier requires wiring to the electrodes, which may introduce noise (unit ships with a fairly long phono-connected cable).
+- Requires signal conditioning (filtering, etc.) to be implemented in software.
+- Subject to dry electrode concerns regarding sweat, variable skin resistance, etc.
 
 **Myo**
 - Prohibitively expensive ($300+)
@@ -55,4 +69,3 @@ An array of dry electrode sensor used for gesture control.  There are 8 signals 
 - Disposable electrodes are likely cost prohibitive
 - Need to replace and/or reconnect stickers every time arm is worn
 - High probability that adhesives will result in a skin sensitivity over long term use
-
