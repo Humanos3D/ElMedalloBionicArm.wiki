@@ -30,6 +30,8 @@ An array of dry electrode sensor used for gesture control.  There are 8 signals 
 - All electronics are packaged together giving a nice single module and (presumably) minimal noise from the electrode-to-amplifier wiring
 - Adjustable amplifier gain must/can be tuned to each patient (also arguably a con)
 - Signal conditioning (filtering, rectification, etc.) seems to be carried out electronically, meaning we don't need to implement this on our controller.
+- Specifically designed for prosthetics, and tested in that application.  Includes protection for not shocking the patient! 
+- Cost probably sustainable at COP 150,000 - 200,000 (low volume estimate from Jorge)
 
 **OYMotion**
 - Commercial product available off the shelf
@@ -38,6 +40,7 @@ An array of dry electrode sensor used for gesture control.  There are 8 signals 
 - Separate amplifier can be placed where it's convenient (c.f., Protesis Avanzadas sensor where we have a comparatively large module to place at the muscle.)
 - Ability to customize signal conditioning in software.
 - Off-the-shelf component means we may have luck posting questions/problems to online forums
+- Reasonable cost at [$US37](https://www.dfrobot.com/product-1661.html)
 
 **Sticker Electrode (e.g., Myoware, FlexVolt)**
 - Likely best signal quality due to good skin conduction
@@ -54,6 +57,7 @@ An array of dry electrode sensor used for gesture control.  There are 8 signals 
 - Adjustable amplifier gain must/can be tuned to each patient (also arguably a pro)
 - No ability to adjust signal conditioning (filtering, rectification, etc.) as it is performed on board.
 - Subject to dry electrode concerns regarding sweat, variable skin resistance, etc.
+- Could stand to be cheaper.
 
 **OYMotion**
 - Single source sensors - subject to risk of being discontinued.
