@@ -1,6 +1,6 @@
 ## Introduction
 
-Surface EMG (sEMG) appears to be the method of choice for existing robotic prosthetic limbs.  This offers a significant benefit in that we know it can be done to at least a usable standard.  Existing systems (e.g., high-end prosthetic hands and the Myo gesture sensor) also attain significantly more gestures that we are planning to implement.  
+Surface EMG (sEMG) appears to be the method of choice for existing robotic prosthetic limbs.  This offers a significant benefit in that we know it can be done to at least a usable standard.  Existing systems (e.g., high-end prosthetic hands and the Myo gesture sensor) also attain significantly more gestures that we are planning to implement.  This document gives a brief description of the leading options, and a pros vs cons comparison.
 
 ## Specific Sensors
 
