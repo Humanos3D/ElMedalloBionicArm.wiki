@@ -30,7 +30,8 @@ An array of dry electrode sensor used for gesture control.  There are 8 signals 
 - All electronics are packaged together giving a nice single module and (presumably) minimal noise from the electrode-to-amplifier wiring
 - Adjustable amplifier gain must/can be tuned to each patient (also arguably a con)
 - Signal conditioning (filtering, rectification, etc.) seems to be carried out electronically, meaning we don't need to implement this on our controller.
-- Specifically designed for prosthetics, and tested in that application.  Includes protection for not shocking the patient! 
+- Specifically designed for prosthetics, and tested in that application.  Includes protection for not shocking the patient!
+- LEDs give very useful visual feedback on signal levels. 
 - Cost probably sustainable at COP 150,000 - 200,000 (low volume estimate from Jorge)
 
 **OYMotion**
