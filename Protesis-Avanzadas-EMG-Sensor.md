@@ -35,6 +35,8 @@ Here I'm using the GND and 5V power provided by the Arduino, and reading the out
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/pa-emg-screenshot.png" width="800">
 
+The signal measured here is directly from the sensor, i.e., no filtering or rectification has been applied.  Other sensors (e.g., OYMotion and FlexVolt) use software filtering to smooth the signal.  These operations must be directly implemented electronically on the Protesis Avanzadas sensor.
+
 ## Other Points From Jorge
 
 Some of these are specific to his sensor but others may be true of dry electrodes generally or even EMG broadly.
