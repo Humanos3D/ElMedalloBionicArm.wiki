@@ -4,6 +4,10 @@ Pages related to sensors for the robotic arm
 
 1. [Using the FlexVolt Hacker Arduino Shield](https://github.com/enable-medellin/robotic-arm/wiki/Using-the-FlexVolt-Hacker-Arduino-Shield)
 
-1. [The Protesis Avanzadas Sensor](https://github.com/enable-medellin/robotic-arm/wiki/Protesis-Avanzadas-EMG-Sensor)
+1. [The Protesis Avanzadas EMG Sensor](https://github.com/enable-medellin/robotic-arm/wiki/Protesis-Avanzadas-EMG-Sensor)
+
+1. [The OYMotion EMG Sensor](https://github.com/enable-medellin/robotic-arm/wiki/The-OYMotion-EMG-Sensor)
+
+1. [EMG Algorithms](https://github.com/enable-medellin/robotic-arm/wiki/EMG-Algorithms)
 
 1. [Patient Sensor Evaluation](https://github.com/enable-medellin/robotic-arm/wiki/Patient-Sensor-Evaluation)
