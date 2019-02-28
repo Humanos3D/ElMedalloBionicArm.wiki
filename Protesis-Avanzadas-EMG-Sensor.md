@@ -27,11 +27,11 @@ Note that the IC chip names have been removed (I presume to stop us reverse engi
 
 I have powered the sensor using the 5V output from an Arduino board.  The LEDs do seem to illuminate with signal, as expected, provided that the gain is adjusted OK.  Jorge says the output voltage is in the 0-4.2V range.
 
-An Arduino can be used to easily power and read the device (see below and [this sketch](https://github.com/enable-medellin/robotic-arm/blob/master/emg/protesis_avanzada/arduino/ReadAnalogVoltage/ReadAnalogVoltage.ino)).  Note that the Arduino Uno shown has a FlexVolt Hacker shield attached, but I've used pins that are just pass throughs (i.e., not modified by the FlexVolt).
+An Arduino can be used to easily power and read the device (see below and [this sketch](https://github.com/enable-medellin/robotic-arm/blob/master/emg/protesis_avanzada/arduino/ReadAnalogVoltage/ReadAnalogVoltage.ino)).
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images//pa-emg-arduino.jpg" width="600">
 
-Here I'm using the GND and 5V power provided by the Arduino, and reading the output through the A5 pin (this FlexVolt shield only outputs on A0-A3).  The data can be visualized using the Arduino IDE's Serial Plotter.  In simple testing at my forearm I see a resting voltage very close to zero (and not too noisy) and signal jumping up over 1V (see screenshot below).
+Here I'm using the GND and 5V power provided by the Arduino, and reading the output through the A5 pin (I switched to this pin as it's a pass through on the FlexVolt, and so the Protesis Avanzadas sensor can be used with a FlexVolt shield in place).  The data can be visualized using the Arduino IDE's Serial Plotter.  In simple testing at my forearm I see a resting voltage very close to zero (and not too noisy) and signal jumping up over 1V (see screenshot below).
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/pa-emg-screenshot.png" width="800">
 
