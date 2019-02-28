@@ -1,0 +1,1 @@
+Technical info on OY sensor here
