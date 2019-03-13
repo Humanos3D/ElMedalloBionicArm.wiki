@@ -20,7 +20,8 @@ The motors, micro controller and additional electronic components (excluding all
 
 * **Holding torque:** Combined stall torque between all motors of >30 kg/cm^3
 * **Battery Life:** >8 hours battery life with 2% duty cycle (motors moving 2% of the time)
-* **Price:** All motors, microcontroller, battery and other associated components need to be easily obtainable in Colombia for less than ~$200 USD (600.000 COP). Lower price is preferable.
+* **Price:** All motors, microcontroller, battery and other associated components must come to less than ~$200 USD (600.000 COP). Lower price is preferable.
+* **Ease of access:** Need to be easily obtainable in Medellin.
 
 ### Improvement Ideas
 
