@@ -91,6 +91,8 @@ This block initializes three parameters `threshold`, `rise_time` and `background
 
 'background_timeout` is a parameter used to overcome an undesirable steady state in the algorithm.  If the output signal is high, then the background estimate is not altered.  As a result if you have an inaccurate background, that results in a high output, then the background won't change and the signal will always stay high.  This timeout parameter (specified in ms) gives the maximum amount of time that the background estimate will not be updated.  After this time it is assumed the output is erroneously high, and we start updating the background estimate.
 
+Differences in parameters between the two sensors are seen for `threshold` and `rise_time`.  `threshold` captures differences in the voltage mapping (and potentially sensitivity) between the two devices.  `rise_time` needs to be reduced for the OYMotion sensor as the signal is unrectified (crosses zero) and has higher frequency content that the Protesis Avanzadas sensor.
+
 ```
 // Initialization
 int state = 0;                 // 0 for no signal; 1 for signal
@@ -129,7 +131,7 @@ This block initializes two filters - one for background estimation and one for h
 void setup() {
  
   // initialize serial communication at 19200 bits per second:
-  Serial.begin(19200);
+  Serial.begin(38400);
 
   // Initialize the on-board LED (will use it to show state)
   pinMode(LED_BUILTIN, OUTPUT);
@@ -218,14 +220,57 @@ This is just an update to when we last saw a particular state in `high_now`.
   }
 ```
 
-Rate calculation
+This block evaluates how our instantaneous signal has behaved over recent history, and determines whether the behavior is consistent with a high or low output.  Specifically, if we've been observing a likely muscle twitch for more than `rise_time`, then the output is switched to high.  And if we haven't seen a likely signal for more than `fall_time`, then the state can be set to low.
 
-Debug signals and plotter
+```
+  // Track the background
+  if ((state == 0) and not high_now){
+    background = backgroundFilter.input(emg_signal);
+    last_background = current_time;
+    }
+```
 
-Filtering
+Here we track the estimated background using a low-pass filter, but only if we don't think a muscle twitch is present (in which case, the signal is not representative of the background).
 
-Required times for rise and fall
+```
+  else if (current_time - last_background > background_timeout){
+    background = backgroundFilter.input(emg_signal);      
+  }
+```
 
-Real time
+But if we haven't updated the background estimate in a long time, we go ahead and update it regardless of state.  This prevents the lock-up condition described earlier.
 
-LED
+```
+  // Print out the signal values
+  if (debug_signals == 1){
+     Serial.print(emg_signal);
+     Serial.print("   ");
+     Serial.print(state);
+     Serial.print("   ");
+  // Serial.print(high_now);
+  // Serial.print("   ");
+     Serial.print(background);
+     Serial.print("   ");
+  }
+```
+
+This block outputs the most useful signals over serial.  Visualization with the serial plotter is particularly informative.  Note that `high_now` is commented out above, as it's generally a bit redundant when plotted with both `emg_signal` and `state`.  However, if things are really misbehaving, it might be necessary to look at this signal too.
+
+```
+  // Track the speed (in hundreds of Hz to keep similar scale)
+  float rate = 10. / (current_time - previous_time);
+  previous_time = current_time;
+  Serial.println(rate);
+```
+
+This block performs a rate calculation, so we can see how fast the sampling is running.  The output is plotted in hundreds of Hz so it can be easily seen on the same scale as the debug signals above.  For a single channel, we expect something on the order of 500-1000Hz when the debug signals aren't plotted, and more like 150Hz when they are.  Note that because the times are recorded in ms, the rate output is very coarse.  I guess we could keep track of time in us, but the timer overflows after only 70 minutes in this case.  I think keeping a long overflow period is better than having fine detail on the rate output.  Also, it seems like the sampling rate is fairly dependent on the serial baud rate, and so it's likely things will run faster in the final system, when we are not outputting over serial.  It may be worth outputting on a digital Arduino pin instead, and measuring frequency with an oscilloscope.
+
+```
+  // Control the digital outputs
+  if (state == 1){digitalWrite(LED_BUILTIN, HIGH);}
+  else {digitalWrite(LED_BUILTIN, LOW);}
+  
+}
+```
+
+This algorithm finishes by writing the state to the on-board Arduino LED.  This is useful for visualizing the signal (especially when not using debugging) but may need to be changed if we use a board without this LED.
