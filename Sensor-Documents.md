@@ -8,6 +8,6 @@ Pages related to sensors for the robotic arm
 
 1. [The OYMotion EMG Sensor](https://github.com/enable-medellin/robotic-arm/wiki/The-OYMotion-EMG-Sensor)
 
-1. [EMG Algorithms](https://github.com/enable-medellin/robotic-arm/wiki/EMG-Algorithms)
+1. [Initial EMG Algorithm](https://github.com/enable-medellin/robotic-arm/wiki/initial-EMG-Algorithm)
 
 1. [Patient Sensor Evaluation](https://github.com/enable-medellin/robotic-arm/wiki/Patient-Sensor-Evaluation)
