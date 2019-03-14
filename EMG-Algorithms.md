@@ -12,5 +12,16 @@ The algorithm needs to be
 * Respects the kind of signal we need for the hand (e.g., no fast switching between 0 and 1).
 * Minimizes false positives and false negatives.
 
+Sensor choice
+
+Rate calculation
+
+Debug signals and plotter
+
+Filtering
+
+Required times for rise and fall
+
+
 
 Current algorithm is nonlinear (switching behavior) which can result in unforeseen problems.  Will want to keep an eye on it.
