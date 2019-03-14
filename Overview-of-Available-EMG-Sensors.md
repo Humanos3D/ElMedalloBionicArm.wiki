@@ -65,6 +65,7 @@ An array of dry electrode sensor used for gesture control.  There are 8 signals 
 - Separate amplifier requires wiring to the electrodes, which may introduce noise (unit ships with a fairly long phono-connected cable).
 - Requires signal conditioning (filtering, etc.) to be implemented in software.
 - Subject to dry electrode concerns regarding sweat, variable skin resistance, etc.
+- Have seen some evidence of an oscillation developing in the signal
 
 **Myo**
 - Prohibitively expensive ($300+)
