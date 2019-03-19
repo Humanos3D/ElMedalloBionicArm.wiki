@@ -25,6 +25,14 @@ Ways to improve battery life would be:
 - Giving patient 2 spare 18650s to carry around with them that they can replace when needed.
 - Alternative battery [3000mAh](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/recargables-1/tipo-lipo-1/3-7v/18650-bater%C3%ADa-pila-recargable-litio-pol%C3%ADmero-lipo-3-7v-1s-detail)
 
+### Safety Notes ###
+The 18650 batteries can be quite dangerous and there is a high risk of fire of excessive heating in the event of a short circuit. Good 18650's will come with internal fuses but cheap ones may not (even if they claim otherwise!)
+
+There needs to be careful considerations with exposed wires in the PCB design and making sure they never come into contact with the battery housing. I would suggest integrating the following:
+
+* A fuse integrated within the battery compartment
+* Have the on/off switch isolate both the positive and negative terminals coming from the battery holder.
+
 ## Micro controller ##
 - 1x Arduino Uno
 
