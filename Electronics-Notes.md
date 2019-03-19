@@ -37,6 +37,12 @@ Ways to improve battery life would be:
 - 4x 0.1 μF capacitors, 1 per voltage regulator.
 
 ### Notes ###
+####Current Ideas:####
+1. Use 1x LM7805 for Arduino and 2-3x LM7806's (1 per motor) - Suggested by Jorge Protesis Avanzadas
+2. Change voltage regulator to [MP1584](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-variables/mini-fuente-voltaje-variable-alimentaci%C3%B3n-poder-suicheada-swicheada-regualdor-step-down-mp1584-detail) as recommended by @jprpower104.
+More efficient because power regulation is based in PWM modulation, different to linear regulator based in power disipation. This improve life of battery and extend the time of charge.
+However, can only handle 3 A. May need to find an alternative that can handle up to 4.5 A (or use two of them) if we are going to use 3 motors?
+3. Use 1-2 of the regulators at [Didacticas Electronicas](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-fijas/5v) suggested by Jorge Protesis Avanzadas
 
 ## Misc electronics ##
 - Wire
