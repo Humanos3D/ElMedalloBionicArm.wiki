@@ -4,10 +4,10 @@
 
 ## Batteries ##
 - 2x 2200mAh 3.7V 18650 batteries from Suconel.
-- [18650 battery holder](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/portabaterias/base-para-bateria-2-portapilas-portabater%C3%ADas-holder-base-bater%C3%ADas-18650-serie-soporte-detail)
+- [18650 dual battery holder](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/portabaterias/base-para-bateria-2-portapilas-portabater%C3%ADas-holder-base-bater%C3%ADas-18650-serie-soporte-detail)
 - 18650 charger. Combination of [battery holder](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/portabaterias/base-para-bateria-4-portapilas-portabaterias-holder-18650-bater%C3%ADas-soporte-detail) and FC-75 charging chip (available at DidactasElectronicas). Chargeable via microUSB.
 
-### Notes ###
+### Charger Notes ###
 - Will want to replace 18650 charger with one that can charge 2-4 batteries at once
 - And one that has variable voltage output to limit battery degradation over time (this is something that @olivervogelreed has mentioned).
 
