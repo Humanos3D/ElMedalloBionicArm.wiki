@@ -51,6 +51,7 @@ There needs to be careful considerations with exposed wires in the PCB design an
 More efficient because power regulation is based in PWM modulation, different to linear regulator based in power disipation. This improve life of battery and extend the time of charge.
 However, can only handle 3 A. May need to find an alternative that can handle up to 4.5 A (or use two of them) if we are going to use 3 motors?
 3. Use 1-2 of the regulators at [Didacticas Electronicas](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-fijas/5v) suggested by Jorge Protesis Avanzadas
+4. [3.5 A option](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-variables/reductor-step-down-salida-0-8v-24v-5a-lm2596-v-5a-fuente-voltaje-variable-alimentaci%C3%B3n-poder-detail) (can go up to 5 A with radiator) suggested by @jprpower104 as well.
 
 ## Misc electronics ##
 - Wire
