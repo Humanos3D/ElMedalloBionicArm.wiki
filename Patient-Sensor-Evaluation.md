@@ -1,6 +1,12 @@
+Do demo to show function
+
+Describe serial plotter
+
+Look at P.A. as primary, and then OYM
+
 ## Motivation
 
-For the moment these are just notes regarding how we might evaluate sensor type and location for our first robotic arm recipient.  However, they should probably evolve into a standardized procedure for evaluating patients.  It seems unavoidable that sensor placement will depend on the condition of the remaining limb.
+This document describes an initial evaluation of patient muscle funtion.  The goals of the procedure include verifying that we have usable muscle signals for EMG triggering, finding the best location for the EMG sensor(s), and explaining the technology to the beneficiary.  Note that it seems unavoidable that sensor placement will depend on the condition of the remaining limb, and so a significant level of patient-to-patient customization will be required.  After performing this protocol, we should have a good idea of what the customization should look like.
 
 ## General EMG and Patient Prep
 
