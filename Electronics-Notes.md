@@ -22,7 +22,8 @@ $300 USD cap on components (~ 900.000 COP)
 ### Expected Battery Life ###
 - Battery energy capacity: 2 * 2200-4000 mAh * 3.7 V = 58-106 kJ
 - Worst-case motor power usage: 3 * 6 V * 1.4 A (stall current, will be less than this) = 25.2 Watts
-- 40-70 minute estimated run time under peak power usage (all 3 motors moving constantly under full load).
+- Voltage regulator efficiency = 60-70% for L7805, L7806 or LM323. But potentially up to 90% for some of the alternative suggestions by Julian.
+- 25-60 minute estimated run time (2200-4000 mAh battery and 60-90% efficient voltage regulator) under peak power usage (all 3 motors moving constantly under full load).
 - We want at >12 hours active under "normal usage conditions" (determine what these are exactly)
 We want <8 hours charge time
 
@@ -46,6 +47,7 @@ There needs to be careful considerations with exposed wires in the PCB design an
 
 ### Notes ###
 - [L7806](https://co.mouser.com/ProductDetail/STMicroelectronics/L7806CV?qs=sGAEpiMZZMtUqDgmOWBjgFT73J8IMPhWn3oyaqsDhaY%3D) regulator not feasible with only 2x 18650 batteries as would require input of  > 8.5 V to actually provide 6 V power output.
+- L7805 regulators only about 60-70% efficient in power conversion due to requiring 7.5 V input and only providing 5 V output.
 
 #### Current Ideas for Alternatives: ####
 1. Use 1x LM7805 for Arduino and 2-3x LM7806's (1 per motor) - Suggested by Jorge Protesis Avanzadas - Ask Jorge about problem with 2x 18650s not providing high enough input voltage for LM7806's
@@ -53,7 +55,7 @@ There needs to be careful considerations with exposed wires in the PCB design an
 More efficient because power regulation is based in PWM modulation, different to linear regulator based in power disipation. This improve life of battery and extend the time of charge.
 However, can only handle 3 A. May need to find an alternative that can handle up to 4.5 A (or use two of them) if we are going to use 3 motors?
 3. Use 1-2 of the regulators at [Didacticas Electronicas](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-fijas/5v) suggested by Jorge Protesis Avanzadas
-4. [3.5 A option](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-variables/reductor-step-down-salida-0-8v-24v-5a-lm2596-v-5a-fuente-voltaje-variable-alimentaci%C3%B3n-poder-detail) (can go up to 5 A with radiator) suggested by @jprpower104 as well.
+4. [3.5 A option](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-variables/reductor-step-down-salida-0-8v-24v-5a-lm2596-v-5a-fuente-voltaje-variable-alimentaci%C3%B3n-poder-detail) (can go up to 5 A with radiator) suggested by @jprpower104 as well. Claims 90% efficiency.
 
 ## Misc electronics ##
 - Wire = ~2.000 COP?
