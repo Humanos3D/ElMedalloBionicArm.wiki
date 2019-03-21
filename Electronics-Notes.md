@@ -49,8 +49,8 @@ There needs to be careful considerations with exposed wires in the PCB design an
 - L7805 regulators only about 60-70% efficient in power conversion due to requiring 7.5 V input and only providing 5 V output.
 
 #### Current Ideas for Alternatives: ####
-1. Use 1x L7805 for Arduino and 2-3x L7806's (1 per motor) - Suggested by Jorge Protesis Avanzadas
-  - Issues: Input voltage from 18650s not high enough for L7806 to be useful, and 30-40% power loss.
+1. Use 1x L7805 for Arduino and 2-3x L7806's (1 per motor) - Suggested by Jorge Protesis Avanzadas.
+Issues: Input voltage from 18650s not high enough for L7806 to be useful, and 30-40% power loss.
 2. Change voltage regulator to [MP1584](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-variables/mini-fuente-voltaje-variable-alimentaci%C3%B3n-poder-suicheada-swicheada-regualdor-step-down-mp1584-detail) as recommended by @jprpower104.
 More efficient because power regulation is based in PWM modulation, different to linear regulator based in power disipation. This improve life of battery and extend the time of charge.
 However, can only handle 3 A. May need to find an alternative that can handle up to 4.5 A (or use two of them) if we are going to use 3 motors?
