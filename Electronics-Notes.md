@@ -11,7 +11,7 @@ $300 USD cap on components
 - 2x 3.7V 18650 Li-ion batteries batteries in series. Currently using 2200mAh capacity (14 mil each from Suconel). Also available in [3000mAh](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/recargables-1/tipo-lipo-1/3-7v/18650-bater%C3%ADa-pila-recargable-litio-pol%C3%ADmero-lipo-3-7v-1s-detail) or [4000mAh](https://suconel.com/nueva3/tienda/bateria-recargable-3-7v-4000mah-con-circuito-de-proteccion-de-descarga/) = ~20.000-32.000 COP total
 - [18650 dual battery holder](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/portabaterias/base-para-bateria-2-portapilas-portabater%C3%ADas-holder-base-bater%C3%ADas-18650-serie-soporte-detail) = 2.800 COP
 - 18650 charger: Currently using combination of [battery holder](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/portabaterias/base-para-bateria-4-portapilas-portabaterias-holder-18650-bater%C3%ADas-soporte-detail) and FC-75 charging chip (available at DidactasElectronicas). Chargeable via microUSB.
-  - More permanent options. High quality options: [Double](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/cargadores-1/cargador-balanceado-para-baterias-de-litio-18650-1-cargador-de-baterias-lipo-litio-pol%C3%ADmero-detail), or cheaper options: [Double](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/cargadores-1/cargador-inteligente-para-baterias-de-litio-18650-de-36-37v-cargador-de-baterias-lipo-pol%C3%ADmero-3-7-detail), [Single](https://suconel.com/nueva3/tienda/cargador-de-bateria-universal-li-ion-3-7v-dc-500ma/). = 
+  - More permanent options. High quality options: [Double](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/cargadores-1/cargador-balanceado-para-baterias-de-litio-18650-1-cargador-de-baterias-lipo-litio-pol%C3%ADmero-detail), or cheaper options: [Double](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/cargadores-1/cargador-inteligente-para-baterias-de-litio-18650-de-36-37v-cargador-de-baterias-lipo-pol%C3%ADmero-3-7-detail), [Single](https://suconel.com/nueva3/tienda/cargador-de-bateria-universal-li-ion-3-7v-dc-500ma/). = 7.000-28.000 COP
 - 2x spare 18650s. To carry around with them and replace on arm as needed OR leave charging at home while they are out for the day. = Another 20.000-32.000 COP
 
 ### Charger Notes ###
@@ -34,7 +34,7 @@ There needs to be careful considerations with exposed wires in the PCB design an
 * Have the on/off switch isolate both the positive and negative terminals coming from the battery holder.
 
 ## Micro controller ##
-- 1x Arduino Uno
+- 1x Arduino Uno such as [this](https://www.bigtronica.com/centro/sistemas-arduino/tarjetas-arduino/3-arduino-uno-smd-5053212000035.html?search_query=arduino&results=165) = 23.000 COP
 
 ### Notes ###
 - To be replaced with smaller Arduino/PCB in future?
@@ -42,7 +42,7 @@ There needs to be careful considerations with exposed wires in the PCB design an
 ## Power conversion ##
 - 1x [L7805](https://co.mouser.com/ProductDetail/STMicroelectronics/L7805CV?qs=9NrABl3fj%2FqplZAHiYUxWg%3D%3D) (5 V)
 - 3x [L7806](https://co.mouser.com/ProductDetail/STMicroelectronics/L7806CV?qs=sGAEpiMZZMtUqDgmOWBjgFT73J8IMPhWn3oyaqsDhaY%3D) (6 V) voltage regulators, each one capable of handling 1.5 A.
-- 4x 0.1 μF capacitors, 1 per voltage regulator.
+- 4x 0.1 μF capacitors, 1 per voltage regulator. = ~1.000 COP
 
 ### Notes ###
 #### Current Ideas: ####
@@ -54,6 +54,6 @@ However, can only handle 3 A. May need to find an alternative that can handle up
 4. [3.5 A option](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-variables/reductor-step-down-salida-0-8v-24v-5a-lm2596-v-5a-fuente-voltaje-variable-alimentaci%C3%B3n-poder-detail) (can go up to 5 A with radiator) suggested by @jprpower104 as well.
 
 ## Misc electronics ##
-- Wire
-- Solder
-- Breadboard/stripboard
+- Wire = ~2.000 COP?
+- Solder = ~1.000 COP?
+- Breadboard/stripboard = ~5.000 COP?
