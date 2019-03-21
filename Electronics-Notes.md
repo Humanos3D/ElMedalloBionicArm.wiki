@@ -1,7 +1,8 @@
 # Budget #
-$300 USD cap on components
+$300 USD cap on components (~ 900.000 COP)
 * Not including fixed costs like rent, utilities etc.
 * Also not including 3D printing costs
+* But including mechanical components such as screws, cord, glue etc. as well
 
 # Parts #
 ## Motors ##
