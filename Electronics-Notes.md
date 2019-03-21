@@ -3,27 +3,21 @@
 2-3x [TowerPro MG996R Servomotor](https://www.didacticaselectronicas.com/index.php/elementos-electromecanicos/motores-y-solenoides-1/servomotores-1/servo-digital-de-alto-torque-tower-pro-55g-servomotor-engranajes-met%C3%A1licos-detail)
 
 ## Batteries ##
-- 2x [4000mAh 3.7V 18650 batteries](https://suconel.com/nueva3/tienda/bateria-recargable-3-7v-4000mah-con-circuito-de-proteccion-de-descarga/)
+- 2x 3.7V 18650 Li-ion batteries batteries in series. Available in capacities of 2200mAh ($ from Suconel), [3000mAh](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/recargables-1/tipo-lipo-1/3-7v/18650-bater%C3%ADa-pila-recargable-litio-pol%C3%ADmero-lipo-3-7v-1s-detail) or [4000mAh 3.7V 18650 batteries](https://suconel.com/nueva3/tienda/bateria-recargable-3-7v-4000mah-con-circuito-de-proteccion-de-descarga/)
 - [18650 dual battery holder](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/portabaterias/base-para-bateria-2-portapilas-portabater%C3%ADas-holder-base-bater%C3%ADas-18650-serie-soporte-detail)
 - 18650 charger. Combination of [battery holder](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/portabaterias/base-para-bateria-4-portapilas-portabaterias-holder-18650-bater%C3%ADas-soporte-detail) and FC-75 charging chip (available at DidactasElectronicas). Chargeable via microUSB.
+- 2x spare 18650s. To carry around with them and replace on arm as needed OR leave charging at home while they are out for the day.
 
 ### Charger Notes ###
 - Will want to replace 18650 charger with one that can charge 2-4 batteries at once
 - And one that has variable voltage output to limit battery degradation over time (this is something that @olivervogelreed has mentioned).
 
 ### Expected Battery Life ###
-- Battery energy capacity: 2 * 4000 mAh * 3.7 V = 106 kJ
+- Battery energy capacity: 2 * 2200-4000 mAh * 3.7 V = 58-106 kJ
 - Worst-case motor power usage: 3 * 6 V * 1.4 A (stall current, will be less than this) = 25.2 Watts
-- 70 minute estimated run time under peak power usage (all 3 motors moving constantly under full load).
+- 40-70 minute estimated run time under peak power usage (all 3 motors moving constantly under full load).
 - We want at >12 hours active under "normal usage conditions" (determine what these are exactly)
 We want <8 hours charge time
-
-### Battery Notes ###
-This may be sufficient depending on expected usage by patient.
-Ways to improve battery life would be:
-- Putting 4x 18650 batteries on arm instead of 2
-- Giving patient 2 spare 18650s to carry around with them that they can replace when needed.
-- Alternative battery [3000mAh](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/recargables-1/tipo-lipo-1/3-7v/18650-bater%C3%ADa-pila-recargable-litio-pol%C3%ADmero-lipo-3-7v-1s-detail)
 
 ### Safety Notes ###
 The 18650 batteries can be quite dangerous and there is a high risk of fire of excessive heating in the event of a short circuit. Good 18650's will come with internal fuses but cheap ones may not (even if they claim otherwise!)
