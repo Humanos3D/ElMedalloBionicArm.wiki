@@ -5,7 +5,7 @@ $300 USD cap on components
 
 # Parts #
 ## Motors ##
-- 2-3x [TowerPro MG996R Servomotor](https://www.didacticaselectronicas.com/index.php/elementos-electromecanicos/motores-y-solenoides-1/servomotores-1/servo-digital-de-alto-torque-tower-pro-55g-servomotor-engranajes-met%C3%A1licos-detail)
+- 2-3x TowerPro MG996R Servomotor [1+D](https://www.didacticaselectronicas.com/index.php/elementos-electromecanicos/motores-y-solenoides-1/servomotores-1/servo-digital-de-alto-torque-tower-pro-55g-servomotor-engranajes-met%C3%A1licos-detail), [Bigtronica](https://www.bigtronica.com/centro/motores/servomotor/193-servomotor-estandar-de-alto-torque-mg996r-5053212001933.html?search_query=servo&results=19)
 
 ## Batteries ##
 - 2x 3.7V 18650 Li-ion batteries batteries in series. Currently using 2200mAh capacity (14 mil each from Suconel). Also available in [3000mAh](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/recargables-1/tipo-lipo-1/3-7v/18650-bater%C3%ADa-pila-recargable-litio-pol%C3%ADmero-lipo-3-7v-1s-detail) or [4000mAh](https://suconel.com/nueva3/tienda/bateria-recargable-3-7v-4000mah-con-circuito-de-proteccion-de-descarga/)
