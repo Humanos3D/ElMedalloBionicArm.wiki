@@ -41,7 +41,7 @@ There needs to be careful considerations with exposed wires in the PCB design an
 - To be replaced with smaller Arduino/PCB in future?
 
 ## Power conversion ##
-- 2-3x [L7805](https://co.mouser.com/ProductDetail/STMicroelectronics/L7805CV?qs=9NrABl3fj%2FqplZAHiYUxWg%3D%3D) (5 V, 1.5 A) OR 1-2x [LM323](https://www.didacticaselectronicas.com/index.php/semiconductores/reguladores/reguladores-5v/regulador-de-voltaje-5v3a-encapsulado-to-220-detail) (5 V, 3 A) voltage regulators
+- 2-3x [L7805](https://co.mouser.com/ProductDetail/STMicroelectronics/L7805CV?qs=9NrABl3fj%2FqplZAHiYUxWg%3D%3D) (5 V, 1.5 A) OR 1-2x [LM323](https://www.didacticaselectronicas.com/index.php/semiconductores/reguladores/reguladores-5v/regulador-de-voltaje-5v3a-encapsulado-to-220-detail) (5 V, 3 A) voltage regulators = 4.200-8.400 COP
 - 4x 0.1 μF capacitors, 1 per voltage regulator. = ~1.000 COP
 
 ### Notes ###
