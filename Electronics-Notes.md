@@ -24,8 +24,7 @@ $300 USD cap on components (~ 900.000 COP)
 - Worst-case motor power usage: 3 * 6 V * 1.4 A (stall current, will be less than this) = 25.2 Watts
 - Voltage regulator efficiency = 60-70% for L7805, L7806 or LM323. But potentially up to 90% for some of the alternative suggestions by Julian.
 - 25-60 minute estimated run time (2200-4000 mAh battery and 60-90% efficient voltage regulator) under peak power usage (all 3 motors moving constantly under full load).
-- We want at >12 hours active under "normal usage conditions" (determine what these are exactly)
-We want <8 hours charge time
+- We want  >12 hours active under "normal usage conditions" (determine what these are exactly) and <8 hours charge time
 
 ### Safety Notes ###
 The 18650 batteries can be quite dangerous and there is a high risk of fire of excessive heating in the event of a short circuit. Good 18650's will come with internal fuses but cheap ones may not (even if they claim otherwise!)
