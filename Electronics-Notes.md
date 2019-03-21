@@ -41,11 +41,12 @@ There needs to be careful considerations with exposed wires in the PCB design an
 - To be replaced with smaller Arduino/PCB in future?
 
 ## Power conversion ##
-- 1x [L7805](https://co.mouser.com/ProductDetail/STMicroelectronics/L7805CV?qs=9NrABl3fj%2FqplZAHiYUxWg%3D%3D) (5 V)
-- 3x [L7806](https://co.mouser.com/ProductDetail/STMicroelectronics/L7806CV?qs=sGAEpiMZZMtUqDgmOWBjgFT73J8IMPhWn3oyaqsDhaY%3D) (6 V) voltage regulators, each one capable of handling 1.5 A.
+- 2-3x [L7805](https://co.mouser.com/ProductDetail/STMicroelectronics/L7805CV?qs=9NrABl3fj%2FqplZAHiYUxWg%3D%3D) (5 V, 1.5 A) OR 1-2x [LM323](https://www.didacticaselectronicas.com/index.php/semiconductores/reguladores/reguladores-5v/regulador-de-voltaje-5v3a-encapsulado-to-220-detail) (5 V, 3 A)
 - 4x 0.1 μF capacitors, 1 per voltage regulator. = ~1.000 COP
 
 ### Notes ###
+- [L7806](https://co.mouser.com/ProductDetail/STMicroelectronics/L7806CV?qs=sGAEpiMZZMtUqDgmOWBjgFT73J8IMPhWn3oyaqsDhaY%3D) regulator not feasible with only 2x 18650 batteries as would require input of  > 8.5 V to actually provide 6 V power output.
+
 #### Current Ideas: ####
 1. Use 1x LM7805 for Arduino and 2-3x LM7806's (1 per motor) - Suggested by Jorge Protesis Avanzadas
 2. Change voltage regulator to [MP1584](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-variables/mini-fuente-voltaje-variable-alimentaci%C3%B3n-poder-suicheada-swicheada-regualdor-step-down-mp1584-detail) as recommended by @jprpower104.
