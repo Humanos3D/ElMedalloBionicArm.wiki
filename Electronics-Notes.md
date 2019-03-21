@@ -1,3 +1,8 @@
+# Budget #
+$300 USD cap on components
+* Not including fixed costs like rent, utilities etc.
+* Also not including 3D printing costs
+
 # Parts #
 ## Motors ##
 - 2-3x [TowerPro MG996R Servomotor](https://www.didacticaselectronicas.com/index.php/elementos-electromecanicos/motores-y-solenoides-1/servomotores-1/servo-digital-de-alto-torque-tower-pro-55g-servomotor-engranajes-met%C3%A1licos-detail)
