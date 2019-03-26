@@ -38,3 +38,7 @@ We used CoolTerm to record data from the OYMotion sensor. We have 5 files which,
  <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Bryan-1-oymotion-placement-5.jpg" width="600">
 
 From memory (this can be verified by re-examining the data): it took some fiddling to get the tricep working (look for signal later in the data); the top of the stump was pretty marginal; but we generally got something useful in everything perhaps apart from the top of the stump.
+
+## Hand Demo
+
+Bryan was able to close the hand using muscles in his stump.
