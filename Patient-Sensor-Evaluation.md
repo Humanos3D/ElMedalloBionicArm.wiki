@@ -1,9 +1,3 @@
-Do demo to show function
-
-Describe serial plotter
-
-Look at P.A. as primary, and then OYM
-
 ## Motivation
 
 This document describes an initial evaluation of patient muscle funtion.  The goals of the procedure include verifying that we have usable muscle signals for EMG triggering, finding the best location for the EMG sensor(s), and explaining the technology to the beneficiary.  Note that it seems unavoidable that sensor placement will depend on the condition of the remaining limb, and so a significant level of patient-to-patient customization will be required.  After performing this protocol, we should have a good idea of what the customization should look like.
@@ -37,8 +31,8 @@ We will need to understand how much muscle is left in the limb and to what exten
 
 ## Representative EMG Evaluation
 
-In the most promising areas evaluate the signal from our proposed EMG sensor (likely a dry-electrode model).  Again, labeling, photos and note taking are key.  Record copious data.
+In the most promising areas evaluate the signal from our candidate dry-electrode EMG sensors.  Again, labeling, photos and note taking are key.  Currently our options are the [Protesis Avanzadas sensor](https://github.com/enable-medellin/robotic-arm/wiki/Protesis-Avanzadas-EMG-Sensor) and the [OYMotion sensor](https://github.com/enable-medellin/robotic-arm/wiki/The-OYMotion-EMG-Sensor) - these are both being run via Arduino.  We have a [basic algorithm](https://github.com/enable-medellin/robotic-arm/blob/master/emg/detection_algorithm/CurrentDetectorAlgorithm/CurrentDetectorAlgorithm/CurrentDetectorAlgorithm.ino) in place to run these - the sensor type is changed with just a flag at the top of the file.  Initial visualization can be done through the serial plotter, but for recording I suggest [CoolTerm](http://freeware.the-meiers.org).  CoolTerm is a cross-platform serial interface and the data stream can be easily saved to file.  Note that the Serial Plotter and CoolTerm can not be run at the same time though - they both claim the serial data stream. 
 
 ## Evaluation for Other Sensors
 
-Switches may be preferable, or a good fallback, for some patients.  Check whether they can move any muscles, in convenient locations, such that they could actuate a switch or touch pad.
+This is still largely TBD, but there is a possibility we get recipients with no usable muscle function.  We may want to consider alternative triggering approaches.  Switches may be preferable, or a good fallback, for some patients.  Check whether they can move any muscles, in convenient locations, such that they could actuate a switch or touch pad.
