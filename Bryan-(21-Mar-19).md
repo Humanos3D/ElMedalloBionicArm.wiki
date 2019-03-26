@@ -11,3 +11,5 @@ We saved 5 datasets from the FlexVolt. The first three are 1 channel, the fourth
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Bryan-1-flexvolt-placement.jpg" width="600">
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Bryan-1-flexvolt-placement-2.jpg" width="600">
+
+From memory (it can be confirmed by examining the saved data): we were able to see decent signal in all locations; however, the stump locations were highly correlated, which is a problem if we want to be able to do two grips using only the stump.  In the final dataset we were, I think, able to see some differences between the channels but it will likely take some algorithm refinements to distinguish these and/or training of Bryan.
