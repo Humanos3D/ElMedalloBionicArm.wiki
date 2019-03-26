@@ -13,3 +13,7 @@ The basic sensor operation is well documented [online](https://www.dfrobot.com/w
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/oy-emg-arduino.jpg" width="500">
 
 The supplied arduino code includes a significant amount of filtering.  I.e., these data clean-up operations are performed in software rather than in hardware like in the [Protesis Avanzadas sensor](https://github.com/enable-medellin/robotic-arm/wiki/Protesis-Avanzadas-EMG-Sensor).
+
+## Experience to Date
+
+This sensor seems to generally work well, although at times I've noticed a growing oscillation appear on the signal.  When this happens, the signal becomes unusable.  It looks a little like the sort of noise you sometimes see when the sensor is in open air, so perhaps it's an issue with too-high skin resistance?  That said, this sensor worked well on Bryan, our first patient, when the Protesis Avanzadas sensor did not.  At this point we can't eliminate this sensor.
