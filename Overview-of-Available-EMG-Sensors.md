@@ -2,6 +2,10 @@
 
 Surface EMG (sEMG) appears to be the method of choice for existing robotic prosthetic limbs.  This offers a significant benefit in that we know it can be done to at least a usable standard.  Existing systems (e.g., high-end prosthetic hands and the Myo gesture sensor) also attain significantly more gestures that we are planning to implement.  This document gives a brief description of the leading options, and a pros vs cons comparison.
 
+## Quick Summary
+
+Full details are given below, but the crux is that we have narrowed the choice to the [OYMotion Sensor](https://github.com/enable-medellin/robotic-arm/wiki/The-OYMotion-EMG-Sensor) and the [Protesis Avanzadas sensor](https://github.com/enable-medellin/robotic-arm/wiki/Protesis-Avanzadas-EMG-Sensor).  The Protesis Avanzadas sensor seems generally a little better behaved in terms of noise, and it is also specifically built for our use case.  However it did not do well in our first patient test, while the OYMotion sensor was fine.  We have observed a problematic noise oscillation on the OYMotion sensor though.  At this point both are valid candidates and should be evaluated further as we progress and gain more experience.
+
 ## Specific Sensors
 
 ### [Myoware](https://www.sparkfun.com/products/13723)
@@ -59,13 +63,14 @@ An array of dry electrode sensor used for gesture control.  There are 8 signals 
 - No ability to adjust signal conditioning (filtering, rectification, etc.) as it is performed on board.
 - Subject to dry electrode concerns regarding sweat, variable skin resistance, etc.
 - Could stand to be cheaper.
+- Did not perform well in our first recipient test.
 
 **OYMotion**
 - Single source sensors - subject to risk of being discontinued.
 - Separate amplifier requires wiring to the electrodes, which may introduce noise (unit ships with a fairly long phono-connected cable).
 - Requires signal conditioning (filtering, etc.) to be implemented in software.
 - Subject to dry electrode concerns regarding sweat, variable skin resistance, etc.
-- Have seen some evidence of an oscillation developing in the signal
+- Have seen some evidence of an oscillation developing in the signal.
 
 **Myo**
 - Prohibitively expensive ($300+)
