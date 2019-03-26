@@ -20,3 +20,21 @@ I played with the gain a little bit but was unable to get a usable signal from B
 
 ## OYMotion Sensor
 
+We used CoolTerm to record data from the OYMotion sensor. We have 5 files which, in order, are from these positions:
+
+1. lower inside of stump 
+ <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Bryan-1-oymotion-placement-1.jpg" width="600">
+
+2. lower outside of stump 
+ <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Bryan-1-oymotion-placement-2.jpg" width="600">
+
+3. top of stump 
+ <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Bryan-1-oymotion-placement-3.jpg" width="600">
+
+4. bicep 
+ <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Bryan-1-oymotion-placement-4.jpg" width="600">
+
+5. tricep 
+ <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Bryan-1-oymotion-placement-5.jpg" width="600">
+
+From memory (this can be verified by re-examining the data): it took some fiddling to get the tricep working (look for signal later in the data); the top of the stump was pretty marginal; but we generally got something useful in everything perhaps apart from the top of the stump.
