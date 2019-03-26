@@ -46,3 +46,7 @@ Some of these are specific to his sensor but others may be true of dry electrode
 * Their arm is not specifically water-proofed, but he expects it to survive brief rain exposure etc.  This is more that water is unlikely to get into exposed connections.  It will not survive submersion.
 * His board has dedicated circuitry to protect from giving the client a shock!
 * Either side of the remaining forearm are typical sensor placement locations.
+
+## Experience to Date
+
+The Protesis Avanzadas sensor is very capable and, anecdotally, less prone to noise than the OYMotion sensor.  It doesn't vary widely when placed in open air, has visual feedback with the LEDs and implements some basic signal processing in hardware (i.e., it potentially offloads the Arduino).  However, our one test on our first recipient (Bryan) did not go well and we weren't able to find a usable signal (whereas we did with the FlexVolt and the OYMotion sensor).  We could have potentially done better with better gain adjustment, but an effort certainly was made.  We may want to circle back with Jorge on this, and/or retest Bryan.  Using a purpose built sensor certainly seems like it'd have advantages, but it hasn't definitively outperformed the OYMotion sensor at this point.   
