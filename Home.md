@@ -6,5 +6,5 @@ Welcome to the Robotic Arm wiki!  See the links below for more information.
 
 [Mechatronics Documents](https://github.com/enable-medellin/robotic-arm/wiki/Mechatronics-Documents)
 
-[Recipient Data](https://github.com/enable-medellin/robotic-arm/wiki/Beneficiary-Testing)
+[Recipient Testing Sessions and Data](https://github.com/enable-medellin/robotic-arm/wiki/Beneficiary-Testing)
 
