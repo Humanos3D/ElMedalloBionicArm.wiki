@@ -10,25 +10,30 @@ This document describes an initial evaluation of patient muscle funtion.  The go
 
 ## General EMG and Patient Prep
 
-1. Explain what we are doing to the recipient.
+1. Do an equipment check beforehand.  And make sure we can record raw data adequately before starting the session.
 
-1. Make sure all areas are clean and hair free.
+1. Explain what we are doing to the recipient (some of this can be staggered with testing).
+   * Introductions.
+   * Establish parameters of the visit.  "How long do you have available to visit today?" "Is it OK to take photos?"
+   * Outline the general idea of EMG sensors.
+   * Demonstate a prototype system on the table top.  Have someone from e-NABLE perform the demo to start, and perhaps finish the session with the beneficiary doing it.
+   * Describe the remaining timeline (e.g., this likely won't be ready in the next few months).
+   * Describe how we'll use EMG stickers to perform a best-case evaluation. 
+   * And then describe how we'll move on to more representative sensors next
 
 1. Check whether they have any questions.
 
-1. Set expectations for timeline of delivery (we are still doing development right now).
-
-1. Make sure we can record raw data adequately before starting the session (and do general DAQ checkout).
+1. Make sure all areas are clean and potentially shaved.
 
 ## Baseline EMG Evaluation
 
-We will need to understand how much muscle is left in the limb and to what extent it can be controlled.  I.e., this is a little different from determining how our sensors might measure the signal.  As a first step I’m thinking we use the FlexVolt as it measures signals using medical grade stick-on sensors that can be arbitrarily placed.
+We will need to understand how much muscle is left in the limb and to what extent it can be controlled.  I.e., this is a little different from determining how our sensors might measure the signal.  As a first step,  we use the FlexVolt as it measures signals using medical grade stick-on sensors that can be arbitrarily placed.
 
-1. Three electrode test on intact limb (assuming it exists).  Place reference and various sticker sensors on equivalent areas on the intact limb.  Record signals using FlexVolt.
+1. Test on the amputated limb using the FlexVolt (see [here](https://github.com/enable-medellin/robotic-arm/wiki/Using-the-FlexVolt-Hacker-Arduino-Shield) for instructions).  Find a reasonable reference point (ideally directly over bone) and then look at various combinations of signal electrode placements.  We will want to clearly label electrodes and take many photographs.  Simultaneous multi-channel testing will determine whether locations are correlated (i.e., to do multiple grips, we'll need distinct muscle contractions).  The [FlexVolt Chrome app](https://chrome.google.com/webstore/detail/flexvolt-viewer/oggkjipknfjppalhffdjjmbedlleamii) is good for both visualizing signals and recording data.
 
-1. Perhaps do something similar with an “always available” subject from e-NABLE.  This will allow us to make some inferences based on a staff member when the actual recipient isn’t available.
+1. If signal levels aren't good, it may be worth testing on the intact limb (assuming it exists).  Place reference and various sticker sensors on equivalent areas on the intact limb.  Record the signals using the FlexVolt and see if they're any better.
 
-1. Testing on amputated limb.  Find a reasonable reference point and then look at various combinations of signal electrode placements.  We will want to clearly label electrodes and take many photographs.
+1. It may be worth doing something similar with an “always available” subject from e-NABLE.  This will allow us to make some inferences based on a staff member when the actual recipient isn’t available.
 
 ## Representative EMG Evaluation
 
