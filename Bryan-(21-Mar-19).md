@@ -20,7 +20,7 @@ I played with the gain a little bit but was unable to get a usable signal from B
 
 ## OYMotion Sensor
 
-We used CoolTerm to record data from the OYMotion sensor. We have 5 files which, in order, are from these positions:
+We used CoolTerm to record data from the OYMotion sensor. The resulting files are simply space-delimited text files, recording the output from the Arduino sketch, and they can be easily read by programs such as Excel, Matlab or the numpy Python package.  We have 5 files which, in order, are from these positions:
 
 1. lower inside of stump 
  <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Bryan-1-oymotion-placement-1.jpg" width="600">
