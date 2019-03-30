@@ -54,9 +54,9 @@ There needs to be careful considerations with exposed wires in the PCB design an
 
 #### Current Idea for Alternatives: ####
 
-- 1x [5V 3A fixed voltage regulator](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-fijas/5v/fuente-mini,-mini-fuente-1-5v-regulador-alimentaci%C3%B3n-voltaje-poder-detail) if we want to run everything off 5V. (OR equivalent available at Bigtronica) + any additional electronics necessary to use it.
+- 1x [5V 3A fixed voltage regulator](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-fijas/5v/fuente-mini,-mini-fuente-1-5v-regulador-alimentaci%C3%B3n-voltaje-poder-detail) if we want to run everything off 5V. (OR equivalent available at Bigtronica).
   - One of these will probably be sufficient if we only want a single voltage level as the motors will very rarely be drawing full 4.2 A current so overheating shouldn't be a problem even if it is only rated to 3 A.
-- MAYBE: 1x [MP1584](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-variables/mini-fuente-voltaje-variable-alimentaci%C3%B3n-poder-suicheada-swicheada-regualdor-step-down-mp1584-detail) if we want separate voltage level for motors? (OR equivalent available at Bigtronica) + any additional electronics necessary to use it.
+- MAYBE: 1x [MP1584](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-variables/mini-fuente-voltaje-variable-alimentaci%C3%B3n-poder-suicheada-swicheada-regualdor-step-down-mp1584-detail) if we want separate voltage level for motors? (OR equivalent available at Bigtronica).
   - Could just use a fixed 6V fixed voltage regulator instead for all of the motors?
 
 
