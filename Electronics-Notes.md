@@ -13,24 +13,24 @@ $300 USD cap on components (~ 900.000 COP)
 - [18650 dual battery holder](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/portabaterias/base-para-bateria-2-portapilas-portabater%C3%ADas-holder-base-bater%C3%ADas-18650-serie-soporte-detail) = 2.800 COP
 - 18650 charger: [2-battery wall charger](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-ion/532-cargador-a-110vac-para-2-pilas-18650-5053212005320.html?search_query=18650+cargador&results=15) (Also have 2nd option that is combination of [battery holder](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/portabaterias/base-para-bateria-4-portapilas-portabaterias-holder-18650-bater%C3%ADas-soporte-detail) and FC-75 charging chip (available at DidactasElectronicas). Chargeable via microUSB.)
   - Would like to also investigate: [Double - 1+D](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/cargadores-1/cargador-balanceado-para-baterias-de-litio-18650-1-cargador-de-baterias-lipo-litio-pol%C3%ADmero-detail)
-  - Cheap alternatives: [Double - 1+D](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/cargadores-1/cargador-inteligente-para-baterias-de-litio-18650-de-36-37v-cargador-de-baterias-lipo-pol%C3%ADmero-3-7-detail), [Single - Suconel](https://suconel.com/nueva3/tienda/cargador-de-bateria-universal-li-ion-3-7v-dc-500ma/). = 7.000-28.000 COP
-- 2x spare 18650s. To carry around with them and replace on arm as needed OR leave charging at home while they are out for the day. = Another 20.000-32.000 COP
+  - Cheap alternatives: [Double - 1+D](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/cargadores-1/cargador-inteligente-para-baterias-de-litio-18650-de-36-37v-cargador-de-baterias-lipo-pol%C3%ADmero-3-7-detail), [Single - Suconel](https://suconel.com/nueva3/tienda/cargador-de-bateria-universal-li-ion-3-7v-dc-500ma/).
+  - = 7.000-28.000 COP
+- 2x spare 18650s (see links above). To carry around with them and replace on arm as needed OR leave charging at home while they are out for the day. = Another 20.000-32.000 COP
 
 ### Charger Notes ###
-- Will want to replace 18650 charger with one that can charge 2-4 batteries at once
-- And one that has variable voltage output to limit battery degradation over time (this is something that @olivervogelreed has mentioned).
+- Want to investigate one that has variable voltage output to limit battery degradation over time (this is something that @olivervogelreed has mentioned).
 
 ### Expected Battery Life ###
 - Battery energy capacity: 2 * 2200-4000 mAh * 3.7 V = 58-106 kJ
 - Worst-case motor power usage: 3 * 6 V * 1.4 A (stall current, will be less than this) = 25.2 Watts
-- Voltage regulator efficiency = 60-70% for L7805, L7806 or LM323. But potentially up to 90% for some of the alternative suggestions by Julian.
+- Voltage regulator efficiency = 60-70% (for L7805, L7806 or LM323) up to ~90% for some of the other ones.
 - 25-60 minute estimated run time (2200-4000 mAh battery and 60-90% efficient voltage regulator) under peak power usage (all 3 motors moving constantly under full load).
 - We want  >12 hours active under "normal usage conditions" (determine what these are exactly) and <8 hours charge time
 
 ### Safety Notes ###
 The 18650 batteries can be quite dangerous and there is a high risk of fire of excessive heating in the event of a short circuit. Good 18650's will come with internal fuses but cheap ones may not (even if they claim otherwise!)
 
-There needs to be careful considerations with exposed wires in the PCB design and making sure they never come into contact with the battery housing. I would suggest integrating the following:
+There needs to be careful considerations with exposed wires in the PCB design and making sure they never come into contact with the battery housing. Oliver would suggest integrating the following:
 
 * A fuse integrated within the battery compartment
 * Have the on/off switch isolate both the positive and negative terminals coming from the battery holder.
@@ -42,8 +42,23 @@ There needs to be careful considerations with exposed wires in the PCB design an
 - To be replaced with smaller Arduino/PCB in future?
 
 ## Power conversion ##
+### Current option ###
+- Using 1x [LM2596](https://www.bigtronica.com/poblado/adaptadores-y-fuentes-de-voltaje/118-fuente-regulador-dc-dc-lm2596.html?search_query=lm2596&results=5) (3A variable voltage).
+  - Should be enough if only using 2 motors or using 3 motors but full 4.2 A stall current is incredibly rare.
+  - Use 2 if want 2 different voltage levels (e.g. 5V for Arduino & 6V for motors)
+- OR use 1x [XL4015](https://www.bigtronica.com/poblado/adaptadores-y-fuentes-de-voltaje/870-fuente-dc-dc-regulador-5a.html?search_query=xl4015&results=3) (5A variable voltage) as well if 3 A limit is not enough.
+  - NOTE: If we are regularly using this near the 5A limit then attach the provided heatsink.
+
+### Old option ###
 - 2-3x [L7805](https://co.mouser.com/ProductDetail/STMicroelectronics/L7805CV?qs=9NrABl3fj%2FqplZAHiYUxWg%3D%3D) (5 V, 1.5 A) OR 1-2x [LM323](https://www.didacticaselectronicas.com/index.php/semiconductores/reguladores/reguladores-5v/regulador-de-voltaje-5v3a-encapsulado-to-220-detail) (5 V, 3 A) voltage regulators = 4.200-8.400 COP
 - 4x 0.1 μF capacitors, 1 per voltage regulator. = ~1.000 COP
+
+### 3rd option to investigate ###
+Cheaper and smaller/lighter than current Bigtronica option. Available from 1+D in La Cascada
+- 1x [5V 3A fixed voltage regulator](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-fijas/5v/fuente-mini,-mini-fuente-1-5v-regulador-alimentaci%C3%B3n-voltaje-poder-detail) if we want to run everything off 5V.
+  - One of these will probably be sufficient if we only want a single voltage level as the motors will very rarely be drawing full 4.2 A current so overheating shouldn't be a problem even if it is only rated to 3 A.
+- MAYBE: 1x [MP1584](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-variables/mini-fuente-voltaje-variable-alimentaci%C3%B3n-poder-suicheada-swicheada-regualdor-step-down-mp1584-detail) if we want separate voltage level for motors?
+  - Could just use a fixed 6V fixed voltage regulator instead for all of the motors?
 
 ### Notes ###
 - [L7806](https://co.mouser.com/ProductDetail/STMicroelectronics/L7806CV?qs=sGAEpiMZZMtUqDgmOWBjgFT73J8IMPhWn3oyaqsDhaY%3D) regulator not feasible with only 2x 18650 batteries as would require input of  > 8.5 V to actually provide 6 V power output.
@@ -52,13 +67,9 @@ There needs to be careful considerations with exposed wires in the PCB design an
 #### Requirements ####
 - Voltages: Arduino 5 V, Sensors 5 V, Motors 4.8 - 6.6 V
 - Amps: Motors 2-3x 1.4 A peak current draw, other devices negligible
-
-#### Current Idea for Alternatives: ####
-
-- 1x [5V 3A fixed voltage regulator](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-fijas/5v/fuente-mini,-mini-fuente-1-5v-regulador-alimentaci%C3%B3n-voltaje-poder-detail) if we want to run everything off 5V. (OR equivalent available at Bigtronica).
-  - One of these will probably be sufficient if we only want a single voltage level as the motors will very rarely be drawing full 4.2 A current so overheating shouldn't be a problem even if it is only rated to 3 A.
-- MAYBE: 1x [MP1584](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-variables/mini-fuente-voltaje-variable-alimentaci%C3%B3n-poder-suicheada-swicheada-regualdor-step-down-mp1584-detail) if we want separate voltage level for motors? (OR equivalent available at Bigtronica).
-  - Could just use a fixed 6V fixed voltage regulator instead for all of the motors?
+- Efficiency: > 90% ideally.
+- Light and small
+- Cheap (< 10.000 COP?)
 
 
 ## Misc electronics ##
