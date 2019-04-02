@@ -46,6 +46,7 @@ There needs to be careful considerations with exposed wires in the PCB design an
 - Using 1x [LM2596](https://www.bigtronica.com/poblado/adaptadores-y-fuentes-de-voltaje/118-fuente-regulador-dc-dc-lm2596.html?search_query=lm2596&results=5) (3A variable voltage).
   - Should be enough if only using 2 motors or using 3 motors but full 4.2 A stall current is incredibly rare.
   - Use 2 if want 2 different voltage levels (e.g. 5V for Arduino & 6V for motors)
+    - Alternative option for this would be to use L7805 for Arduino (lower power so efficiency not important) and high-efficiency 3 A voltage regulator to provide 6 V for motors.
 - OR use 1x [XL4015](https://www.bigtronica.com/poblado/adaptadores-y-fuentes-de-voltaje/870-fuente-dc-dc-regulador-5a.html?search_query=xl4015&results=3) (5A variable voltage) as well if 3 A limit is not enough.
   - NOTE: If we are regularly using this near the 5A limit then attach the provided heatsink.
 
