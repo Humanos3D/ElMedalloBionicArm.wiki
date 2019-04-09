@@ -45,12 +45,14 @@ There needs to be careful considerations with exposed wires in the PCB design an
 - To be replaced with smaller Arduino/PCB in future?
 
 ## Power conversion ##
-1. 1st choice
+### 1st choice ###
 - 1x [5V 3A fixed voltage regulator](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-fijas/5v/fuente-mini,-mini-fuente-1-5v-regulador-alimentaci%C3%B3n-voltaje-poder-detail) if we want to run everything off 5V.
   - One of these will probably be sufficient if we only want a single voltage level as the motors will very rarely be drawing full 4.2 A current so overheating shouldn't be a problem even if it is only rated to 3 A.
 - MAYBE: 1x [MP1584](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-variables/mini-fuente-voltaje-variable-alimentaci%C3%B3n-poder-suicheada-swicheada-regualdor-step-down-mp1584-detail) if we want separate voltage level for motors?
+    - Alternative option for this would be to use L7805 for Arduino (lower power so efficiency not important) and high-efficiency 3 A voltage regulator to provide 6 V for motors.
 
-2. 2nd choice (more expensive and larger - Maybe more efficient/less heat?)
+### 2nd choice ###
+More expensive and larger - Maybe more efficient/less heat?
 - Using 1x [LM2596](https://www.bigtronica.com/poblado/adaptadores-y-fuentes-de-voltaje/118-fuente-regulador-dc-dc-lm2596.html?search_query=lm2596&results=5) (3A variable voltage).
   - Should be enough if only using 2 motors or using 3 motors but full 4.2 A stall current is incredibly rare.
   - Use 2 if want 2 different voltage levels (e.g. 5V for Arduino & 6V for motors)
@@ -58,7 +60,7 @@ There needs to be careful considerations with exposed wires in the PCB design an
 - OR use 1x [XL4015](https://www.bigtronica.com/poblado/adaptadores-y-fuentes-de-voltaje/870-fuente-dc-dc-regulador-5a.html?search_query=xl4015&results=3) (5A variable voltage) as well if 3 A limit is not enough.
   - NOTE: If we are regularly using this near the 5A limit then attach the provided heatsink.
 
-3. Old option
+### Old option ###
 - 2-3x [L7805](https://co.mouser.com/ProductDetail/STMicroelectronics/L7805CV?qs=9NrABl3fj%2FqplZAHiYUxWg%3D%3D) (5 V, 1.5 A) OR 1-2x [LM323](https://www.didacticaselectronicas.com/index.php/semiconductores/reguladores/reguladores-5v/regulador-de-voltaje-5v3a-encapsulado-to-220-detail) (5 V, 3 A) voltage regulators = 4.200-8.400 COP
 - 4x 0.1 μF capacitors, 1 per voltage regulator. = ~1.000 COP
 
