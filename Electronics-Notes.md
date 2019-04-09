@@ -18,7 +18,7 @@ $300 USD cap on components (~ 900.000 COP)
 2. [2-battery wall charger](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-ion/532-cargador-a-110vac-para-2-pilas-18650-5053212005320.html?search_query=18650+cargador&results=15)
 3. Also have 2nd option that is combination of [battery holder](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/portabaterias/base-para-bateria-4-portapilas-portabaterias-holder-18650-bater%C3%ADas-soporte-detail) and FC-75 charging chip (available at DidactasElectronicas). Chargeable via microUSB.) Not recommended to give out to patients.
 - Cheap alternatives: [Double - 1+D](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/cargadores-1/cargador-inteligente-para-baterias-de-litio-18650-de-36-37v-cargador-de-baterias-lipo-pol%C3%ADmero-3-7-detail), [Single - Suconel](https://suconel.com/nueva3/tienda/cargador-de-bateria-universal-li-ion-3-7v-dc-500ma/).
-- = 7.000-28.000 COP
+- = 15.000-28.000 COP
 
 ### Charger Notes ###
 - Want to investigate one that has variable voltage output to limit battery degradation over time (this is something that @olivervogelreed has mentioned).
