@@ -40,7 +40,7 @@ There needs to be careful considerations with exposed wires in the PCB design an
 
 ## Micro controller ##
 - 1x Arduino Uno such as [this](https://www.bigtronica.com/centro/sistemas-arduino/tarjetas-arduino/3-arduino-uno-smd-5053212000035.html?search_query=arduino&results=165) = 23.000 COP
-- Trying [Arduino Beetle](https://www.amazon.com/DFRobot-DFR0282-Beetle-Arduino-Compatible-Microcontroller/dp/B01B0IQFU4)
+- Trying [Arduino Beetle](https://www.amazon.com/DFRobot-DFR0282-Beetle-Arduino-Compatible-Microcontroller/dp/B01B0IQFU4). Datasheet [here](https://www.dfrobot.com/wiki/index.php/Beetle_SKU:DFR0282)
 
 ### Notes ###
 - To be replaced with smaller Arduino/PCB in future?
