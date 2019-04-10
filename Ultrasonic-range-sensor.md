@@ -43,8 +43,20 @@ After working adequately with this setup for some time, I have encountered a pro
 The Arduino Beetle appears to be a suitable microprocessor replacement for the Arduino Uno and can be purchased [here.](https://www.dfrobot.com/product-1075.html).
 A 3.7V, ~2000mAh battery meets the requirements for 12hour constant use, with maximum current draw from all devices. This requires a step-up voltage regulator to increase the voltage output to 5V (bought at bigtronica for $6000 COP).
 
+To do: Create functional strip board
+
 ## Incorprating into Unlimbited Arm
+
+### Initial Device Positioning
 
 The hand space is sufficient to fit the microprocessor, circuitary and battery pack. Thus far, I have just roughly cut holes that I think suitable for positioning of the button (where it cannot easily be knocked but can be easily accessed), sensor (position of most contact when picking up an object) and buzzer (closest to the patient’s ear, without the connecting wires moving during movement of the arm):
 
 ![Initial device positioning ](https://github.com/enable-medellin/general/blob/master/wiki_images/5E4383E1-1C4D-4BC0-B2C6-24B8F58266C3.jpeg)
+
+### Casing for Microprocesor, battery pack and all connections
+
+CAD design when strip board is ready. Ensure waterproof and access to batteries.
+
+### Edit Unlimbited CAD files 
+
+CAD work on exiting files to incorporate casing and devices etc.
