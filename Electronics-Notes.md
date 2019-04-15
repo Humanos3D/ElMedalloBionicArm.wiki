@@ -80,4 +80,4 @@ More expensive and larger - Maybe more efficient/less heat?
 ## Misc electronics ##
 - Wire = ~2.000 COP?
 - Solder = ~1.000 COP?
-- Breadboard/stripboard = ~5.000 COP?
+- Breadboard/stripboard = ~5.000 COP? - [Current Prototyping Board](https://www.bigtronica.com/poblado/herramienta-accesorios/protoboards-pcbs/1786-circuito-impreso-universal-47x73cm.html?search_query=protoboard&results=68)
