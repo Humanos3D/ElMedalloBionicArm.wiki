@@ -15,7 +15,7 @@ The current prosthetic eNABLE Medellin is pursuing for mechatronic modification 
 * Socket Arm must be printed as 2 parts on current printers (Large 3D printer may solve this issue)
 * The full arm does contain more components
 
-# OpenSCAD Modification to make Kwawu arm for easier preparation
+# OpenSCAD modification for easier Kwawu Arm preparation
 There is a modified version of the *Kwawu_2.0_Prosthetic_Arm-_Socket_Version.scad* file located [here](https://drive.google.com/open?id=1x7jZoN6s8e0NWkgt_-Ps--LYUw0ht4aN). Download the Kwawu Assembly folder and open the scad file following the rendering documentation already supplied. The key difference is that many components of the arm have been group together and be arranged for 3D printing. An example is the 5 FingerEnds parts have now been grouped as a single 'part' in OpenSCAD maning that generating STL's is now much faster. If you want to print a normal Kwawu arm **ignore the PowerBox 'part'**.
 
 # OpenSCAD Modification for Motor Mount
