@@ -1,5 +1,5 @@
 # Introduction to the Kwawu Arm
-The current hand we are working on is the [Kwawu (socket version)](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product) which we are modifying to contain 2-3 MG996R servos, 2-4 18650 batteries and some electronics. Below is a list of rough comparisons with the ArmPo and Unlimbited arm.
+The current prosthetic eNABLE is pursuing for mechatronic modification is the [Kwawu (socket version)](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product) which we are modifying to contain 2-3 MG996R servos, 2-4 18650 batteries and some electronics. Below is a list of rough comparisons with the ArmPo and Unlimbited arm justifying the choice to not use one of these existing designs.
 
 ### Pros: 
 * Offers and pinch AND power grip 
