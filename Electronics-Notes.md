@@ -9,6 +9,15 @@ $300 USD cap on components (~ 900.000 COP)
 - 2-3x TowerPro MG996R Servomotor. Source: [1+D](https://www.didacticaselectronicas.com/index.php/elementos-electromecanicos/motores-y-solenoides-1/servomotores-1/servo-digital-de-alto-torque-tower-pro-55g-servomotor-engranajes-met%C3%A1licos-detail), or [Bigtronica](https://www.bigtronica.com/centro/motores/servomotor/193-servomotor-estandar-de-alto-torque-mg996r-5053212001933.html?search_query=servo&results=19) = 48.000-72.000 COP total
 
 ## Batteries ##
+
+### New Idea
+- 2x [1800mAh 3.7 V Li-Po batteries](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-po/1575-bateria-li-po-37v-1800mah-5053212015756.html) in series = 40.000 COP
+  - May need higher capacity alternative?
+- 2x [these](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-po/610-cargador-baterias-li-ion-con-salida-5053212006105.html) to charge = 6.000 COP
+  - Ideally would get a single system that can charge 2 cells at once (talk to Julian about this?)
+
+
+### Old system
 - 2x 3.7V 18650 Li-ion batteries batteries in series. Currently using 2200mAh capacity (14 mil each from Suconel). Also available in [3000mAh](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/recargables-1/tipo-lipo-1/3-7v/18650-bater%C3%ADa-pila-recargable-litio-pol%C3%ADmero-lipo-3-7v-1s-detail), [4000mAh](https://suconel.com/nueva3/tienda/bateria-recargable-3-7v-4000mah-con-circuito-de-proteccion-de-descarga/), [4800mAh](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-ion/1850-bateria-litio-ion-18650-4800mah-5053212018504.html?search_query=18650&results=24) or [9800mAh](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-ion/277-bateria-litio-ion-18650-9800mah-5053212002770.html?search_query=18650&results=24) (unsure of battery qualities and if they have surge protection etc. at this price, may need to test) = ~20.000-36.000 COP total
 - [18650 dual battery holder](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/portabaterias/base-para-bateria-2-portapilas-portabater%C3%ADas-holder-base-bater%C3%ADas-18650-serie-soporte-detail) = 2.800 COP
 - 2x spare 18650s (see links above). To carry around with them and replace on arm as needed OR leave charging at home while they are out for the day. = Another 20.000-32.000 COP
