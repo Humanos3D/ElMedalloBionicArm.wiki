@@ -22,24 +22,24 @@ $300 USD cap on components (~ 900.000 COP)
 - [18650 dual battery holder](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/portabaterias/base-para-bateria-2-portapilas-portabater%C3%ADas-holder-base-bater%C3%ADas-18650-serie-soporte-detail) = 2.800 COP
 - 2x spare 18650s (see links above). To carry around with them and replace on arm as needed OR leave charging at home while they are out for the day. = Another 20.000-32.000 COP
 
-### 18650 Charger ###
+#### 18650 Charger
 1. [2-battery USB charger - Regulated](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/cargadores-1/cargador-balanceado-para-baterias-de-litio-18650-1-cargador-de-baterias-lipo-litio-pol%C3%ADmero-detail)
 2. [2-battery wall charger](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-ion/532-cargador-a-110vac-para-2-pilas-18650-5053212005320.html?search_query=18650+cargador&results=15)
 3. Also have 2nd option that is combination of [battery holder](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/portabaterias/base-para-bateria-4-portapilas-portabaterias-holder-18650-bater%C3%ADas-soporte-detail) and FC-75 charging chip (available at DidactasElectronicas). Chargeable via microUSB.) Not recommended to give out to patients.
 - Cheap alternatives: [Double - 1+D](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/cargadores-1/cargador-inteligente-para-baterias-de-litio-18650-de-36-37v-cargador-de-baterias-lipo-pol%C3%ADmero-3-7-detail), [Single - Suconel](https://suconel.com/nueva3/tienda/cargador-de-bateria-universal-li-ion-3-7v-dc-500ma/).
 - = 15.000-28.000 COP
 
-### Charger Notes ###
+#### Charger Notes
 - Want to investigate one that has variable voltage output to limit battery degradation over time (this is something that @olivervogelreed has mentioned).
 
-### Expected Battery Life ###
+#### Expected Battery Life
 - Battery energy capacity: 2 * 2200-4000 mAh * 3.7 V = 58-106 kJ
 - Worst-case motor power usage: 3 * 6 V * 1.4 A (stall current, will be less than this) = 25.2 Watts
 - Voltage regulator efficiency = 60-70% (for L7805, L7806 or LM323) up to ~90% for some of the other ones.
 - 25-60 minute estimated run time (2200-4000 mAh battery and 60-90% efficient voltage regulator) under peak power usage (all 3 motors moving constantly under full load).
 - We want  >12 hours active under "normal usage conditions" (determine what these are exactly) and <8 hours charge time
 
-### Safety Notes ###
+#### Safety Notes
 The 18650 batteries can be quite dangerous and there is a high risk of fire of excessive heating in the event of a short circuit. Good 18650's will come with internal fuses but cheap ones may not (even if they claim otherwise!)
 
 There needs to be careful considerations with exposed wires in the PCB design and making sure they never come into contact with the battery housing. Oliver would suggest integrating the following:
