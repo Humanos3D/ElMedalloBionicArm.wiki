@@ -14,6 +14,7 @@ $300 USD cap on components (~ 900.000 COP)
 - 2x [1800mAh 3.7 V Li-Po batteries](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-po/1575-bateria-li-po-37v-1800mah-5053212015756.html) in series = 40.000 COP
   - May need higher capacity alternative?
 - 2x [these](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-po/610-cargador-baterias-li-ion-con-salida-5053212006105.html) to charge = 6.000 COP
+- 2x microUSB cables?
   - Ideally would get a single system that can charge 2 cells at once (talk to Julian about this?)
 
 
