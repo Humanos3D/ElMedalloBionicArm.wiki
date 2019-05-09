@@ -6,17 +6,18 @@ OVERVIEW PARAGRAPH HERE
 
 
 1. Preperation
-    - [Parts List]
-    - [Kwawu Preperation]
-    - [Socket Preperation]
+    - [Parts List] - Mark
+    - [Kwawu Preperation] - Oliver
+    - [Socket Preperation] - Mohith
 1. Manufacture
-    - [Printing]
-    - [Circuitry]
-    - [Loading Code]
+    - [Printing] - Oliver
+    - [Circuitry] - Mark
+    - [EMG Calibration] - Ben
+    - [Loading Code] - Mark
       - Parameters to set up, EMG thresholds etc.
 1. Assembly
-    - [Assembling Kwawu Arm]
-    - [Assembling Mechatronic Components]
+    - [Assembling Kwawu Arm] - Oliver
+    - [Assembling Mechatronic Components] - Oliver
 1. User Guide
-    - [Functionality Explanation]
-    - [Physiotherapy Info]
+    - [Functionality Explanation] - Mark/Oliver
+    - [Physiotherapy Info] - ?
