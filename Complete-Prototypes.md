@@ -14,7 +14,9 @@ OVERVIEW PARAGRAPH HERE
 1. Assembly
     - [Circuitry]
     - [Loading Code]
+      - Parameters to set up, EMG thresholds etc.
     - [Assembling Kwawu Arm]
     - [Assembling Mechatronic Components]
 1. User Guide
-
+    - [Functionality Explanation]
+    - [Physiotherapy Info]
