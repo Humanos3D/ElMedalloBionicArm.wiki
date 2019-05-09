@@ -6,15 +6,15 @@ OVERVIEW PARAGRAPH HERE
 
 
 1. Preperation
-  - [Parts List]
-  - [Kwawu Preperation]
-  - [Socket Preperation]
+    - [Parts List]
+    - [Kwawu Preperation]
+    - [Socket Preperation]
 1. Printing
-  - [Kwawu]
+    - [Kwawu]
 1. Assembly
-  - [Circuitry]
-  - [Loading Code]
-  - [Assembling Kwawu Arm]
-  - [Assembling Mechatronic Components]
+    - [Circuitry]
+    - [Loading Code]
+    - [Assembling Kwawu Arm]
+    - [Assembling Mechatronic Components]
 1. User Guide
 
