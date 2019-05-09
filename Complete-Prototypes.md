@@ -9,12 +9,12 @@ OVERVIEW PARAGRAPH HERE
     - [Parts List]
     - [Kwawu Preperation]
     - [Socket Preperation]
-1. Printing
-    - [Kwawu]
-1. Assembly
+1. Manufacture
+    - [Printing]
     - [Circuitry]
     - [Loading Code]
       - Parameters to set up, EMG thresholds etc.
+1. Assembly
     - [Assembling Kwawu Arm]
     - [Assembling Mechatronic Components]
 1. User Guide
