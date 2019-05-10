@@ -38,11 +38,51 @@ Be prepared to sand, file and generally finish the parts. If you oriented the fi
 If the hand is printed small the holes for the strings can close from stringing during the printing process. Galvanized Picture hanging wire comes in many sizes at the local hardware store. It is generally stiff enough to force through the holes to open them up. In some cases you can force the wire through the opening then heat it with a solder iron and move it around to smooth the inside of the channels.
 
 Clean the threads with a metal bolt or a Tap tool. The top of the palm has threads matching the setting in OpenSCAD. Try screwing the bolts in just the top of the palm. You may need to heat the bolt to help clean the plastic threads.
-
-# Assembling the Hand
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-HandRender.jpg" width="400" align="middle"> 
+# Assembly
+## Assembling the Hand
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-HandRender.jpg" width="500"> 
 
 Arrange the finger pieces in order that they will fit on the hand. Each of the finger parts is different so you will want to be sure you have the right pieces in the correct order before you begin assembling the hand.
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-FingerNumber.jpg" width="500"> 
+
+> Note: The finger pieces have numbers embossed in them. These correspond to the finger numbers 1 to 5 starting with the thumb.
+
+>The finger hinges only vary in length. So you can generally figure out which hinge is which by which hinge fits correctly in the finger slot.
+
+>The hinge should fit snugly. Depending on your printer you may need to print the hinge slightly larger or slightly smaller to get a snug fit.
+
+## Assembling The Forearm
+Use thick CA glue such as Superglue or two-part epoxy to adhere the two forearm pieces together. Use the toothpick to spread a small amount of glue along the connecting edges of the arm pieces. Two part epoxy sometimes works better than superglue, depending on the type of plastics.
+
+For PLA you can create a slurry of PLA and chloroform to bond the 2 pieces together, if you use this method make sure to do it in a well ventilated area. 
+
+## Thermoforming the Cuff
+At this point before thermoforming you can trace and cut the foam to fit inside the cuff. Do NOT adhere the foam until after thermoforming. There is no form for the cuff. Just make sure when you form the cuff you use the end of the forearm to make sure the bolt holes line up.
+
+>NOTE: This document will not review how to thermoform, there are many videos online. Basically you heat the plastic until it is soft, form it, and wait of the plastic to cool in its new shape. Repeat until desired shape is created. PLA can be thermoformed using boiling water. PETG will require a heat gun to thermoform.
+
+## Stringing The Hand
+
+*TODO*
+
+## Attaching Arm to Hand
+Screw the wrist bolt into the hand. Then put the 3D printed Wrist Compression Bushing over the wrist bolt and screw the arm on. Make sure the flat side is towards the hand and the open side towards the arm. The outer rim of the bushing will fit over the arm covering the gap. The Wrist Compression Bushing allows the recipient to adjust the position of the hand by 1/4 turn in either direction and still hold position.
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-ArmBolt.jpg" width="500"> 
+
+You can cut a washer out of the foam you are using for the lining rather then the TPU printed Bushing. The important thing is that the foam provides enough compression to hold the hand at various angles.
+
+## Attach the Palm Top
+Run the string from the whippletree in the hand down the center of the Wrist Bolt. Use the Palm bolts to screw the top and bottom together. Take care to make sure the knuckle hinges have seated properly on both sides of the palm. I recommend store bought Nylon bolts to hold the palm together. They are durable and lighter than metal.
+
+## Fingertips and Palm Grip
+Follow the instructions for the Plasti Dip and Plasti Dip Primer to paint on the fingertips and the entire palm grip area. It is durable when used with the primer. I tend to follow the instructions to use a brush and paint the Plasti-dip on two layers.
+
+Lee Tippi gel fingertips can be stretched over each finger and thumb tip to provide a soft and tacky surface for an improved grip. Lee Tippi gel finger tips provide a very good grips though tend to wear out in a few months.
+
+
+
 
 
 
