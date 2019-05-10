@@ -1,6 +1,6 @@
 # Introduction
 
-This chapter covers assembly of the majority of pieces of the Kwawu arm not including any electronic/mechatronic components, this will mostly cover the assembly and stringing of the hand and its attachment to the arm component. This document assumes that you have all the components ready and [printed](Printing). 
+This chapter covers assembly of the majority of pieces of the Kwawu arm not including any electronic/mechatronic components, this will mostly cover the assembly and stringing of the hand and its attachment to the arm component. This document assumes that you have all the components [ready and printed](Printing). 
 
 > The majority of the documentation here was copied from the "Printing and Assembly of Kwawu Arm 2.0 Socket Version" pdf which was written by Jacquin Buchanan, the original files can be found [here](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product).
 
@@ -15,6 +15,7 @@ This chapter covers assembly of the majority of pieces of the Kwawu arm not incl
 ## Tools for Assembly
 ### Required Tools
 We tried to keep the required tools list as short as possible.
+- Sandpaper for cleaning up parts after printing
 - Thick CA glue such as Super glue for assembling the forearm and sealing the knots in the fishing line. Two part epoxy can be used to assemble arm pieces.
 - Phillips head screwdriver to fit the tensioner bolts.
 - Hexagonal Allen wrench or Robertson square head drive. Depends if you use metal purchased bolts or the 3d printed bolts.
@@ -27,10 +28,7 @@ We tried to keep the required tools list as short as possible.
 - A pair of needle nose pliers can come in handy.
 - A heat gun is very useful for thermoforming. And some leather gloves to handle the hot plastic. (This replaces the required boiling water)
 - Plasti Dip - clear. I paint this on the fingertips and the entire palm grip area. It is durable when used with the primer.
-- A thread Tap tool is handy. You can always heat a metal
-bolt and use it to clean the threads in the plastic. But a
-tapping tool is made to do this. You likely will only need
-a few sizes.
+- A thread Tap tool is handy. You can always heat a metal bolt and use it to clean the threads in the plastic. But a tapping tool is made to do this. You likely will only need a few sizes.
 
 ## Preparing the Printed Parts 
 Be prepared to sand, file and generally finish the parts. If you oriented the finger phalanx as suggested you will need to sand the curved back end of the parts. Added supports and spreading will mean the back is not round.
@@ -46,11 +44,7 @@ Arrange the finger pieces in order that they will fit on the hand. Each of the f
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-FingerNumber.jpg" width="500"> 
 
-> Note: The finger pieces have numbers embossed in them. These correspond to the finger numbers 1 to 5 starting with the thumb.
-
->The finger hinges only vary in length. So you can generally figure out which hinge is which by which hinge fits correctly in the finger slot.
-
->The hinge should fit snugly. Depending on your printer you may need to print the hinge slightly larger or slightly smaller to get a snug fit.
+> Note: The finger pieces have numbers embossed in them. These correspond to the finger numbers 1 to 5 starting with the thumb. The finger hinges only vary in length. So you can generally figure out which hinge is which by which hinge fits correctly in the finger slot. The hinge should fit snugly. Depending on your printer you may need to print the hinge slightly larger or slightly smaller to get a snug fit. This could be anywhere between 90%-115% scale, make sure you only scale along 2 axes to keep the length of the hinges the same if this is required. 
 
 ## Assembling The Forearm
 Use thick CA glue such as Superglue or two-part epoxy to adhere the two forearm pieces together. Use the toothpick to spread a small amount of glue along the connecting edges of the arm pieces. Two part epoxy sometimes works better than superglue, depending on the type of plastics.
