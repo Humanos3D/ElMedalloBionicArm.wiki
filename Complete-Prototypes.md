@@ -13,10 +13,10 @@ Before starting please read each of the articles here understand the full proces
 
 1. Preperation
     - [Parts List] - Mark
-    - [Kwawu Preperation] - Oliver
+    - [File Preperation](File-Preperation) - Oliver
     - [Socket Preperation] - Mohith
 1. Manufacture
-    - [Printing] - Oliver
+    - [Printing](Printing) - Oliver
     - [Circuitry] - Mark
     - [EMG Calibration] - Ben
     - [Loading Code] - Mark
@@ -29,4 +29,4 @@ Before starting please read each of the articles here understand the full proces
     - [Physiotherapy Info] - ?
 1. Future Work 
     - [Suggestions to Future Volunteers]
-    - [Research Findings for Wider Enable Community] **lower priority**
+    - [Development Findings for Wider Enable Community](Developmental-Findings) **lower priority**
