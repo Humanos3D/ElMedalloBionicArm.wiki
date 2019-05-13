@@ -13,20 +13,20 @@ Before starting please read each of the articles here understand the full proces
 
 1. Preperation
     - [Parts List] - Mark
-    - [File Preperation](File-Preperation) - Oliver
+    - [File Preperation](V1-File-Preperation) - Oliver
     - [Socket Preperation] - Mohith
 1. Manufacture
-    - [Printing](Printing) - Oliver
+    - [Printing](V1-Printing) - Oliver
     - [Circuitry] - Mark
     - [EMG Calibration] - Ben
     - [Loading Code] - Mark
       - Parameters to set up, EMG thresholds etc.
 1. Assembly
-    - [Assembling Kwawu Arm](Assembling-Kwawu-Arm)
+    - [Assembling Kwawu Arm](V1-Assembling-Kwawu-Arm)
     - [Assembling Mechatronic Components] - Oliver
 1. User Guide
     - [Functionality Explanation] - Mark/Oliver
     - [Physiotherapy Info] - ?
 1. Future Work 
     - [Suggestions to Future Volunteers]
-    - [Development Findings for Wider Enable Community](Developmental-Findings) **lower priority**
+    - [Development Findings for Wider Enable Community](V1-Developmental-Findings) **lower priority**
