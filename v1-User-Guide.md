@@ -1,0 +1,1 @@
+We should take heavy inspiration from this : [https://openbionics.com/hero-arm-user-guide/](https://openbionics.com/hero-arm-user-guide/)
