@@ -8,8 +8,11 @@ This document is not designed for people interested in pursuing the design we ha
 
 ### Potentially Interested Parties
 UMD e-NABLE Chapter
+
 #Fabrilab (casilvaca@unal.edu.co)
+
 http://enablingthefuture.org/2016/03/25/e-nabling-myo-band-arm-control-%E2%80%A2-team-uw-bothel/
+
 contact@e-nable.fr  (old email, may not be interested anymore)
 
 
