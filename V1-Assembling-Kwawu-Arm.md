@@ -1,6 +1,6 @@
 # Introduction
 
-This chapter covers assembly of the majority of pieces of the Kwawu arm not including any electronic/mechatronic components, this will mostly cover the assembly and stringing of the hand and its attachment to the arm component. This document assumes that you have all the components [ready and printed](Printing). 
+This chapter covers assembly of the majority of pieces of the Kwawu arm not including any electronic/mechatronic components, this will mostly cover the assembly and stringing of the hand and its attachment to the arm component. This document assumes that you have all the components [ready and printed](V1-Printing). 
 
 > The majority of the documentation here was copied from the "Printing and Assembly of Kwawu Arm 2.0 Socket Version" pdf which was written by Jacquin Buchanan, the original files can be found [here](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product).
 
