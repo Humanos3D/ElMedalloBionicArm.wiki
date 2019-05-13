@@ -7,14 +7,7 @@ This document lays out the findings of a small team working part time for ~4 mon
 This document is not designed for people interested in pursuing the design we have created but for people wishing to pursue their own low-cost robotic arm designs. This document should give you a big head start in component selection and speed up your initial research and experimentation process. 
 
 ### Potentially Interested Parties
-UMD e-NABLE Chapter
-
-#Fabrilab (casilvaca@unal.edu.co)
-
-http://enablingthefuture.org/2016/03/25/e-nabling-myo-band-arm-control-%E2%80%A2-team-uw-bothel/
-
-contact@e-nable.fr  (old email, may not be interested anymore)
-
+Please see [this issue](https://github.com/enable-medellin/robotic-arm/issues/34)
 
 
 ### Sensor Selection
