@@ -72,13 +72,17 @@ First screw the servo motors into the 'Motor Box' component. Once they are mount
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor2.jpg" width="300"> 
 
+## Attaching the Hand
+
 Screw the wrist bolt into the forearm. Then put the 3D printed Wrist Compression Bushing over the
 wrist bolt and screw the hand on. Make sure the flat side is towards the hand and the open side
 towards the arm. The outer rim of the bushing will fit over the arm covering the gap. The Wrist
 Compression Bushing allows the recipient to adjust the position of the hand by 1/4 turn in either
-direction and still hold position.
+direction and still hold position. You can cut a washer out of the foam you are using for the lining rather then the TPU printed Bushing. The important thing is that the foam provides enough compression to hold the hand at various angles.
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor3.jpg" width="600"> 
+
+## Tie the Tendons into the Motors
 
 Then thread the string through the wrist bolt and tie them onto the printed servo horns as shown in the image below. You want to leave about 5-10cm of slack between where you tie the knots and where the servo horns will mount to the motors to facilitate easy knot tying but without excess string. 
 
@@ -93,14 +97,6 @@ Once you have tied all the strings to the horns (1.) rotate them to tighten the 
 >The recommended way to tie the knots is show below. This is a simple knot that is easy to tie that will hold very well. The only downside is that the knot is difficult to take apart and it is often easier to cut the knot off and tie it again assuming you have enough excess string. 
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor4.jpg" width="400" align="middle"> 
-
-
-## Attaching Arm to Hand
-Screw the wrist bolt into the hand. Then put the 3D printed Wrist Compression Bushing over the wrist bolt and screw the arm on. Make sure the flat side is towards the hand and the open side towards the arm. The outer rim of the bushing will fit over the arm covering the gap. The Wrist Compression Bushing allows the recipient to adjust the position of the hand by 1/4 turn in either direction and still hold position.
-
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-ArmBolt.jpg" width="500"> 
-
-You can cut a washer out of the foam you are using for the lining rather then the TPU printed Bushing. The important thing is that the foam provides enough compression to hold the hand at various angles.
 
 ## Attach the Palm Top
 Run the string from the whippletree in the hand down the center of the Wrist Bolt. Use the Palm bolts to screw the top and bottom together. Take care to make sure the knuckle hinges have seated properly on both sides of the palm. I recommend store bought Nylon bolts to hold the palm together. They are durable and lighter than metal.
