@@ -61,8 +61,29 @@ At this point before thermoforming you can trace and cut the foam to fit inside 
 >NOTE: This document will not review how to thermoform, there are many videos online. Basically you heat the plastic until it is soft, form it, and wait of the plastic to cool in its new shape. Repeat until desired shape is created. PLA can be thermoformed using boiling water. PETG will require a heat gun to thermoform.
 
 ## Stringing The Hand
+The hand is strung using the recommended Nylon Fishing which will be referred to as 'string' in the rest of this guide. 
 
-*TODO*
+>NOTE: The unpowered version of the Kwawu Arm that this arm is modelled from was originally strung using a different method. There are 5 places on the inside of the palm with holes that allow the string to be tied off in the palm. *Ignore these holes* as they are not used.
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Stringing.jpg" height="500"> 
+
+### Fingers
+Red, Orange, Purple and Pink Strings.
+
+1. Thread the string through a corresponding hole in the palm.
+1. Thread it through the matching phalanx channel and hole.
+1. Thread it through the finger end, back through the other phalanx channel and through the palm hole.
+1. Tie off on the whippletree, you want the whippletree to be as close to the front of the palm interior as possible without it putting any pressure on the fingers. A few millimeters of clearance is ideal.
+1. Repeat for the other 3 fingers
+
+### Thumb
+1. Thread the string through a corresponding hole in the palm.
+1. Thread it through the matching phalanx channel and hole.
+1. Thread it through the thumb end, back through the other phalanx channel and through the palm hole.
+1. Tie the string off in a loop 
+1. Get another length of string and tie it to the loop
+
+Once you have finished tug on each of the strings to ensure that the pairs of fingers are balance, that the fingers can pull in fully and that there are no other issues.
 
 ## Mounting the Motors
 
@@ -84,7 +105,7 @@ direction and still hold position. You can cut a washer out of the foam you are 
 
 ## Tie the Tendons into the Motors
 
-Then thread the string through the wrist bolt and tie them onto the printed servo horns as shown in the image below. You want to leave about 5-10cm of slack between where you tie the knots and where the servo horns will mount to the motors to facilitate easy knot tying but without excess string. 
+Thread the string through the wrist bolt and tie them onto the printed servo horns as shown in the image below. You want to leave about 5-10cm of slack between where you tie the knots and where the servo horns will mount to the motors to facilitate easy knot tying but without excess string. 
 
 Tie the thumb string on last as it needs some slack relative to the fingers on the same horn. This is because the thumb needs a relatively small amount of string to be pulled for it to fully close compared to the fingers. I would advise rotating the servo in your hand to assess the amount of extra slack the thumb needs in order for the thumb and fingers to fully close simultaneously. 
 
