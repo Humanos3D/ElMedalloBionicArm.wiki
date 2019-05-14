@@ -10,6 +10,7 @@ This chapter covers assembly of the majority of pieces of the Kwawu arm not incl
 - 3/8” Thick Self-Adhesive Firm Foam. This lines the inside of the Forearm and the Cuff. Medical grade foam is better. Inexpensive foam can grow mold, and deteriorate over extended use. I often use neoprene as a washable durable compromise.
 - 8 x Velcro straps, 8” to 12” long, 1” wide, non-elastic (often sold as cable straps). You may prefer 2” wide straps of the same type.
 - Metal or Nylon bolts. I recommend you use metal or store bought nylon bolts instead of the 3D printed ones. For the Elbow I recommend a Metal bolt. To hold the palm together I recommend store bought Nylon bolts (they are lighter than metal and durable). You may choose to use the printed ones for esthetic reasons in the palm and elbow. All the bolt threads are generated as standard ISO metric sizes.
+- 10mm small threaded screws
 - ThreadLocker Blue Gel. Recommended to put on the bolt threads so they do not work loose. You can use glue if you do not have this.
 
 ## Tools for Assembly
@@ -47,6 +48,9 @@ Arrange the finger pieces in order that they will fit on the hand. Each of the f
 > Note: The finger pieces have numbers embossed in them. These correspond to the finger numbers 1 to 5 starting with the thumb. The finger hinges only vary in length. So you can generally figure out which hinge is which by which hinge fits correctly in the finger slot. The hinge should fit snugly. Depending on your printer you may need to print the hinge slightly larger or slightly smaller to get a snug fit. This could be anywhere between 90%-115% scale, make sure you only scale along 2 axes to keep the length of the hinges the same if this is required. 
 
 ## Assembling The Forearm
+
+If you are lucky enough to have a printer that is big enough to print the arm as 1 piece this section can be skipped. 
+
 Use thick CA glue such as Superglue or two-part epoxy to adhere the two forearm pieces together. Use the toothpick to spread a small amount of glue along the connecting edges of the arm pieces. Two part epoxy sometimes works better than superglue, depending on the type of plastics.
 
 For PLA you can create a slurry of PLA and chloroform to bond the 2 pieces together, if you use this method make sure to do it in a well ventilated area. 
@@ -59,6 +63,35 @@ At this point before thermoforming you can trace and cut the foam to fit inside 
 ## Stringing The Hand
 
 *TODO*
+
+## Mounting the Motors
+
+First screw the servo motors into the 'Motor Box' component. Once they are mounted rotate the servos to their neutral position as shown below, in operation the servos will move in opposite directions to close the fingers. Then insert the mounted servos into the forearm.
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor1.jpg" width="300"> 
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor2.jpg" width="300"> 
+
+Screw the wrist bolt into the forearm. Then put the 3D printed Wrist Compression Bushing over the
+wrist bolt and screw the hand on. Make sure the flat side is towards the hand and the open side
+towards the arm. The outer rim of the bushing will fit over the arm covering the gap. The Wrist
+Compression Bushing allows the recipient to adjust the position of the hand by 1/4 turn in either
+direction and still hold position.
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor3.jpg" width="300"> 
+
+Then thread the string through the wrist bolt and tie them onto the printed servo horns. You want to leave about 5-10cm of slack between where you tie the knots and where the servo horns will mount to the motors to facilitate easy knot tying but without excess string. On one horn tie only the string corresponding to the first 2 fingers and tie the thumb and last 2 fingers to the other horn as seen below. Tie the thumb string on last, you want to tie the thumb on with some slack relative to the fingers on the same horn. This is because the thumb needs a relatively small amount of string to be pulled for it to full close while the hand needs lots. I would advise rotating the servo in your hand to assess the amount of extra slack the thumb needs in order for the thumb and fingers to close at the same point. 
+
+Once you have tied all the strings to the horns 1. rotate them to tighten the string and 2. press them onto the servos. The strings should be slightly tight without pulling in any of the fingers and all strings should run between the 2 servos as the horns will be rotating in opposite directions to close the fingers.  Screw the horns into the servos using the bolts supplied with the servo. 
+
+>The recommended way to tie the knots is show below. This is a simple knot that is easy to tie that will hold very well. The only downside is that the knot is difficult to take apart and it is often easier to cut the knot off and tie it again assuming you have enough excess string. 
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor4.jpg" width="300"> 
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor5.jpg" width="300"> 
+
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor6.jpg" width="600"> 
 
 ## Attaching Arm to Hand
 Screw the wrist bolt into the hand. Then put the 3D printed Wrist Compression Bushing over the wrist bolt and screw the arm on. Make sure the flat side is towards the hand and the open side towards the arm. The outer rim of the bushing will fit over the arm covering the gap. The Wrist Compression Bushing allows the recipient to adjust the position of the hand by 1/4 turn in either direction and still hold position.
