@@ -1,6 +1,6 @@
 # Introduction
 
-This chapter assumes you have already followed the instructions in the [File Preparation](v1-File-Preparation) chapter. If you are making a custom socket you should also have 2 STL's from the [Socket Preparation](v1-Socket-Preparation) chapter. You should have a collection of correctly sized STL files. 
+This chapter assumes you have already followed the instructions in the [File Preparation](v1-File-Preparation) chapter and if you are making a custom socket the instructions from the [Socket Preparation](v1-Socket-Preparation) chapter. You should have a collection of correctly sized STL files. 
 
 > The majority of the documentation here was copied from the "Printing and Assembly of Kwawu Arm 2.0 Socket Version" pdf which was written by Jacquin Buchanan, the original files can be found [here](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product).
 
