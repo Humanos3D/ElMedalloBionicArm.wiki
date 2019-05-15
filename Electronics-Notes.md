@@ -18,12 +18,24 @@ $300 USD cap on components (~ 900.000 COP)
 - 2x 1kOhm resistors
 - 1x Push button
 - 2x toggle switches
-- Solder = ~1.000 COP?
 - Breadboard/stripboard = ~5.000 COP? - [Current Prototyping Board](https://www.bigtronica.com/poblado/herramienta-accesorios/protoboards-pcbs/1786-circuito-impreso-universal-47x73cm.html?search_query=protoboard&results=68)
 - Jaxa plugs
+- Foam
 
-## Tools
+## Tools Needed
 - Soldering iron
+  - Solder
+- Hot glue gun
+  - Glue
+- Wire cutters
+
+## Recommended tools
+- Wire strippers
+- Long-nosed pliers
+- Temperature adjustable soldering iron
+- Craft-knife/scalpel
+- Soldering station
+  - With clips, magnifying glass, light etc.
 
 # Alternatives
 ## Battery system
