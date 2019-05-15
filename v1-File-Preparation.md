@@ -6,7 +6,7 @@ This document will walk you though using OpenSCAD to size and make printable STL
 
 # Downloading Files
 
-All the nessecary files 
+All the necessary files can be grabbed from [this google drive folder](https://drive.google.com/open?id=1CufatETLfvskZKFem2g0fc4aHEKKoFIL). The "development files" folder can be ignored, this is for continued development of the bionic prosthetic within the eNABLE community and is not needed for a regular assembly. 
 
 # Downloading and Installing OpenSCAD
 1. Download and install OpenSCAD. You need the latest development snapshot to be able to use the customizer feature. Unlike the old stable version which has a yellow program icon, the development snapshot has a blue icon. You can find it here: [http://www.openscad.org/downloads.html#snapshots](http://www.openscad.org/downloads.html#snapshots)
@@ -103,6 +103,8 @@ You will have to select each part to preview then press Render, and then Save ST
 > NOTE: The render button can take a long time for some parts (20 minutes or more).
 
 The parts contained in the folder "ready_for_print" do not need to be rendered in OpenSCAD, these files can be loaded directly into a slicer and printed, you will need 1 copy of each of these to assemble the bionic prosthetic. 
+
+# Exporting Files for Socket Preparation
 
 Have Fun!
 
