@@ -2,7 +2,7 @@
 
 This document will walk you though using OpenSCAD to size and make printable STL files for the Kwawu Arm 2.0. You should already have the required patient measurements from the [Patient Information](v1-Patient-Information) document. This document will not cover how to make a custom socket using Fusion 360, that is a [seperate guide](v1-Socket-Preparation). 
 
-> The majority of the documentation here was copied from the "Printing and Assembly of Kwawu Arm 2.0 Socket Version" pdf which was written by Jacquin Buchanan, the original files can be found [here](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product).
+> The majority of the documentation here was copied from the "Using OpenSCAD to Render Kwawu Arm 2.0 - Socket_Version" pdf which was written by Jacquin Buchanan, the original files can be found [here](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product).
 
 # Downloading Files
 
