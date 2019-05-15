@@ -81,6 +81,8 @@ More expensive and larger - Maybe more efficient/less heat?
 - Light and small
 - Cheap (< 10.000 COP?)
 
+## Sensors
+- 2x [OY EMG sensor Motion](https://www.dfrobot.com/product-1661.html) - $37.50 USD (~120.000 COP) each = ~240.000 COP total
 
 ## Misc electronics ##
 - Wire = ~2.000 COP?
@@ -89,8 +91,8 @@ More expensive and larger - Maybe more efficient/less heat?
 - 2x switches
 - Solder = ~1.000 COP?
 - Breadboard/stripboard = ~5.000 COP? - [Current Prototyping Board](https://www.bigtronica.com/poblado/herramienta-accesorios/protoboards-pcbs/1786-circuito-impreso-universal-47x73cm.html?search_query=protoboard&results=68)
+- Jaxa plugs
 
 
 ## Tools
 - Soldering iron
-- 
