@@ -40,5 +40,5 @@ Before starting please read each of the articles here understand the full proces
     - [User Guide](v1-User-Guide) - Mark/Oliver
     - [Physiotherapy Info] - ?
 1. Future Work 
-    - [Suggestions to Future Volunteers](v1-Future-Work)
     - [Development Findings for Wider Enable Community](v1-Developmental-Findings) **lower priority**
+    - For eNABLE Volunteers, check the GitHub issues page, suggestions for continued developing are listed there. 
