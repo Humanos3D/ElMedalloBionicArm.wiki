@@ -82,7 +82,7 @@ More expensive and larger - Maybe more efficient/less heat?
 - Cheap (< 10.000 COP?)
 
 ## Sensors
-- 2x [OY EMG sensor Motion](https://www.dfrobot.com/product-1661.html) - $37.50 USD (~120.000 COP) each = ~240.000 COP total
+- 2x ["Gravity" Analog EMG sensor by OY Motion](https://www.dfrobot.com/product-1661.html) - $37.50 USD (~120.000 COP) each = ~240.000 COP total
 
 ## Misc electronics ##
 - Wire = ~2.000 COP?
