@@ -6,24 +6,14 @@ $300 USD cap on components (~ 900.000 COP)
 
 # Parts #
 ## Motors ##
-- 2-3x TowerPro MG996R Servomotor. Source: [1+D](https://www.didacticaselectronicas.com/index.php/elementos-electromecanicos/motores-y-solenoides-1/servomotores-1/servo-digital-de-alto-torque-tower-pro-55g-servomotor-engranajes-met%C3%A1licos-detail), or [Bigtronica](https://www.bigtronica.com/centro/motores/servomotor/193-servomotor-estandar-de-alto-torque-mg996r-5053212001933.html?search_query=servo&results=19) = 48.000-72.000 COP total
+- 2x TowerPro MG996R Servomotor. Source: [1+D](https://www.didacticaselectronicas.com/index.php/elementos-electromecanicos/motores-y-solenoides-1/servomotores-1/servo-digital-de-alto-torque-tower-pro-55g-servomotor-engranajes-met%C3%A1licos-detail), or [Bigtronica](https://www.bigtronica.com/centro/motores/servomotor/193-servomotor-estandar-de-alto-torque-mg996r-5053212001933.html?search_query=servo&results=19) = 48.000-72.000 COP total
 
 ## Batteries ##
-
-### New Idea
-- 2x [1800mAh 3.7 V Li-Po batteries](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-po/1575-bateria-li-po-37v-1800mah-5053212015756.html) in series = 40.000 COP
-  - May need higher capacity alternative?
-- 2x [these](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-po/610-cargador-baterias-li-ion-con-salida-5053212006105.html) to charge = 6.000 COP
-- 2x microUSB cables?
-  - Ideally would get a single system that can charge 2 cells at once (talk to Julian about this?)
-
-
-### Old system
 - 2x 3.7V 18650 Li-ion batteries batteries in series. Currently using 2200mAh capacity (14 mil each from Suconel). Also available in [3000mAh](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/recargables-1/tipo-lipo-1/3-7v/18650-bater%C3%ADa-pila-recargable-litio-pol%C3%ADmero-lipo-3-7v-1s-detail), [4000mAh](https://suconel.com/nueva3/tienda/bateria-recargable-3-7v-4000mah-con-circuito-de-proteccion-de-descarga/), [4800mAh](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-ion/1850-bateria-litio-ion-18650-4800mah-5053212018504.html?search_query=18650&results=24) or [9800mAh](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-ion/277-bateria-litio-ion-18650-9800mah-5053212002770.html?search_query=18650&results=24) (unsure of battery qualities and if they have surge protection etc. at this price, may need to test) = ~20.000-36.000 COP total
 - [18650 dual battery holder](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/portabaterias/base-para-bateria-2-portapilas-portabater%C3%ADas-holder-base-bater%C3%ADas-18650-serie-soporte-detail) = 2.800 COP
 - 2x spare 18650s (see links above). To carry around with them and replace on arm as needed OR leave charging at home while they are out for the day. = Another 20.000-32.000 COP
 
-#### 18650 Charger
+### 18650 Charger
 1. [2-battery USB charger - Regulated](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/cargadores-1/cargador-balanceado-para-baterias-de-litio-18650-1-cargador-de-baterias-lipo-litio-pol%C3%ADmero-detail)
 2. [2-battery wall charger](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-ion/532-cargador-a-110vac-para-2-pilas-18650-5053212005320.html?search_query=18650+cargador&results=15)
 3. Also have 2nd option that is combination of [battery holder](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/portabaterias/base-para-bateria-4-portapilas-portabaterias-holder-18650-bater%C3%ADas-soporte-detail) and FC-75 charging chip (available at DidactasElectronicas). Chargeable via microUSB.) Not recommended to give out to patients.
@@ -33,6 +23,13 @@ $300 USD cap on components (~ 900.000 COP)
 #### Charger Notes
 - Want to investigate one that has variable voltage output to limit battery degradation over time (this is something that @olivervogelreed has mentioned).
 
+### Old system
+- 2x [1800mAh 3.7 V Li-Po batteries](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-po/1575-bateria-li-po-37v-1800mah-5053212015756.html) in series = 40.000 COP
+  - May need higher capacity alternative?
+- 2x [these](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-po/610-cargador-baterias-li-ion-con-salida-5053212006105.html) to charge = 6.000 COP
+- 2x microUSB cables?
+  - Ideally would get a single system that can charge 2 cells at once (talk to Julian about this?)
+
 #### Expected Battery Life
 - Battery energy capacity: 2 * 2200-4000 mAh * 3.7 V = 58-106 kJ
 - Worst-case motor power usage: 3 * 6 V * 1.4 A (stall current, will be less than this) = 25.2 Watts
@@ -41,19 +38,17 @@ $300 USD cap on components (~ 900.000 COP)
 - We want  >12 hours active under "normal usage conditions" (determine what these are exactly) and <8 hours charge time
 
 #### Safety Notes
-The 18650 batteries can be quite dangerous and there is a high risk of fire of excessive heating in the event of a short circuit. Good 18650's will come with internal fuses but cheap ones may not (even if they claim otherwise!)
-
-There needs to be careful considerations with exposed wires in the PCB design and making sure they never come into contact with the battery housing. Oliver would suggest integrating the following:
-
-* A fuse integrated within the battery compartment
-* Have the on/off switch isolate both the positive and negative terminals coming from the battery holder.
+- 10 A automotive fuse
+- Switch that disconnects the power from the circuit
 
 ## Micro controller ##
-- 1x Arduino Uno such as [this](https://www.bigtronica.com/centro/sistemas-arduino/tarjetas-arduino/3-arduino-uno-smd-5053212000035.html?search_query=arduino&results=165) = 23.000 COP
 - Trying [Arduino Beetle](https://www.amazon.com/DFRobot-DFR0282-Beetle-Arduino-Compatible-Microcontroller/dp/B01B0IQFU4). Datasheet [here](https://www.dfrobot.com/wiki/index.php/Beetle_SKU:DFR0282)
 
 ### Notes ###
 - To be replaced with smaller Arduino/PCB in future?
+
+### Backup
+- 1x Arduino Uno such as [this](https://www.bigtronica.com/centro/sistemas-arduino/tarjetas-arduino/3-arduino-uno-smd-5053212000035.html?search_query=arduino&results=165) = 23.000 COP
 
 ## Power conversion ##
 ### 1st choice ###
@@ -89,5 +84,13 @@ More expensive and larger - Maybe more efficient/less heat?
 
 ## Misc electronics ##
 - Wire = ~2.000 COP?
+- 2x 1kOhm resistors
+- Push button
+- 2x switches
 - Solder = ~1.000 COP?
 - Breadboard/stripboard = ~5.000 COP? - [Current Prototyping Board](https://www.bigtronica.com/poblado/herramienta-accesorios/protoboards-pcbs/1786-circuito-impreso-universal-47x73cm.html?search_query=protoboard&results=68)
+
+
+## Tools
+- Soldering iron
+- 
