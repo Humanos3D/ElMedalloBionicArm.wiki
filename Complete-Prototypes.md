@@ -22,8 +22,9 @@ Before starting please read each of the articles here understand the full proces
 > Disclaimer: This prosthetic is still being developed and these articles are subject to change. The final fitting of this prosthetic and training should be done by someone with experience in medical prosthetics.
 
 
-1. Preperation
+1. Preparation
     - [Parts List](v1-Parts-List) - Mark
+    - [Patient Information](v1-Patient-Information)
     - [File Preparation](v1-File-Preparation) - Oliver
     - [Socket Preparation] - Mohith
 1. Manufacture
