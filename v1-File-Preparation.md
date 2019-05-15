@@ -106,6 +106,10 @@ The parts contained in the folder "ready_for_print" do not need to be rendered i
 
 # Exporting Files for Socket Preparation
 
+If you are making a custom socket for the recipient render and export the Arm2Interior part, **do not print this file**, it is a template for the socket. The Arm2 part rendered export (or if you are printing a single arm component, the Arm part render) will also be modified in the process of making the custom socket. 
+
+If you will be creating the custom socket, move to the [next chapter(v1-Socket-Preparation), if someone else is making the socket then pass them the 2 stl's as well as the scan of the recipients stump. 
+
 Have Fun!
 
 
