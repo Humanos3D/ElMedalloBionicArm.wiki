@@ -33,13 +33,14 @@ Before starting please read each of the articles here understand the full proces
     - For eNABLE Volunteers, check the GitHub issues page, suggestions for continued developing are listed there. 
 
 **People who helped bring this project to life, in no particular order:**
-Mark Walbran: Electronics and Programming, Project Management
-Mohith Mothukuri: Socket Design, Electronics
-Oliver Vogel-Reed: Kwawu Arm Modifications, System Integration
-Brynmor Davis: Sensor Research and Development of EMG Patient Protocol
-Lena Guss Tarazona: CAD design of EMG cases
-Ben Complin: EMG Debugging (More?)
-Adam Armfield: Director of eNABLE Medellin
+    - Mark Walbran: Electronics and Programming, Project Management
+    - Mohith Mothukuri: Socket Design, Electronics
+    - Oliver Vogel-Reed: Kwawu Arm Modifications, System Integration
+    - Brynmor Davis: Sensor Research and Development of EMG Patient Protocol
+    - Lena Guss Tarazona: CAD design of EMG cases
+    - Ben Complin: EMG Debugging (More?)
+    - Esteban Rojas: 3D Printing Wizard
+    - Adam Armfield: Director of eNABLE Medellin
 
 TODO: Insert Headshots
 
