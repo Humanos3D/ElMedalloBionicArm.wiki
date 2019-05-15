@@ -8,6 +8,7 @@ $300 USD cap on components (~ 900.000 COP)
 - 2x [TowerPro MG996R Servomotor](https://www.didacticaselectronicas.com/index.php/elementos-electromecanicos/motores-y-solenoides-1/servomotores-1/servo-digital-de-alto-torque-tower-pro-55g-servomotor-engranajes-met%C3%A1licos-detail). [Alternative source](https://www.bigtronica.com/centro/motores/servomotor/193-servomotor-estandar-de-alto-torque-mg996r-5053212001933.html?search_query=servo&results=19) = 48.000-72.000 COP total
 - 4x 3.7V 18650 Li-ion batteries batteries (two to go in arm, and two as spares for the beneficiary to charge while using the arm). Currently using 2200mAh capacity (14 mil each from Suconel). Also available in [3000mAh](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/recargables-1/tipo-lipo-1/3-7v/18650-bater%C3%ADa-pila-recargable-litio-pol%C3%ADmero-lipo-3-7v-1s-detail), [4000mAh](https://suconel.com/nueva3/tienda/bateria-recargable-3-7v-4000mah-con-circuito-de-proteccion-de-descarga/), [4800mAh](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-ion/1850-bateria-litio-ion-18650-4800mah-5053212018504.html?search_query=18650&results=24) or [9800mAh](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-ion/277-bateria-litio-ion-18650-9800mah-5053212002770.html?search_query=18650&results=24) (unsure of battery qualities and if they have surge protection etc. at this price, may need to test) = ~40.000-72.000 COP total
 - [18650 dual battery holder](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/portabaterias/base-para-bateria-2-portapilas-portabater%C3%ADas-holder-base-bater%C3%ADas-18650-serie-soporte-detail) = 2.800 COP
+- 1x 10A automotive fuse
 - [2-battery USB charger - Regulated](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/cargadores-1/cargador-balanceado-para-baterias-de-litio-18650-1-cargador-de-baterias-lipo-litio-pol%C3%ADmero-detail)
 - [Arduino Beetle](https://www.amazon.com/DFRobot-DFR0282-Beetle-Arduino-Compatible-Microcontroller/dp/B01B0IQFU4). Datasheet [here](https://www.dfrobot.com/wiki/index.php/Beetle_SKU:DFR0282). Datasheet [here](https://www.dfrobot.com/wiki/index.php/Beetle_SKU:DFR0282)
 - 2x [MP1584](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-variables/mini-fuente-voltaje-variable-alimentaci%C3%B3n-poder-suicheada-swicheada-regualdor-step-down-mp1584-detail)
@@ -58,10 +59,6 @@ $300 USD cap on components (~ 900.000 COP)
 - Voltage regulator efficiency = 60-70% (for L7805, L7806 or LM323) up to ~90% for some of the other ones.
 - 25-60 minute estimated run time (2200-4000 mAh battery and 60-90% efficient voltage regulator) under peak power usage (all 3 motors moving constantly under full load).
 - We want  >12 hours active under "normal usage conditions" (determine what these are exactly) and <8 hours charge time
-
-#### Safety Notes
-- 10 A automotive fuse
-- Switch that disconnects the power from the circuit
 
 ## Micro-controller
 - 1x Arduino Uno such as [this](https://www.bigtronica.com/centro/sistemas-arduino/tarjetas-arduino/3-arduino-uno-smd-5053212000035.html?search_query=arduino&results=165) = 23.000 COP
