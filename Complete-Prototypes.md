@@ -1,10 +1,10 @@
 ## Prototype v1 (May 2019)
 
->This work is licensed under the Creative Commons Attribution 4.0 International License. For More information see the bottom of the page.
+>This work is licensed under the Creative Commons Attribution 4.0 International License. For more information see the bottom of the page.
 
 This robotic prosthetic from eNABLE Medellin is a mechatronic modification of the [Kwawu Arm (by Jacquin Buchanan)](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product). The arm is powered by 2 MG996R servos, 2 18650 batteries, 2 OYmotion EMG sensors and a custom PCB board powered by a leonardo chipset based Arduino beetle. 
 
-The arm features 2 different grips from activation of the 2 different EMG sensors, a pinch grip and a power grip. This is achieved by altering the timing of the 2 servo motors to achieve either grip. Construction of this prosthetic is complicated, the estimated time from start to finish for this prosthetic is 80-100 hours. This estimate includes file preparation, sourcing parts, soldering circuitry, calibrating the EMG sensors with the patient and assembly. This time may be longer if you need to alter this prosthetic for a particular patient or if the prosthetic does not fit in the first attempt (this can happen).
+The arm features 2 different grips from activation of the 2 different EMG sensors, a pinch grip and a power grip. This is achieved by altering the timing of the 2 servo motors to achieve either grip. Construction of this prosthetic is complicated, the estimated time from start to finish for this prosthetic is about 80 hours, if you are creating a custom socket add another 10 hours, this will be longer if you are unfamiliar with fusion 360. This estimate includes file preparation, sourcing parts, soldering circuitry, calibrating the EMG sensors with the patient and assembly. This time may be longer if you need to alter this prosthetic for a particular patient or if the prosthetic does not fit in the first attempt (this can happen).
 
 Before starting please read each of the articles here understand the full process of creating this prosthetic. 
 
