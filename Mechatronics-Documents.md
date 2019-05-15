@@ -4,6 +4,6 @@ Documentation relating to the electro-mechanical systems in the robot arm.
 
 [Electronics Notes](https://github.com/enable-medellin/robotic-arm/wiki/Electronics-Notes)
 
-[Circuit](https://github.com/enable-medellin/robotic-arm/wiki/Circuit)
+[Circuitry](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry)
 
 *Insert links to pages here*
