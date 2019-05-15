@@ -4,6 +4,10 @@ This document will walk you though using OpenSCAD to size and make printable STL
 
 > The majority of the documentation here was copied from the "Printing and Assembly of Kwawu Arm 2.0 Socket Version" pdf which was written by Jacquin Buchanan, the original files can be found [here](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product).
 
+# Downloading Files
+
+All the nessecary files 
+
 # Downloading and Installing OpenSCAD
 1. Download and install OpenSCAD. You need the latest development snapshot to be able to use the customizer feature. Unlike the old stable version which has a yellow program icon, the development snapshot has a blue icon. You can find it here: [http://www.openscad.org/downloads.html#snapshots](http://www.openscad.org/downloads.html#snapshots)
 1. Once you have installed OpenSCAD, open the file “Kwawu 2.0 Prosthetic Arm-Mechatronic-Version.scad”
@@ -98,6 +102,7 @@ You will have to select each part to preview then press Render, and then Save ST
 
 > NOTE: The render button can take a long time for some parts (20 minutes or more).
 
+The parts contained in the folder "ready_for_print" do not need to be rendered in OpenSCAD, these files can be loaded directly into a slicer and printed, you will need 1 copy of each of these to assemble the bionic prosthetic. 
 
 Have Fun!
 
