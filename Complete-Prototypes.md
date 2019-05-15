@@ -32,6 +32,20 @@ Before starting please read each of the articles here understand the full proces
     - [Development Findings for Wider Enable Community](v1-Developmental-Findings) **lower priority**
     - For eNABLE Volunteers, check the GitHub issues page, suggestions for continued developing are listed there. 
 
+**People who helped bring this project to life, in no particular order:**
+Mark Walbran: Electronics and Programming, Project Management
+Mohith Mothukuri: Socket Design, Electronics
+Oliver Vogel-Reed: Kwawu Arm Modifications, System Integration
+Brynmor Davis: Sensor Research and Development of EMG Patient Protocol
+Lena Guss Tarazona: CAD design of EMG cases
+Ben Complin: EMG Debugging (More?)
+Adam Armfield: Director of eNABLE Medellin
+
+TODO: Insert Headshots
+
+
+
+
 >This work is licensed under the Creative Commons Attribution 4.0 International License. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/ or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
 
 > In simple language you can:
