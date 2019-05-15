@@ -119,10 +119,26 @@ Once you have tied all the strings to the horns (1.) rotate them to tighten the 
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor4.jpg" width="400" align="middle"> 
 
-## Attach the Palm Top
+## Insert the Switches and Battery Case
+
+## Assemble the EMG Units
+
+## Attach and Insert the Circuit Board
+
+## Insert the Socket
+
+## Finishing the Hand
+
+### Attach the Palm Top
 Run the string from the whippletree in the hand down the center of the Wrist Bolt. Use the Palm bolts to screw the top and bottom together. Take care to make sure the knuckle hinges have seated properly on both sides of the palm. I recommend store bought Nylon bolts to hold the palm together. They are durable and lighter than metal.
 
-## Fingertips and Palm Grip
+### Put on the Lids
+
+### Attach the Cuff
+
+### Putting in the TPU Liner
+
+### Fingertips and Palm Grip
 Follow the instructions for the Plasti Dip and Plasti Dip Primer to paint on the fingertips and the entire palm grip area. It is durable when used with the primer. I tend to follow the instructions to use a brush and paint the Plasti-dip on two layers.
 
 Lee Tippi gel fingertips can be stretched over each finger and thumb tip to provide a soft and tacky surface for an improved grip. Lee Tippi gel finger tips provide a very good grips though tend to wear out in a few months.
