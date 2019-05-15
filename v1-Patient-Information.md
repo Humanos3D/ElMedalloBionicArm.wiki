@@ -6,7 +6,7 @@ This page covers the process of scanning the recipients forearm residual and mea
 
 # Measuring Your Recipient
 
-There are several measurements you will need from the recipient. The circumference measurements you will want to make on the residual arm. The Forearm Length and Hand Width you will make on the intact arm. All measurements are in millimeters.
+There are several measurements you will need from the recipient. The circumference measurements you will want to make on the residual arm. The Forearm Length and Hand Width you will make on the intact arm, if the recipient does not have an intact arm find someone with a similar build and base the measurements off them. All measurements are in millimeters.
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-PatientInformation-ArmMeasurements.jpg" height="500"> 
 
@@ -14,7 +14,7 @@ There are several measurements you will need from the recipient. The circumferen
 
 **Forearm Circumference**: Measured around the forearm at its thickest point. Measured on the residual arm being fitted with the prosthesis.
 
-**Forearm Length**: Measured from the elbow crease the the wrist crease. Measured on the intact arm. If needed you can increase or reduce the length of the arm by 5-10% and it will not be noticable. 
+**Forearm Length**: Measured from the elbow crease the the wrist crease. Measured on the intact arm. If needed you can increase or reduce the length of the arm by 5-10% and it will not be noticeable. Aim to have the arm close to 230mm as this allows space for all the electronics while reducing the moment (Force x Distance) applied to the recipients residual. 
  
 
  
