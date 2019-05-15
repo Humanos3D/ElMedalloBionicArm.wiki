@@ -19,7 +19,8 @@ $300 USD cap on components (~ 900.000 COP)
 - 1x Push button
 - 2x toggle switches
 - Breadboard/stripboard = ~5.000 COP? - [Current Prototyping Board](https://www.bigtronica.com/poblado/herramienta-accesorios/protoboards-pcbs/1786-circuito-impreso-universal-47x73cm.html?search_query=protoboard&results=68)
-- Jaxa plugs
+- 3x [2-pin uni-directional plugs](https://didacticaselectronicas.com/index.php/cables/con-conector/jst/kit-conectores-jst-2p-blanco2016-02-08-04-34-49_cable-conector-a%C3%A9reo-detail)
+- 4x [3-pin uni-directional plugs](https://didacticaselectronicas.com/index.php/cables/con-conector/jst/conector-jst-macho-hembra-jst-con-mhjst-cable,-conector,-jst,-a%C3%A9reo,-tres-lineas,-3p-detail)
 - Foam
 
 ## Tools Needed
