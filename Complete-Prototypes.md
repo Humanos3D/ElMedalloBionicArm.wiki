@@ -26,7 +26,7 @@ Before starting please read each of the articles here understand the full proces
     - [Parts List](v1-Parts-List) - Mark
     - [Patient Information](v1-Patient-Information)
     - [File Preparation](v1-File-Preparation) - Oliver
-    - [Socket Preparation] - Mohith
+    - [Socket Preparation](v1-Socket-Preparation) - Mohith
 1. Manufacture
     - [Printing](v1-Printing) - Oliver
     - [Circuitry](v1-Circuitry) - Mark
