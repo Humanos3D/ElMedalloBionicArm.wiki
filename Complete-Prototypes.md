@@ -8,7 +8,7 @@ The arm features 2 different grips from activation of the 2 different EMG sensor
 
 Before starting please read each of the articles here understand the full process of creating this prosthetic. 
 
-> Disclaimer: This prosthetic is still being developed and these articles are subject to change. The final fitting of this prosthetic and training should be done by someone with experience in medical prosthetics.
+> Disclaimer: This prosthetic is still being developed and the prosthetic and documentation is subject to change. We do not recommend this prosthetic for recipients who can receive and use a mechanical prosthesis such as the ArmPO 3. The final fitting of this prosthetic and training should be done by someone with experience in medical prosthetics.
 
 
 1. Preparation
@@ -31,6 +31,8 @@ Before starting please read each of the articles here understand the full proces
 1. Future Work 
     - [Development Findings for Wider Enable Community](v1-Developmental-Findings) **lower priority**
     - For eNABLE Volunteers, check the GitHub issues page, suggestions for continued developing are listed there. 
+
+
 
 **People who helped bring this project to life, in no particular order:**
 - Mark Walbran: Electronics and Programming, Project Management
