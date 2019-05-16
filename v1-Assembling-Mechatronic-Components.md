@@ -67,8 +67,7 @@ Run the string from the whippletree in the hand down the center of the Wrist Bol
 ### Put on the Lids
 
 ### Attach the Cuff
-
-### Putting in the TPU Liner
+Use the Elbow bolts to attach the cuff to the arm. You can print a sample of the elbow bolt as provided by the OpenSCAD assembly to know the correct size to buy in the hardware store.
 
 ### Fingertips and Palm Grip
 Follow the instructions for the Plasti Dip and Plasti Dip Primer to paint on the fingertips and the entire palm grip area. It is durable when used with the primer. I tend to follow the instructions to use a brush and paint the Plasti-dip on two layers.
