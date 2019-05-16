@@ -23,7 +23,7 @@ Before starting please read each of the articles here understand the full proces
     - [Loading Code](v1-Loading-Code) - Mark
       - Parameters to set up, EMG thresholds etc.
 1. Assembly
-    - [Assembling Kwawu Arm](v1-Assembling-Kwawu-Arm)
+    - [Assembling Kwawu Arm](v1-Assembling-Kwawu-Arm) *Done*
     - [Assembling Mechatronic Components](v1-Assembling-Mechatronic-Components) - Oliver
 1. User Guide
     - [User Guide](v1-User-Guide) - Mark/Oliver
