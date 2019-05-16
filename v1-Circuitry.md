@@ -10,3 +10,8 @@ You can also open [this file](https://github.com/enable-medellin/robotic-arm/blo
 Current design can be found [here](https://drive.google.com/file/d/1jPrklBUdTEo0xP6IZcU2mfT_UK6Pt8eC/view?usp=sharing).
 
 To be improved.
+
+# Other Components
+## Switches
+## Battery
+## EMG Custom Leads (optional)
