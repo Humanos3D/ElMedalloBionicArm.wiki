@@ -7,7 +7,7 @@ This chapter covers assembly of the majority of pieces of the original Kwawu arm
 # Preparation
 ## Non-Printed Parts
 - 80-100 lbs Strength braided Fishing Line. Dyneema is the name of material used in recommended fishing line. For a 100% size hand you will need about 10 feet.
-- 3/8” Thick Self-Adhesive Firm Foam. This lines the inside of the Forearm and the Cuff. Medical grade foam is better. Inexpensive foam can grow mold, and deteriorate over extended use. I often use neoprene as a washable durable compromise.
+- 3/8” Thick Self-Adhesive Firm Foam. This lines the inside of the Forearm (if you are not making a custom socket) and the Cuff. Medical grade foam is better. Inexpensive foam can grow mold, and deteriorate over extended use. I often use neoprene as a washable durable compromise.
 - 8 x Velcro straps, 8” to 12” long, 1” wide, non-elastic (often sold as cable straps). You may prefer 2” wide straps of the same type.
 - Metal or Nylon bolts. I recommend you use metal or store bought nylon bolts instead of the 3D printed ones. For the Elbow I recommend a Metal bolt. To hold the palm together I recommend store bought Nylon bolts (they are lighter than metal and durable). You may choose to use the printed ones for esthetic reasons in the palm and elbow. All the bolt threads are generated as standard ISO metric sizes.
 - 10mm small threaded screws
