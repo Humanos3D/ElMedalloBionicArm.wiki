@@ -8,7 +8,7 @@ The arm features 2 different grips from activation of the 2 different EMG sensor
 
 Before starting please read each of the articles here understand the full process of creating this prosthetic. 
 
-> Disclaimer: This prosthetic is still being developed and the prosthetic and documentation is subject to change. We do not recommend this prosthetic for recipients who can receive and use a mechanical prosthesis such as the ArmPO 3. The final fitting of this prosthetic and training should be done by someone with experience in medical prosthetics.
+> Disclaimer: This prosthetic is still being developed and the prosthetic and documentation is subject to change. We do not recommend this prosthetic for recipients who can receive and use a mechanical prosthesis such as an unmodified Kwawu Arm. The final fitting of this prosthetic and training should be done by someone with experience in medical prosthetics.
 
 
 1. Preparation
