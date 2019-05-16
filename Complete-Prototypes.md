@@ -13,7 +13,7 @@ Before starting please read each of the articles here understand the full proces
 
 1. Preparation
     - [Parts List](v1-Parts-List) - Mark
-    - [Patient Information](v1-Patient-Information)
+    - [Patient Information](v1-Patient-Information) Ben - 3D Scanning Information
     - [File Preparation](v1-File-Preparation) *Done*
     - [Socket Preparation](v1-Socket-Preparation) - Mohith
 1. Manufacture
