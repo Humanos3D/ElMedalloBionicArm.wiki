@@ -3,8 +3,9 @@
 This section covers the assembly of the mechatronic components of the bionic arm and the final step of assembly. 
 
 > Some of the documentation here was copied from the "Printing and Assembly of Kwawu Arm 2.0 Socket Version" pdf which was written by Jacquin Buchanan, the original files can be found [here](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product).
+# Mechatronic Assembly
 
-## Mounting the Motors
+### Mounting the Motors
 
 First screw the servo motors into the 'Motor Box' component. Once they are mounted rotate the servos as far as they will go to their neutral position as shown below, in operation the servos will move in opposite directions to close the fingers. Then insert the mounted servos into the forearm.
 
@@ -12,7 +13,7 @@ First screw the servo motors into the 'Motor Box' component. Once they are mount
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor2.jpg" width="300"> 
 
-## Attaching the Hand
+### Attaching the Hand
 
 Screw the wrist bolt into the forearm. Then put the 3D printed Wrist Compression Bushing over the
 wrist bolt and screw the hand on. Make sure the flat side is towards the hand and the open side
@@ -22,7 +23,7 @@ direction and still hold position. You can cut a washer out of the foam you are 
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor3.jpg" width="600"> 
 
-## Tie the Tendons into the Motors
+### Tie the Tendons into the Motors
 
 Thread the string through the wrist bolt and tie them onto the printed servo horns as shown in the image below. You want to leave about 5-10cm of slack between where you tie the knots and where the servo horns will mount to the motors to facilitate easy knot tying but without excess string. 
 
@@ -38,13 +39,13 @@ Once you have tied all the strings to the horns (1.) rotate them to tighten the 
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor4.jpg" width="400" align="middle"> 
 
-## Insert the Switches and Battery Case
+### Insert the Switches and Battery Case
 
-## Assemble the EMG Units
+### Assemble the EMG Units
 
-## Attach and Insert the Circuit Board
+### Attach and Insert the Circuit Board
 
-## Insert the Socket
+### Insert the Socket
 
 # Finishing the Hand
 
