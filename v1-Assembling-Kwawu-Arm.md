@@ -58,6 +58,9 @@ For PLA you can create a slurry of PLA and chloroform to bond the 2 pieces toget
 ## Thermoforming the Cuff
 At this point before thermoforming you can trace and cut the foam to fit inside the cuff. Do NOT adhere the foam until after thermoforming. There is no form for the cuff. Just make sure when you form the cuff you use the end of the forearm to make sure the bolt holes line up.
 
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Cuff1.jpg" height="300"> 
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Cuff2.jpg" height="300"> 
+
 >NOTE: This document will not review how to thermoform, there are many videos online. Basically you heat the plastic until it is soft, form it, and wait of the plastic to cool in its new shape. Repeat until desired shape is created. PLA can be thermoformed using boiling water. PETG will require a heat gun to thermoform.
 
 ## Stringing The Hand
