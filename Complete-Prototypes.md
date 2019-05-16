@@ -26,7 +26,7 @@ Before starting please read each of the articles here understand the full proces
     - [Assembling Kwawu Arm](v1-Assembling-Kwawu-Arm) *Done*
     - [Assembling Mechatronic Components](v1-Assembling-Mechatronic-Components) - Oliver
 1. User Guide
-    - [User Guide](v1-User-Guide) - Mark/Oliver
+    - [User Guide](v1-User-Guide) - Oliver (w/ help from others)
     - [Physiotherapy Info] - ?
 1. Future Work 
     - [Development Findings for Wider Enable Community](v1-Developmental-Findings) **lower priority**
