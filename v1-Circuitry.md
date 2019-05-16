@@ -7,6 +7,6 @@ You can also open [this file](https://github.com/enable-medellin/robotic-arm/blo
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-CircuitDiagram.png">
 
 ## Stripboard Layout
-Current design can be found [here](https://github.com/enable-medellin/robotic-arm/blob/master/full_release_v1/Second-Prototype-Stripboard-Layout.docx).
+Current design can be found [here](https://drive.google.com/file/d/1jPrklBUdTEo0xP6IZcU2mfT_UK6Pt8eC/view?usp=sharing).
 
 To be improved.
