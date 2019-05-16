@@ -41,6 +41,18 @@ Once you have tied all the strings to the horns (1.) rotate them to tighten the 
 
 ### Insert the Switches and Battery Case
 
+Feed the battery leads through the battery opening in the case. Help to feed them through by grabbing them via the open end of the arm. The battery box should fit in snugly.
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingMech-Battery1.jpg" height="250" align="middle"> 
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingMech-Battery2.jpg" height="250" align="middle"> 
+
+Feed the switch leads through the hole in the case similar to the battery, these should press fit into place.
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingMech-Switch1.jpg" height="250" align="middle"> 
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingMech-Switch2.jpg" height="250" align="middle"> 
+
+Repeat with the Other Switch
+
 ### Assemble the EMG Units
 
 ### Attach and Insert the Circuit Board
