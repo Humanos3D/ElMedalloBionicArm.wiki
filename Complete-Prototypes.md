@@ -14,10 +14,10 @@ Before starting please read each of the articles here understand the full proces
 1. Preparation
     - [Parts List](v1-Parts-List) - Mark
     - [Patient Information](v1-Patient-Information)
-    - [File Preparation](v1-File-Preparation) - Oliver
+    - [File Preparation](v1-File-Preparation) *Done*
     - [Socket Preparation](v1-Socket-Preparation) - Mohith
 1. Manufacture
-    - [Printing](v1-Printing) - Oliver
+    - [Printing](v1-Printing) *Done*
     - [Circuitry](v1-Circuitry) - Mark
     - [EMG Calibration](v1-EMG-Calibration) - Ben
     - [Loading Code](v1-Loading-Code) - Mark
