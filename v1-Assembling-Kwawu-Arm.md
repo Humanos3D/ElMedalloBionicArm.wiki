@@ -85,7 +85,7 @@ Red, Orange, Purple and Pink Strings.
 
 Once you have finished tug on each of the strings to ensure that the pairs of fingers are balance, that the fingers can pull in fully and that there are no other issues.
 
-
+You can now continue onto the [next chapter](v1-Assembling-Mechatronic-Components) for instructions on assembling the mechatronic components.
 
 
 
