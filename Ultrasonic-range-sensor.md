@@ -1,7 +1,7 @@
 # Ultrasonic range finder 
 
 ## Motivation 
-Many of the patients that e-NABLE Medellin aims to help have suffered limb loss due to landmine incidents. As a result, a large proportion are left blind or partially blind. The standard mechanical arms are not then able to aid the patient in becoming self sufficient and independent as they cannot feel or see the object they want to pick up. We therefore aim to create an object detection and feedback system. 
+Many of the patients that e-NABLE Medellin aims to help have suffered limb loss due to landmine incidents. As a result, a large proportion are left blind or partially sight. The standard mechanical arms are not then able to aid the patient in becoming self sufficient and independent as they cannot feel or see the object they want to pick up. We therefore aim to create an object detection and feedback system. 
 
 ## Aim
 Create a distance detection and audio feedback system for visually impaired amputees:
@@ -22,7 +22,7 @@ Note that whenever a range is recorded, a message stating ‘locked’ or ‘unl
 
 ## Distance Detection and Audio Feedback 
 
-The idea is to have the range finder detect the distance of a nearby object and have a buzzer beep with varying delay intervals between, depending on the distance (A decreasing distance corresponds to a decreasing delay interval). A button is also required to turn off the system to save power and cut the beeping, which could otherwise become very annoying. The first attempt at the script can be viewed [here](https://github.com/enable-medellin/robotic-arm/blob/master/SRF01_sensor_first_attempt.ino). 
+The idea is to have the range finder detect the distance of a nearby object and have a buzzer beep with varying delay intervals between, depending on the distance (A decreasing distance corresponds to a decreasing delay interval). A swicth is also required to turn off the system to save power and cut the beeping, which could otherwise become very annoying. The first attempt at the script can be viewed [here](https://github.com/enable-medellin/robotic-arm/blob/master/SRF01_sensor_first_attempt.ino). 
 
 The circuitary setup is shown below: 
 
@@ -36,16 +36,21 @@ The power supply will require the Vin and GRD pins.
 
 ### Problems Encountered
 
-After working adequately with this setup for some time, I have encountered a problem. The SRF01 sensor functions as expected for a few minutes and then suddenly becomes locked on one ‘range’ value and cannot detect ranges above this value. This value has not been consistent and has varied at different values from 0cm to 2cm. This also happened when using the test code once again, so it is solely down to the script created here. I am in the process of trying to resolve the issue. 
+Issue: After working adequately with this setup for some time, I have encountered a problem. The SRF01 sensor functions as expected for a few minutes and then suddenly becomes locked on one ‘range’ value and cannot detect ranges above this value. This value has not been consistent and has varied at different values from 0cm to 2cm. This also happened when using the test code once again, so it is solely down to the script created here. I am in the process of trying to resolve the issue. 
+
+Solved: After some searching, a similar issue came up when using the SRF01 within drone prototypes, that frequently fell from great distances. The range would also get stuck on one range value and not be able to detect anything higher. It was reported that this was due to a damaged transducer in each case, after falling from a height. This is likely to be the same issue encountered at Enable, as we work in a close environment with limited storage spac, leading to arms being dropped frequently. Depending on the treatment of the range finding arm, this may or may not be a future issue and should be tracked carefully. If a patient reports problems, the Arduino can be connected to a serial port, have the test code loaded on and with the use of a tape measure and observing the serial monitor; identify if the sensor is ranging properly. 
 
 ## Usable Circuitary
 
-The Arduino Beetle appears to be a suitable microprocessor replacement for the Arduino Uno and can be purchased [here.](https://www.dfrobot.com/product-1075.html).
-A 3.7V, ~2000mAh battery meets the requirements for 12hour constant use, with maximum current draw from all devices. This requires a step-up voltage regulator to increase the voltage output to 5V (bought at bigtronica for $6000 COP).
+The Arduino Beetle is a suitable microprocessor replacement for the Arduino Uno and can be purchased [here.](https://www.dfrobot.com/product-1075.html) The script was altered to be used with the Arduino beetle and can be found [here.] (https://github.com/enable-medellin/robotic-arm/blob/master/Development%20files/SRF01_sensor_second_attempt_beetle.ino)
+A 3.7V, ~2000mAh battery meets the requirements for 12hour constant use, with maximum current draw from all devices. This requires a step-up voltage regulator to increase the voltage output to 5V. Bigtronica stocks a suitable [Li-Po] (https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-po/1575-bateria-li-po-37v-1800mah-5053212015756.html) and [step-up voltaje converter] (https://www.bigtronica.com/centro/fuentes-de-alimentacion/490-fuente-elevador-dc-dc-sx1308-5053212004903.html?search_query=elevador&results=7). However, the voltage converter is quite tall and may cause a problem when used in a smaller hand. Therefore, if a suitable, smaller (in the z plane) voltage converter is found in Medellin then it could be a better option. 
 
-To do: Create functional strip board
+After finalising the components, a strip board was assembled, as pictured below:
+
+
 
 ## Incorprating into Unlimbited Arm
+You can download the unlimbited arm [openscad files] (https://www.thingiverse.com/thing:1672381) from thingyverse.
 
 ### Initial Device Positioning
 
@@ -53,10 +58,7 @@ The hand space is sufficient to fit the microprocessor, circuitary and battery p
 
 ![Initial device positioning ](https://github.com/enable-medellin/general/blob/master/wiki_images/5E4383E1-1C4D-4BC0-B2C6-24B8F58266C3.jpeg)
 
-### Casing for Microprocesor, battery pack and all connections
+### Edit Unlimbited CAD files
+ 
+You can download the unlimbited arm [openscad files] (https://www.thingiverse.com/thing:1672381) from thingiverse. However, after editing the palm it cannot be rendered as it has too many manifold surfaces. After fixing these manifold surfaces, the stl loses its integrity and is not a printable 3D object. After encountering this problem, the Unlimbited team were notified and the lovely team sent enable the original STL for the palm. This has been edited it fusion 360 to incorporate the circuitary. This works however the next stage is to incorporate this design into openscad and scale appropriately with the corresponding patient measurements.
 
-CAD design when strip board is ready. Ensure waterproof and access to batteries.
-
-### Edit Unlimbited CAD files 
-
-CAD work on exiting files to incorporate casing and devices etc.
