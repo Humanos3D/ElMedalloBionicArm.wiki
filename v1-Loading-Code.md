@@ -10,5 +10,12 @@ The Arduino code can be found [here](https://github.com/enable-medellin/robotic-
 
 `Code block example`
 
+ Parameter | Description
+---|---
+Parameter #1 | Description #1
+Parameter #2 | Description #2
+Parameter #3 | Description #3
+Parameter #4 | Description #4
+
 ## Loading code onto the Arduino
 
