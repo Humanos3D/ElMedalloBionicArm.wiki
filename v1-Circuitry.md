@@ -1,12 +1,13 @@
 # Introduction
 This document will cover the preparation of all of the electronic components of the arm.
-It will include a general schematic of the electronic components of the arm.
-It will also include a detailed suggested layout for the main circuit board.
+It will include a general schematic of the electronic components of the arm as well as a detailed suggested layout for the main circuit board.
 
 Basic electronics skills are assumed such as:
 - Soldering
 - Using a multi-meter
 - Attaching heat-shrink to wires
+
+If you do not feel confident there are a lot of guides online for good soldering practises and you can practice by soldering header pins to a PCB. 
 
 # Overall Schematic
 The complete electronic circuit for the robotic arm is seen below.
@@ -21,7 +22,7 @@ Please note: The micro controller specified in the diagram is the Arduino Uno, b
 The source for this circuit diagram can be found at [this file](https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-CircuitDiagram.cddx) and may be edited on [this website](https://www.circuit-diagram.org/editor/) if needed.
 
 # Breadboarding
-We highly recommend testing the servos, EMG sensors and Arduino. [You can load the code using these instructions][v1-Loading-Code]
+We highly recommend testing the servos, EMG sensors and Arduino before you begin sodering them to a circuit board. [You can load the code using these instructions](v1-Loading-Code). 
 
 # Recommended Circuit-board Layout
 Current design can be found [here](https://drive.google.com/file/d/1jPrklBUdTEo0xP6IZcU2mfT_UK6Pt8eC/view?usp=sharing).
