@@ -35,8 +35,7 @@ We highly recommend testing the servos, EMG sensors and Arduino before you begin
     1. Use a screwdriver (if you don't have a screwdriver you can use a knife tip) to turn the screw on the voltage converter.
     1. Check the output voltage until it is at 6.0V. Repeat from previous step until this condition is satisfied.
 1. Solder the header pins to the Arduino Beetle
-1. Attach the Fuse to the battery
-1. Soldering Switches
+1. Preparing Battery
 ------ MOHITH TO ADD -------
 
 ### Breadboard Layout
@@ -46,6 +45,10 @@ Current design can be found [here](https://drive.google.com/file/d/1jPrklBUdTEo0
 
 ----- MOHITH TO MODIFY ------
 ### Components to Prepare
+1. Soldering Switches
+1. Changing Connectors on Servos
+1. Changing Connectors on EMG Sensors
+
 ### Instructions
 
 
