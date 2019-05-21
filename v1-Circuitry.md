@@ -36,9 +36,11 @@ We highly recommend testing the servos, EMG sensors and Arduino before you begin
     1. Check the output voltage until it is at 6.0V. Repeat from previous step until this condition is satisfied.
 1. Solder the header pins to the Arduino Beetle
 1. Preparing Battery
+
 ------ MOHITH TO ADD -------
 
 ### Breadboard Layout
+------ MOHITH TO ADD -------
 
 # Recommended Circuit-board Layout
 Current design can be found [here](https://drive.google.com/file/d/1jPrklBUdTEo0xP6IZcU2mfT_UK6Pt8eC/view?usp=sharing).
