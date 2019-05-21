@@ -1,10 +1,10 @@
 # Introduction
-This document will cover the schematic of the electronic components of the arm.
-It will include one possible layout for the main circuitboard in detail.
+This document will cover the preparation of all of the electronic components of the arm.
+It will include a general schematic of the electronic components of the arm.
+It will also include a suggested layout for the main circuit board in detail.
 Basic soldering skills are assumed.
 
-# Circuitboard
-## Schematic
+# Overall Schematic
 The complete electronic circuit for the robotic arm is seen below.
 The components referred to may be seen [here](https://github.com/enable-medellin/robotic-arm/wiki/v1-Parts-List).
 The 6V voltage converter is the [MP1584](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-variables/mini-fuente-voltaje-variable-alimentaci%C3%B3n-poder-suicheada-swicheada-regualdor-step-down-mp1584-detail).
@@ -14,12 +14,12 @@ You can also open [this file](https://github.com/enable-medellin/robotic-arm/blo
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-CircuitDiagram.png">
 
-## Recommended Stripboard Layout
+# Recommended Circuit-board Layout
 Current design can be found [here](https://drive.google.com/file/d/1jPrklBUdTEo0xP6IZcU2mfT_UK6Pt8eC/view?usp=sharing).
 
 ----- MOHITH TO MODIFY ------
 
-### Instructions
+## Instructions
 1. Set MP1584 variable voltage converter to 6V
     1. Attach 7.4 V power source across "In+" and "In-" terminals
     1. Attach multi-meter probes across "Out+" and "Out-" terminals
