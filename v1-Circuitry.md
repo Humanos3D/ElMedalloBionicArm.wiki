@@ -21,11 +21,11 @@ Current design can be found [here](https://drive.google.com/file/d/1jPrklBUdTEo0
 
 ### Instructions
 1. Set MP1584 variable voltage converter to 5V
-    a. Attach 7.4 V power source across "In+" and "In-" terminals
-    b. Attach multi-meter probes across "Out+" and "Out-" terminals
-    c. Turn the multimeter on to Voltage mode
-    d. Use a screwdriver (if you don't have a screwdriver you can use a knife tip) to turn the screw on the voltage converter.
-    e. Check the output voltage until it is at 6.0V. Repeat from previous step until this condition is satisfied.
+    1. Attach 7.4 V power source across "In+" and "In-" terminals
+    1. Attach multi-meter probes across "Out+" and "Out-" terminals
+    1. Turn the multimeter on to Voltage mode
+    1. Use a screwdriver (if you don't have a screwdriver you can use a knife tip) to turn the screw on the voltage converter.
+    1. Check the output voltage until it is at 6.0V. Repeat from previous step until this condition is satisfied.
 
 ------ MOHITH TO ADD -------
 
