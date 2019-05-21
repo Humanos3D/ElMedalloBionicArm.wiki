@@ -9,17 +9,23 @@ These are the main components needed to make a functioning prototype of the pros
 
  Picture | Description
 ---|---
-![Servo Motor][servo] | 2x MG-996R Servo Motors.
-Picture | 2x 18650 Batteries (We recommend 4 so that the patient can charge 2 batteries while using 2 batteries)
-Picture | 2X OY Motion EMG Sensor
-Picture | Arduino Beetle
-Picture | Misc Electronics. If you are a hobbyist in electronics you many have 
-Picture | Battery Charger
-Picture | Fishing Line. This acts as an artificial tendon linking the servo motors to the fingers. 
+![alt-text][servo] | 2x MG-996R Servo Motors.
+![alt-text][battery] | 2x 18650 Batteries (We recommend 4 so that the patient can charge 2 batteries while using 2 batteries)
+![alt-text][EMG] | 2X OY Motion EMG Sensor
+![alt-text][beetle] | Arduino Beetle
+![alt-text][miscelec] | Misc Electronics. If you are a hobbyist in electronics you many have 
+![alt-text][batterycharger] | Battery Charger
+![alt-text][fishing] | Fishing Line. This acts as an artificial tendon linking the servo motors to the fingers. 
 
 
 
-[servo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Servo Motor"
+[servo]: https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Part-Servo.jpg 
+[battery]: https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Part-Battery.jpg 
+[EMG]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Part-EMG.jpg 
+[beetle]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Part-Arduino.jpg 
+[miscelec]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Parts-MiscElec.jpg 
+[batterycharger]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Part-BatteryCharger.jpg 
+[fishing]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Part-FishingLine.jpg 
 
 ## Alternative Components
 
@@ -36,9 +42,9 @@ Picture | Phillips head screwdriver to fit the tensioner bolts.
 Picture | Hexagonal Allen wrench or Robertson square head drive. Depends if you use metal purchased bolts or the 3d printed bolts.
 Picture | Sharp knife or scissors to cut the fishing line.
 Picture | Pot of hot water for thermoforming.
-Picture | Soldering Iron
-Picture | Multimeter. Required to set the voltage converter correctly
-Picture | Hot glue gun
+Picture | Soldering Iron. This needs to be of a reasonable quality as you will be soldering lots of electronics to a small board, very cheap soldering irons tend to heat up too much and damage the components. 
+Picture | Multimeter. Required to set the voltage converter correctly.
+Picture | Hot glue gun for securing electronics. 
 Picture | Wire cutters
 
 # Recommended Tools
@@ -52,11 +58,8 @@ Picture | A heat gun is very useful for thermoforming. And some leather gloves t
 Picture | Plasti Dip - clear. I paint this on the fingertips and the entire palm grip area. It is durable when used with the primer.
 Picture | A thread Tap tool is handy. You can always heat a metal bolt and use it to clean the threads in the plastic. But a tapping tool is made to do this. You likely will only need a few sizes.
 Picture | 2-Part epoxy, Chloroform or Acetone to assemble arm pieces if printing in 2 parts. 
-Picture | Temperature adjustable soldering iron .
-Picture | Wire strippers
-Picture | Long-nosed pliers
+Picture | Wire strippers. These can be useful and save time if you have difficulty stripping wire with wire cutters. 
 Picture | Temperature adjustable soldering iron.
-Picture | Craft knife or scalpel. For cutting short-circuits on the board.
 Picture | Soldering station. With clips to hold components in place, magnifying glass, light etc.
 
 
