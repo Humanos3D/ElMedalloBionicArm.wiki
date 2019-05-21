@@ -1,8 +1,12 @@
 # Introduction
 This document will cover the preparation of all of the electronic components of the arm.
 It will include a general schematic of the electronic components of the arm.
-It will also include a suggested layout for the main circuit board in detail.
-Basic soldering skills are assumed.
+It will also include a detailed suggested layout for the main circuit board.
+
+Basic electronics skills are assumed such as:
+- Soldering
+- Using a multi-meter
+- Attaching heat-shrink to wires
 
 # Overall Schematic
 The complete electronic circuit for the robotic arm is seen below.
