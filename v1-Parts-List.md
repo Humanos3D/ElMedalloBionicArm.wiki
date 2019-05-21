@@ -1,17 +1,21 @@
 # Introduction
-This chapter contains a complete list of parts needed for the creation of the bionic arm.
+This chapter contains a complete list of parts and tools needed for the creation of the bionic arm.
 
 # Consumable Parts
 The complete list can be seen at the Google Spreadsheet [here](https://docs.google.com/spreadsheets/d/1J_KElpbI2e2fsmDbo6ZYc0AIcntSwFwn6EK6uJersbk/edit?usp=sharing)
 
 # Key Components Overview
+These are the main components needed to 
  Picture | Description
 ---|---
 Picture | 2x MG-996R Servo Motors.
 Picture | 2x 18650 Batteries (We recommend 4 so that the patient can charge 2 batteries while using 2 batteries)
-Picture | 2X EYO 
+Picture | 2X OY Motion EMG Sensor
+Picture | Arduino Beetle
+Picture | Misc Electronics. Most of this you should be able to prototype
 Picture | Battery Charger
-Picture | 
+Picture | Fishing Line. This acts as an artificial tendon linking the servo motors to the fingers. 
+
 
 
 # Required Tools
