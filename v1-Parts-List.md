@@ -42,7 +42,7 @@ You may need to redesign you own circuit board. But you can follow the basic sch
 ![alt][allen] | Hexagonal Allen wrench or Robertson square head drive. Depends if you use metal purchased bolts or the 3d printed bolts.
 ![alt][scissors] | Sharp knife or scissors to cut the fishing line.
 ![alt][water] | Pot of hot water for thermoforming.
-![alt][solder] | Soldering Iron. This needs to be of a reasonable quality as you will be soldering lots of electronics to a small board, very cheap soldering irons tend to heat up too much and damage the components. 
+![alt][solder] | Soldering Iron. This needs to be of a reasonable quality as very cheap soldering irons tend to heat up too much and damage electronic components. 
 ![alt][multi] | Multimeter. Required to set the voltage converter correctly.
 ![alt][gluegun] | Hot glue gun for securing electronics. 
 ![alt][cutter] | Wire cutters
