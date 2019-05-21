@@ -9,15 +9,17 @@ These are the main components needed to make a functioning prototype of the pros
 
  Picture | Description
 ---|---
-Picture | 2x MG-996R Servo Motors.
+![Servo Motor][servo] | 2x MG-996R Servo Motors.
 Picture | 2x 18650 Batteries (We recommend 4 so that the patient can charge 2 batteries while using 2 batteries)
 Picture | 2X OY Motion EMG Sensor
 Picture | Arduino Beetle
-Picture | Misc Electronics. Most of this you should be able to prototype
+Picture | Misc Electronics. If you are a hobbyist in electronics you many have 
 Picture | Battery Charger
 Picture | Fishing Line. This acts as an artificial tendon linking the servo motors to the fingers. 
 
 
+
+[servo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Servo Motor"
 
 # Required Tools
  Picture | Description
