@@ -15,7 +15,7 @@ These are the main components needed to make a functioning prototype of the pros
 ![alt-text][beetle] | Arduino Beetle
 ![alt-text][miscelec] | Misc Electronics. If you are a hobbyist in electronics you many have 
 ![alt-text][batterycharger] | Battery Charger
-![alt-text][fishing] | Fishing Line. This acts as an artificial tendon linking the servo motors to the fingers. 
+![alt-text][fishing] | 40-50 kg Strength Braided Dyneema Fishing Line. This acts as an artificial tendon linking the servo motors to the fingers. 
 
 
 
@@ -36,30 +36,41 @@ You may need to redesign you own circuit board. But you can follow the basic sch
 # Required Tools
  Picture | Description
 ---|---
-Picture | Sandpaper for cleaning up parts after printing
-Picture | Thick CA glue such as Super glue for assembling the forearm and sealing the knots in the fishing line. Two part epoxy can be used to assemble arm pieces.
-Picture | Phillips head screwdriver to fit the tensioner bolts.
-Picture | Hexagonal Allen wrench or Robertson square head drive. Depends if you use metal purchased bolts or the 3d printed bolts.
-Picture | Sharp knife or scissors to cut the fishing line.
-Picture | Pot of hot water for thermoforming.
-Picture | Soldering Iron. This needs to be of a reasonable quality as you will be soldering lots of electronics to a small board, very cheap soldering irons tend to heat up too much and damage the components. 
-Picture | Multimeter. Required to set the voltage converter correctly.
-Picture | Hot glue gun for securing electronics. 
-Picture | Wire cutters
+![alt][sandpaper] | Sandpaper for cleaning up parts after printing
+![alt][superglue] | Thick CA glue such as Super glue for assembling the forearm and sealing the knots in the fishing line. Two part epoxy can be used to assemble arm pieces.
+![alt][phillips] | Phillips head screwdriver to fit the tensioner bolts.
+![alt][allen] | Hexagonal Allen wrench or Robertson square head drive. Depends if you use metal purchased bolts or the 3d printed bolts.
+![alt][scissors] | Sharp knife or scissors to cut the fishing line.
+![alt][water] | Pot of hot water for thermoforming.
+![alt][solder] | Soldering Iron. This needs to be of a reasonable quality as you will be soldering lots of electronics to a small board, very cheap soldering irons tend to heat up too much and damage the components. 
+![alt][multi] | Multimeter. Required to set the voltage converter correctly.
+![alt][gluegun] | Hot glue gun for securing electronics. 
+![alt][cutter] | Wire cutters
+
+[sandpaper]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Sandpaper.jpg
+[superglue]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Superglue.jpg
+[phillips]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Phillips.jpg
+[allen]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-AllenKey.jpg
+[scissors]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Scissors.jpg
+[water]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Water.jpg
+[solder]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Solder.jpg
+[multi]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Multimeter.jpg
+[gluegun]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-GlueGun.jpg
+[cutter]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-WireCutter.jpg
 
 # Recommended Tools
  Picture | Description
 ---|---
-Picture | Small flat file , Small round file , Medium half round file; to clean printed parts.
-Picture | Toothpick or similar disposable fine tip to help spread the glue.
-Picture | Utility knife or razor to help clean parts. A sharp razor is helpful to clean “stringing” off the flexible parts.
-Picture | A pair of needle nose pliers can come in handy.
-Picture | A heat gun is very useful for thermoforming. And some leather gloves to handle the hot plastic. (This replaces the required boiling water)
-Picture | Plasti Dip - clear. I paint this on the fingertips and the entire palm grip area. It is durable when used with the primer.
-Picture | A thread Tap tool is handy. You can always heat a metal bolt and use it to clean the threads in the plastic. But a tapping tool is made to do this. You likely will only need a few sizes.
-Picture | 2-Part epoxy, Chloroform or Acetone to assemble arm pieces if printing in 2 parts. 
-Picture | Wire strippers. These can be useful and save time if you have difficulty stripping wire with wire cutters. 
-Picture | Temperature adjustable soldering iron.
-Picture | Soldering station. With clips to hold components in place, magnifying glass, light etc.
+![alt][] | Small flat file , Small round file , Medium half round file; to clean printed parts.
+![alt][] | Toothpick or similar disposable fine tip to help spread the glue.
+![alt][] | Utility knife or razor to help clean parts. A sharp razor is helpful to clean “stringing” off the flexible parts.
+![alt][] | A pair of needle nose pliers can come in handy.
+![alt][] | A heat gun is very useful for thermoforming. And some leather gloves to handle the hot plastic. (This replaces the required boiling water)
+![alt][] | Plasti Dip - clear. I paint this on the fingertips and the entire palm grip area. It is durable when used with the primer.
+![alt][] | A thread Tap tool is handy. You can always heat a metal bolt and use it to clean the threads in the plastic. But a tapping tool is made to do this. You likely will only need a few sizes.
+![alt][] | 2-Part epoxy, Chloroform or Acetone to assemble arm pieces if printing in 2 parts. 
+![alt][] | Wire strippers. These can be useful and save time if you have difficulty stripping wire with wire cutters. 
+![alt][] | Temperature adjustable soldering iron.
+![alt][] | Soldering station. With clips to hold components in place, magnifying glass, light etc.
 
 
