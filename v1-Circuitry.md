@@ -1,4 +1,8 @@
-# Circuit
+# Introduction
+This document will cover the schematic of the electronic components of the arm.
+It will include one possible layout for the main circuitboard in detail.
+Basic soldering skills are assumed.
+
 ## Circuit Diagram
 The complete electronic circuit for the robotic arm is seen below.
 
