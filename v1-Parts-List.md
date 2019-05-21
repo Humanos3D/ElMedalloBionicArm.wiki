@@ -61,16 +61,27 @@ You may need to redesign you own circuit board. But you can follow the basic sch
 # Recommended Tools
  Picture | Description
 ---|---
-![alt][] | Small flat file , Small round file , Medium half round file; to clean printed parts.
-![alt][] | Toothpick or similar disposable fine tip to help spread the glue.
-![alt][] | Utility knife or razor to help clean parts. A sharp razor is helpful to clean “stringing” off the flexible parts.
-![alt][] | A pair of needle nose pliers can come in handy.
-![alt][] | A heat gun is very useful for thermoforming. And some leather gloves to handle the hot plastic. (This replaces the required boiling water)
-![alt][] | Plasti Dip - clear. I paint this on the fingertips and the entire palm grip area. It is durable when used with the primer.
-![alt][] | A thread Tap tool is handy. You can always heat a metal bolt and use it to clean the threads in the plastic. But a tapping tool is made to do this. You likely will only need a few sizes.
-![alt][] | 2-Part epoxy, Chloroform or Acetone to assemble arm pieces if printing in 2 parts. 
-![alt][] | Wire strippers. These can be useful and save time if you have difficulty stripping wire with wire cutters. 
-![alt][] | Temperature adjustable soldering iron.
-![alt][] | Soldering station. With clips to hold components in place, magnifying glass, light etc.
+![alt][file] | Small flat file , Small round file , Medium half round file; to clean printed parts.
+![alt][toothpick] | Toothpick or similar disposable fine tip to help spread the glue.
+![alt][utilityknife] | Utility knife or razor to help clean parts. A sharp razor is helpful to clean “stringing” off the flexible parts.
+![alt][pliers] | A pair of needle nose pliers can come in handy.
+![alt][heatgun] | A heat gun is very useful for thermoforming. And some leather gloves to handle the hot plastic. (This replaces the required boiling water)
+![alt][plasti] | Plasti Dip - clear. I paint this on the fingertips and the entire palm grip area. It is durable when used with the primer.
+![alt][thread] | A thread Tap tool is handy. You can always heat a metal bolt and use it to clean the threads in the plastic. But a tapping tool is made to do this. You likely will only need a few sizes.
+![alt][epoxy] | 2-Part epoxy, Chloroform or Acetone to assemble arm pieces if printing in 2 parts. 
+![alt][strippers] | Wire strippers. These can be useful and save time if you have difficulty stripping wire with wire cutters. 
+![alt][goodsolder] | Temperature adjustable soldering iron.
+![alt][solderstation] | Soldering station. With clips to hold components in place, magnifying glass, light etc.
 
+[file]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Files.jpg
+[toothpick]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Toothpick.jpg
+[utilityknife]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Knife.jpg
+[pliers]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Pliers.jpg
+[heatgun]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-HeatGun.jpg
+[plasti]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Plasti.jpg
+[thread]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-ThreadTap.jpg
+[epoxy]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Epoxy.jpg
+[strippers]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-WireStripper.jpg
+[goodsolder]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-GoodSolder.jpg
+[solderstation]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-SolderStation.jpg
 
