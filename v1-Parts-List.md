@@ -1,5 +1,35 @@
 # Introduction
 This chapter contains a complete list of parts needed for the creation of the bionic arm.
 
-# Parts
+# Consumable Parts
 The complete list can be seen at the Google Spreadsheet [here](https://docs.google.com/spreadsheets/d/1J_KElpbI2e2fsmDbo6ZYc0AIcntSwFwn6EK6uJersbk/edit?usp=sharing)
+
+# Key Components Overview
+
+# Required Tools
+
+- Sandpaper for cleaning up parts after printing
+- Thick CA glue such as Super glue for assembling the forearm and sealing the knots in the fishing line. Two part epoxy can be used to assemble arm pieces.
+- Phillips head screwdriver to fit the tensioner bolts.
+- Hexagonal Allen wrench or Robertson square head drive. Depends if you use metal purchased bolts or the 3d printed bolts.
+- Sharp knife or scissors to cut the fishing line.
+- Pot of hot water for thermoforming.
+- Soldering Iron
+
+
+# Recommended Tools
+ Picture | Description
+---|---
+Picture | Part
+Picture | Part
+Picture |
+Picture |
+
+- Small flat file , Small round file , Medium half round file; to clean printed parts.
+- Toothpick or similar disposable fine tip to help spread the glue.
+- Utility knife or razor to help clean parts. A sharp razor is helpful to clean “stringing” off the flexible parts.
+- A pair of needle nose pliers can come in handy.
+- A heat gun is very useful for thermoforming. And some leather gloves to handle the hot plastic. (This replaces the required boiling water)
+- Plasti Dip - clear. I paint this on the fingertips and the entire palm grip area. It is durable when used with the primer.
+- A thread Tap tool is handy. You can always heat a metal bolt and use it to clean the threads in the plastic. But a tapping tool is made to do this. You likely will only need a few sizes.
+- Temperature adjustable soldering iron 
