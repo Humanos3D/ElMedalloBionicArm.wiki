@@ -1,3 +1,10 @@
+> Note on what to give the patient:
+> - Their Arm
+> - This user Guide 
+> - 2 Spare 18650 Batteries (Strongly Recommended)
+> - Battery Charger
+> - Your contact information so they can contact you if they have problems or questions.
+
 # Garcia Arm User Guide
 Name NOT Final
 
