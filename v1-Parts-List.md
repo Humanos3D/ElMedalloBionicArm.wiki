@@ -8,7 +8,7 @@ The complete list can be seen at the Google Spreadsheet [here](https://docs.goog
 These are the main components needed to make a functioning prototype of the prosthetic, many more small components are needed than this to construct an arm you can deliver to a recipient. This is simply meant to give you an idea of the primary components that go into the bionic prosthetic.
 
  Picture | Description
----|---
+-----|---
 ![alt-text][servo] | 2x MG-996R Servo Motors.
 ![alt-text][battery] | 2x 18650 Batteries (We recommend 4 so that the patient can charge 2 batteries while using 2 batteries)
 ![alt-text][EMG] | 2X OY Motion EMG Sensor
@@ -35,7 +35,7 @@ You may need to redesign you own circuit board. But you can follow the basic sch
 
 # Required Tools
  Picture | Description
----|---
+-----|---
 ![alt][sandpaper] | Sandpaper for cleaning up parts after printing
 ![alt][superglue] | Thick CA glue such as Super glue for assembling the forearm and sealing the knots in the fishing line. Two part epoxy can be used to assemble arm pieces.
 ![alt][phillips] | Phillips head screwdriver to fit the tensioner bolts.
