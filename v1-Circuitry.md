@@ -37,11 +37,8 @@ Current design can be found [here](https://drive.google.com/file/d/1jPrklBUdTEo0
 ------ MOHITH TO ADD -------
 
 # Other Components
+
+-------- MOHITH TO COMPLETE ---------
 ## Switches
 ## Battery
 ## EMG Custom Leads (optional)
-
-# On replacing components
-If you cannot source the arduino beetle or the voltage regulators you can use alternatives. The 6V voltage regulator should be able to withstand a 3A constant load. If you use another arduino the code should be able to be loaded identically. The arduino must have 2 analog read pins, 1 digital read pin and 2 pins capable of outputting PWM signals at a minimum. 
-
-You may need to redesign you own circuit board. 
