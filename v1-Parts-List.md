@@ -29,6 +29,7 @@ Picture | Hexagonal Allen wrench or Robertson square head drive. Depends if you 
 Picture | Sharp knife or scissors to cut the fishing line.
 Picture | Pot of hot water for thermoforming.
 Picture | Soldering Iron
+Picture | Multimeter. Required to set the voltage converter correctly
 
 
 # Recommended Tools
