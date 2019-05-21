@@ -38,7 +38,8 @@ Picture | Sharp knife or scissors to cut the fishing line.
 Picture | Pot of hot water for thermoforming.
 Picture | Soldering Iron
 Picture | Multimeter. Required to set the voltage converter correctly
-
+Picture | Hot glue gun
+Picture | Wire cutters
 
 # Recommended Tools
  Picture | Description
@@ -52,5 +53,10 @@ Picture | Plasti Dip - clear. I paint this on the fingertips and the entire palm
 Picture | A thread Tap tool is handy. You can always heat a metal bolt and use it to clean the threads in the plastic. But a tapping tool is made to do this. You likely will only need a few sizes.
 Picture | 2-Part epoxy, Chloroform or Acetone to assemble arm pieces if printing in 2 parts. 
 Picture | Temperature adjustable soldering iron .
+Picture | Wire strippers
+Picture | Long-nosed pliers
+Picture | Temperature adjustable soldering iron.
+Picture | Craft knife or scalpel. For cutting short-circuits on the board.
+Picture | Soldering station. With clips to hold components in place, magnifying glass, light etc.
 
 
