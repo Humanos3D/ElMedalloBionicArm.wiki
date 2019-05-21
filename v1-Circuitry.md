@@ -20,6 +20,8 @@ Please note: The micro controller specified in the diagram is the Arduino Uno, b
 
 The source for this circuit diagram can be found at [this file](https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-CircuitDiagram.cddx) and may be edited on [this website](https://www.circuit-diagram.org/editor/) if needed.
 
+# Breadboarding
+We highly recommend testing the servos, EMG sensors and Arduino. [You can load the code using these instructions][v1-Loading-Code]
 
 # Recommended Circuit-board Layout
 Current design can be found [here](https://drive.google.com/file/d/1jPrklBUdTEo0xP6IZcU2mfT_UK6Pt8eC/view?usp=sharing).
@@ -41,4 +43,4 @@ Current design can be found [here](https://drive.google.com/file/d/1jPrklBUdTEo0
 -------- MOHITH TO COMPLETE ---------
 ## Switches
 ## Battery
-## EMG Custom Leads (optional)
+## EMG Custom Leads (headphone stuff - optional)
