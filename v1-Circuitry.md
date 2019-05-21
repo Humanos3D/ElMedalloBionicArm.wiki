@@ -20,7 +20,7 @@ Current design can be found [here](https://drive.google.com/file/d/1jPrklBUdTEo0
 ----- MOHITH TO MODIFY ------
 
 ### Instructions
-1. Set MP1584 variable voltage converter to 5V
+1. Set MP1584 variable voltage converter to 6V
     1. Attach 7.4 V power source across "In+" and "In-" terminals
     1. Attach multi-meter probes across "Out+" and "Out-" terminals
     1. Turn the multimeter on to Voltage mode
