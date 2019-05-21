@@ -45,20 +45,9 @@ We highly recommend testing the servos, EMG sensors and Arduino before you begin
 Current design can be found [here](https://drive.google.com/file/d/1jPrklBUdTEo0xP6IZcU2mfT_UK6Pt8eC/view?usp=sharing).
 
 ----- MOHITH TO MODIFY ------
+### Components to Prepare
+### Instructions
 
-## Instructions
-1. Set MP1584 variable voltage converter to 6V
-    1. Attach 7.4 V power source across "In+" and "In-" terminals
-    1. Attach multi-meter probes across "Out+" and "Out-" terminals
-    1. Turn the multimeter on to Voltage mode
-    1. Use a screwdriver (if you don't have a screwdriver you can use a knife tip) to turn the screw on the voltage converter.
-    1. Check the output voltage until it is at 6.0V. Repeat from previous step until this condition is satisfied.
 
------- MOHITH TO ADD -------
 
-# Other Components
-
--------- MOHITH TO COMPLETE ---------
-## Switches
-## Battery
-## EMG Custom Leads (headphone stuff - optional)
+## EMG Custom Leads?? (headphone stuff - optional)
