@@ -4,7 +4,7 @@ This chapter contains a complete list of parts and tools needed for the creation
 # Consumable Parts
 The complete list can be seen at the Google Spreadsheet [here](https://docs.google.com/spreadsheets/d/1J_KElpbI2e2fsmDbo6ZYc0AIcntSwFwn6EK6uJersbk/edit?usp=sharing)
 
-### Key Components Overview
+## Key Components Overview
 These are the main components needed to make a functioning prototype of the prosthetic, many more small components are needed than this to construct an arm you can deliver to a recipient. This is simply meant to give you an idea of the primary components that go into the bionic prosthetic.
 
  Picture | Description
@@ -20,6 +20,12 @@ Picture | Fishing Line. This acts as an artificial tendon linking the servo moto
 
 
 [servo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Servo Motor"
+
+## Alternative Components
+
+If you cannot source the arduino beetle or the voltage regulators you can use alternatives. The 6V voltage regulator should be able to withstand a 3A constant load. If you use another arduino the code should be able to be loaded identically. The arduino must have 2 analog read pins, 1 digital read pin and 2 pins capable of outputting PWM signals at a minimum. 
+
+You may need to redesign you own circuit board. But you can follow the basic schematic diagram for the electronics found [here](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry).
 
 # Required Tools
  Picture | Description
