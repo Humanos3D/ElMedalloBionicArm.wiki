@@ -15,7 +15,7 @@ Before starting please read each of the articles here understand the full proces
     - [Parts List](v1-Parts-List) *Done*
     - [Patient Information Collection](v1-Patient-Information) - Oliver 
     - [File Preparation](v1-File-Preparation) *Done*
-    - [Socket Preparation](v1-Socket-Preparation) - Mohith
+    - [Form Fitting Insert](v1-Form-Fitting-Insert) - Mohith
 1. Manufacture
     - [Printing](v1-Printing) *Done*
     - [Loading Code](v1-Loading-Code) - Mark
