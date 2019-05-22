@@ -30,6 +30,27 @@ If you do choose to change the pin layout, then you will need to modify the [cir
 #define sensorPin2 A2         // EMG sensor 2, corresponds to servo 2 closing first
 ```
 
+### Debugging Mode
+
+These parameters can be set to high to enable system debugging messages over the Serial port.
+When they are set to 1 (high), the debugging messages will print.
+
+The EMGDebugging mode will be used when [calibrating the EMG sensors for each patient](https://github.com/enable-medellin/robotic-arm/wiki/v1-EMG-Calibration).
+
+```// Debugging options - 1 to show signals over serial interface (to viewed by Serial Monitor or Serial Plotter)
+boolean EMGDebugging = 0;
+boolean lockSwitchDebugging = 0;
+```
+
+ Mode | Description
+---|---
+EMGDebugging | Enables printing of 4 variables for each sensor. The 4 variables are:
+- emg_signal = The filtered analogue sensor data
+- state = The processed binary state of the signal
+- background = The background sensor level
+- transient_signal = The transient component of the signal (emg_signal - background).
+lockSwitchDebugging | 
+
 ### Servo Constants
 
 ```// Set constants
