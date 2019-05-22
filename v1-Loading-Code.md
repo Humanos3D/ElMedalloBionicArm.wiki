@@ -37,7 +37,7 @@ const int lockSwitchDelayTime = 20; // Lockswitch debouncing constants
 const int lockSwitchCounterLimit = 30; // Lockswitch debouncing constants
 ```
  Constant | Description | Calibration
----|---
+---|---|---
 OPEN_POS | The angle (in degrees) that Servo Motor #1 will turn to when the hand is opened. | Recommended to start as 0 degrees and modify as necessary.
 CLOSED_POS_GRIP1 | The angle (in degrees) that Servo Motor #1 will turn to when the hand is closed in Grip #1. | Recommended to start as 180 degrees and modify as necessary.
 CLOSED_POS_GRIP2 | The angle (in degrees) that Servo Motor #1 will turn to when the hand is closed in Grip #2. | Recommended to start as 180 degrees and modify as necessary.
