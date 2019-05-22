@@ -13,7 +13,7 @@ Before starting please read each of the articles here understand the full proces
 
 1. Preparation
     - [Parts List](v1-Parts-List) *Done*
-    - [Patient Information](v1-Patient-Information) Oliver - 3D Scanning Information
+    - [Patient Information Collection](v1-Patient-Information) - Oliver 
     - [File Preparation](v1-File-Preparation) *Done*
     - [Socket Preparation](v1-Socket-Preparation) - Mohith
 1. Manufacture
