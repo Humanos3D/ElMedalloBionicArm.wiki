@@ -36,6 +36,10 @@ const int SERVO_TIMEOUT_TIME = 1500; // Time after which the servos will stop tr
 const int lockSwitchDelayTime = 20; // Lockswitch debouncing constants
 const int lockSwitchCounterLimit = 30; // Lockswitch debouncing constants
 ```
+
+Please find below a table detailing the constants that you will need to change in order to calibrate each device.
+For each constant we have given a value that you can start your calibration at, but you may want to change these to modify how far each grip closes and opens, and the relative times that the fingers close for each grip type.
+
  Constant | Description | Recommended Starting Value
 ---|---|---
 OPEN_POS | The open position (in degrees) of Servo Motor 1. | 0
