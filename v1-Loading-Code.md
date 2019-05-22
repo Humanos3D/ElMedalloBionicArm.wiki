@@ -118,7 +118,7 @@ Please note:
 
  Parameter | Description | Value
 ---|---|---
-buttonFlag | When it is on, the processed EMG signals will be replaced by the pressing of the button. On each button press, the hand will toggle between open and closed position. By default Grip 1 will be triggered. If `lockSwitchFlag` is low and the lock switch is on, then Grip 2 will be triggered on each button press instead. | 0
+buttonFlag | When high, the processed EMG signals will be simulated by the pressing of the debug button. On each button press, the hand will toggle between open and closed position. By default Grip 1 will be triggered. If `lockSwitchFlag` is low and the lock switch is on, then Grip 2 will be triggered on each button press instead. | 0
 lockSwitchFlag | When this is high, the lock switch being on will cause the fingers to lock in position and not to move regardless of EMG sensor or debug button input. When it is low and buttonFlag is high, the lock switch can be used to toggle which grip the debug button will trigger (see above). | 1
 motorFlag1 | High to enable Motor 1, low to disable. | 1
 motorFlag2 | High to enable Motor 2, low to disable. | 1
