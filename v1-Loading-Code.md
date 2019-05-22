@@ -18,6 +18,7 @@ The code when opened in the IDE should look something like this:
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-ArduinoIDE.png">
 
 ## Setting parameters
+A full list of the parameters in the code that you will need to modify, as well as an explanation of what they do and recommended initial values for them can be found below.
 
 ### Pins - Optional
 If you follow our recommended component list and circuit diagram than this will not need to be changed.
@@ -34,7 +35,7 @@ If you do choose to change the pin layout, then you will need to modify the [cir
 #define sensorPin2 A2         // EMG sensor 2, corresponds to servo 2 closing first
 ```
 
-### Debugging Mode
+### Debugging Mode - Calibration Only
 
 These parameters can be set to high to enable system debugging messages over the Serial port.
 When they are set to 1 (high), the debugging messages will print.
