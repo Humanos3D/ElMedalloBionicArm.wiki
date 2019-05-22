@@ -24,7 +24,8 @@ If you follow our recommended component list and circuit diagram than this will 
 
 If you do choose to change the pin layout, then you will need to modify the [circuit diagram](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry) to correspond to your new layout.
 
-```// Define pins
+```
+// Define pins
 #define servoPin 9
 #define servoPin2 11
 #define lockSwitchPin 10
@@ -42,7 +43,8 @@ The EMGDebugging mode will be used when [calibrating the EMG sensors for each pa
 
 They should both be set to 0 for the arm to be functional.
 
-```// Debugging options - 1 to show signals over serial interface (to viewed by Serial Monitor or Serial Plotter)
+```
+// Debugging options - 1 to show signals over serial interface (to viewed by Serial Monitor or Serial Plotter)
 boolean EMGDebugging = 0;
 boolean lockSwitchDebugging = 0;
 ```
@@ -58,7 +60,8 @@ lockSwitchDebugging | Enables printing of counter used for debouncing of the loc
 
 ### Servo Constants
 
-```// Set constants
+```
+// Set constants
 const int OPEN_POS = 0;
 const int CLOSED_POS_GRIP1 = 180; // Motor angles in degrees
 const int CLOSED_POS_GRIP2 = 180;
@@ -99,7 +102,8 @@ These parameters are used to:
 - Activate the lock switch
 - Toggle input between the EMG sensors and the debugging button
 
-```// Setup parameters
+```
+// Setup parameters
 boolean buttonFlag = 0; // 0 to use EMG sensors; 1 to use button
 boolean lockSwitchFlag = 1; // 0 to have lockswitch toggle between which EMG signal the button simulates; 1 to use lockswitch as a lock switch
 boolean motorFlag1 = 1; // 0 to disable motor; 1 to enable
@@ -120,9 +124,9 @@ Please note:
 ---|---|---
 buttonFlag | When high, the processed EMG signals will be simulated by the pressing of the debug button. On each button press, the hand will toggle between open and closed position. By default Grip 1 will be triggered. If `lockSwitchFlag` is low and the lock switch is on, then Grip 2 will be triggered on each button press instead. | 0
 lockSwitchFlag | When this is high, the lock switch being on will cause the fingers to lock in position and not to move regardless of EMG sensor or debug button input. When it is low and buttonFlag is high, the lock switch can be used to toggle which grip the debug button will trigger (see above). | 1
-motorFlag1 | High to enable Motor 1, low to disable. | 1
-motorFlag2 | High to enable Motor 2, low to disable. | 1
-sensorType | Sensor type for Sensor 1. 0 if using the Protesis Avanzadas proprietary sensor. 1 if using the OYMotion sensor (recommended). | 1
+motorFlag1 | High to enable Motor 1; low to disable. | 1
+motorFlag2 | High to enable Motor 2; low to disable. | 1
+sensorType | Sensor type for Sensor 1. 0 if using the Protesis Avanzadas proprietary sensor; 1 if using the OYMotion sensor (recommended). | 1
 sensorType2 | Sensor type for Sensor 2 (as above). | 1
 sensorFlag | Position for Sensor 1. 0 to disable; 1 if mounted on patient bicep; 2 if mounted on patient forearm. | 
 sensorFlag2 | Position for Sensor 2 (as above). |  
