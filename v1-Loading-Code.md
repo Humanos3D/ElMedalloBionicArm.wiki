@@ -18,7 +18,10 @@ The code when opened in the IDE should look something like this:
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-ArduinoIDE.png">
 
 ## Setting parameters
-A full list of the parameters in the code that you will need to modify, as well as an explanation of what they do and recommended initial values for them can be found below.
+In the following section you will find:
+- A full list of the parameters in the code that you may or will need to modify
+- An explanation of their purposes
+- Recommended values for them (or in the case that they will need to be modified, recommended initial values to start your calibration at).
 
 ### Pins - Optional
 If you follow our recommended component list and circuit diagram than this will not need to be changed.
