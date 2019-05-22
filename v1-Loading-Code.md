@@ -55,7 +55,7 @@ You may want to change these to modify:
 - How far the hand opens and closes for each grip type.
 - Relative times when each finger closes for 
 
- Constant | Description | Recommended Starting Value
+ Constant | Description | Value
 ---|---|---
 OPEN_POS | The open position (deg) of Servo Motor 1. | 0
 CLOSED_POS_GRIP1 | The closed position (deg) of Servo 1 in Grip 1. | 180
@@ -65,7 +65,7 @@ CLOSED_POS2_GRIP1 | The closed position (deg) of Servo 2 in Grip 1. | 0
 CLOSED_POS2_GRIP2 | The closed position (deg) of Servo 2 in Grip 2. | 0
 DELAY_TIME_GRIP1 | Delay-time (ms) between Servo 1 and Servo 2 for Grip 1. | 300
 DELAY_TIME_GRIP2 | Delay-time (ms) between Servo 2 and Servo 1 for Grip 2. | 300
-SERVO_TIMEOUT_TIME | Time (ms) after which motors will time out. | 1500
+SERVO_TIMEOUT_TIME | Time (ms) after which motors will time out (to save power and prevent crushing objects). | 1500
 
 ### EMG Parameters
 
