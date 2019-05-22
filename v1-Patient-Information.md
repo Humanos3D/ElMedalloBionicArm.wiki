@@ -18,7 +18,7 @@ There are several measurements you will need from the recipient. The circumferen
  
 # 3D Scanning the Residual Limb
 
-> Much of this content was taken from the work done by Jon Schull's e-NABLE chapter in the USA. 
+> This 3D scan may be appropriate to create a prosthetic socket but this will not be covered in this guide. We are creating a form fitting insert that performs a similar function to the velcro straps covered by many enable mechanical arms. 
 
 
 
