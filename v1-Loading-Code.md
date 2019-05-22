@@ -46,14 +46,12 @@ const int lockSwitchDelayTime = 20; // Lockswitch debouncing constants
 const int lockSwitchCounterLimit = 30; // Lockswitch debouncing constants
 ```
 
-ensure that the hand is opening and closing on both grips to the desired amount.
-
 Please find below a table detailing the constants that you will need to change in order to calibrate each hand.
 For each constant we have given a value that you can start with.
 
-You may want to change these to modify:
+You may want to change these values to calibrate:
 - How far the hand opens and closes for each grip type.
-- Relative times when each finger closes for 
+- Relative times for which each finger closes. 
 
  Constant | Description | Value
 ---|---|---
@@ -66,6 +64,8 @@ CLOSED_POS2_GRIP2 | The closed position (deg) of Servo 2 in Grip 2. | 0
 DELAY_TIME_GRIP1 | Delay-time (ms) between Servo 1 and Servo 2 for Grip 1. | 300
 DELAY_TIME_GRIP2 | Delay-time (ms) between Servo 2 and Servo 1 for Grip 2. | 300
 SERVO_TIMEOUT_TIME | Time (ms) after which motors will time out (to save power and prevent crushing objects). | 1500
+
+
 
 ### EMG Parameters
 
