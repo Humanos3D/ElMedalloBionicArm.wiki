@@ -48,10 +48,10 @@ boolean lockSwitchDebugging = 0;
  Mode | Description
 ---|---
 EMGDebugging | Enables printing of 4 variables for each sensor. The 4 variables are:
- | emg_signal = The filtered analogue sensor data
- | state = The processed binary state of the signal
- | background = The background sensor level
- | transient_signal = The transient component of the signal (emg_signal - background).
+. | emg_signal = The filtered analogue sensor data
+. | state = The processed binary state of the signal
+. | background = The background sensor level
+. | transient_signal = The transient component of the signal (emg_signal - background).
 lockSwitchDebugging | Enables printing of counter used for debouncing of the lock switch.
 
 ### Servo Constants
