@@ -106,22 +106,26 @@ boolean motorFlag1 = 1; // 0 to disable motor; 1 to enable
 boolean motorFlag2 = 1; // 0 to disable motor; 1 to enable
 boolean sensorType = 1;                   // 0 for Protesis Avanzada; 1 for OYMotion
 boolean sensorType2 = 1;                   // 0 for Protesis Avanzada; 1 for OYMotion
-int sensorFlag = 2;                    // 0 to disable sensor; 1 for bicep; 2 for foreearm
+int sensorFlag = 2;                    // 0 to disable sensor; 1 for bicep; 2 for forearm
 int sensorFlag2 = 1;                   // 0 for disable sensor; 1 for bicep; 2 for forearm
 ```
 
 Please find below an explanation of each parameter and recommended values for them.
 
+Please note:
+- The flag being "off" or "low" means having a value of 0 assigned.
+- The flag being "on" or "high" means having a value of 1 assigned.
+
  Parameter | Description | Value
 ---|---|---
-buttonFlag | 
-lockSwitchFlag | 
-motorFlag1 | 
-motorFlag2 | 
-sensorType | 
-sensorType2 | 
-sensorFlag | 
-sensorFlag2 | 
+buttonFlag | When it is on, the processed EMG signals will be replaced by the pressing of the button. On each button press, the hand will toggle between open and closed position. By default Grip 1 will be triggered. If `lockSwitchFlag` is low and the lock switch is on, then Grip 2 will be triggered on each button press instead. | 0
+lockSwitchFlag | When this is high, the lock switch being on will cause the fingers to lock in position and not to move regardless of EMG sensor or debug button input. When it is low and buttonFlag is high, the lock switch can be used to toggle which grip the debug button will trigger (see above). | 1
+motorFlag1 | High to enable Motor 1, low to disable. | 1
+motorFlag2 | High to enable Motor 2, low to disable. | 1
+sensorType | Sensor type for Sensor 1. 0 if using the Protesis Avanzadas proprietary sensor. 1 if using the OYMotion sensor (recommended). | 1
+sensorType2 | Sensor type for Sensor 2 (as above). | 1
+sensorFlag | Position for Sensor 1. 0 to disable; 1 if mounted on patient bicep; 2 if mounted on patient forearm. | 
+sensorFlag2 | Position for Sensor 2 (as above). |  
 
 ### EMG Parameters
 
