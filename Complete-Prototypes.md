@@ -45,7 +45,7 @@ Before starting please read each of the articles here understand the full proces
 - Esteban Rojas: 3D Printing Wizard
 - Adam Armfield: Director of eNABLE Medellin
 
-TODO: Insert Headshots
+TODO: Insert Headshots & add Vincent and Elena to credit
 
 
 
