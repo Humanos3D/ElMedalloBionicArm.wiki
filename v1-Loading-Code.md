@@ -132,6 +132,10 @@ sensorFlag | Position for Sensor 1. 0 to disable; 1 if mounted on patient bicep;
 sensorFlag2 | Position for Sensor 2 (as above). |  
 
 ### EMG Parameters
+A much more detailed explanation on the EMG parameters and advice on setting their values can be found [here](https://github.com/enable-medellin/robotic-arm/wiki/v1-EMG-Calibration).
+
+A brief summary of the changeable parameters can be found below.
+
 ```
 // Calibration parameters
 float threshold_oy_forearm = .53;
@@ -153,8 +157,6 @@ float fall_time_pa_bicep = 1000;
 threshold_X_Y | The level that the transient portion of the EMG signal `transient_signal` must surpass to trigger a grip for sensor type X in position Y.
 rise_time_X_Y | The average time that it takes for the transient portion of the EMG signal to increase from 10% to 90% of it's active value for sensor type X in position Y.
 fall_time_X_Y | The average time that it takes for the transient portion of the EMG signal to decrease from 90% to 10% of it's active value for sensor type X in position Y.
-
-For further detail on the EMG parameters and advice on setting their values can be found [here](https://github.com/enable-medellin/robotic-arm/wiki/v1-EMG-Calibration)
 
 ## Loading code onto the Arduino
 Once you have your code prepared you can load it onto the Arduino. 
