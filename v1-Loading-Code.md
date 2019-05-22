@@ -12,7 +12,7 @@ The download link can be found [here](https://www.arduino.cc/en/Main/Software).
 
 The code when opened in the IDE should look something like this:
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-CircuitDiagram.png">
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-ArduinoIDE.png">
 
 ## Setting parameters
 
