@@ -6,7 +6,11 @@ The Arduino code can be found [here](https://github.com/enable-medellin/robotic-
 
 ## Setting parameters
 
-### Pins
+### Pins - Optional
+If you follow our recommended component list and circuit diagram than this will not need to be changed.
+
+If you do choose to change the pin layout, then you will need to modify the [circuit diagram](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry) to correspond to your new layout.
+
 ```// Define pins
 #define servoPin 9
 #define servoPin2 11
@@ -16,14 +20,37 @@ The Arduino code can be found [here](https://github.com/enable-medellin/robotic-
 #define sensorPin2 A2         // EMG sensor 2, corresponds to servo 2 closing first
 ```
 
- Parameter | Description
----|---
-Parameter #1 | Description #1
-Parameter #2 | Description #2
-Parameter #3 | Description #3
-Parameter #4 | Description #4
+### Servo Constants
+Some of the constants in the below code may need to be modified for each hand to ensure that the hand is opening and closing on both grips to the desired amount.
 
-Get EMG parameters from [here](https://github.com/enable-medellin/robotic-arm/wiki/v1-EMG-Calibration)
+```// Set constants
+const int OPEN_POS = 0;
+const int CLOSED_POS_GRIP1 = 180; // Motor angles in degrees
+const int CLOSED_POS_GRIP2 = 180;
+const int OPEN_POS2 = 180;
+const int CLOSED_POS2_GRIP1 = 0;
+const int CLOSED_POS2_GRIP2 = 0;
+const int DELAY_TIME_GRIP1 = 300;  // Delay in milliseconds
+const int DELAY_TIME_GRIP2 = 300;
+const int SERVO_TIMEOUT_TIME = 1500; // Time after which the servos will stop trying to turn and the arm will be available for another grip
+const int lockSwitchDelayTime = 20; // Lockswitch debouncing constants
+const int lockSwitchCounterLimit = 30; // Lockswitch debouncing constants
+```
+ Constant | Description | Calibration
+---|---
+OPEN_POS | The angle (in degrees) that Servo Motor #1 will turn to when the hand is opened. | Recommended to start as 0 degrees and modify as necessary.
+CLOSED_POS_GRIP1 | The angle (in degrees) that Servo Motor #1 will turn to when the hand is closed in Grip #1. | Recommended to start as 180 degrees and modify as necessary.
+CLOSED_POS_GRIP2 | The angle (in degrees) that Servo Motor #1 will turn to when the hand is closed in Grip #2. | Recommended to start as 180 degrees and modify as necessary.
+OPEN_POS2 | The angle (in degrees) that Servo Motor #2 will turn to when the hand is opened. | Recommended to start as 180 degrees and modify as necessary.
+CLOSED_POS2_GRIP1 | The angle (in degrees) that Servo Motor #2 will turn to when the hand is closed in Grip #1. | Recommended to start as 0 degrees and modify as necessary.
+CLOSED_POS2_GRIP2 | The angle (in degrees) that Servo Motor #2 will turn to when the hand is closed in Grip #2. | Recommended to start as 0 degrees and modify as necessary.
+DELAY_TIME_GRIP1 | 
+DELAY_TIME_GRIP2 | 
+SERVO_TIMEOUT_TIME | 
+
+### EMG Parameters
+
+Advice for determining the EMG parameters can be found [here](https://github.com/enable-medellin/robotic-arm/wiki/v1-EMG-Calibration)
 
 ## Loading code onto the Arduino
 Once you have your code prepared you can load it onto the Arduino. 
