@@ -16,5 +16,9 @@ There are several measurements you will need from the recipient. The circumferen
 
 **Forearm Length**: Measured from the elbow crease the the wrist crease. Measured on the intact arm. If needed you can increase or reduce the length of the arm by 5-10% and it will not be noticeable. Aim to have the arm close to 230mm as this allows space for all the electronics while reducing the moment (Force x Distance) applied to the recipients residual. 
  
+# 3D Scanning the Residual Limb
 
- 
+> Much of this content was taken from the work done by Jon Schull's e-NABLE chapter in the USA. 
+
+
+
