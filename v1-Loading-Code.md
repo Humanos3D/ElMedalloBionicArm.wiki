@@ -15,6 +15,8 @@ Parameter #2 | Description #2
 Parameter #3 | Description #3
 Parameter #4 | Description #4
 
+Get EMG parameters from [here](https://github.com/enable-medellin/robotic-arm/wiki/v1-EMG-Calibration)
+
 ## Loading code onto the Arduino
 Once you have your code prepared you can load it onto the Arduino. 
 1. Connect the Arduino Beetle to your computer using a USB cable. 
