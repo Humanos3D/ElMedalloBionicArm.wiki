@@ -31,7 +31,6 @@ If you do choose to change the pin layout, then you will need to modify the [cir
 ```
 
 ### Servo Constants
-Some of the constants in the below code may need to be modified for each hand to ensure that the hand is opening and closing on both grips to the desired amount.
 
 ```// Set constants
 const int OPEN_POS = 0;
@@ -47,20 +46,26 @@ const int lockSwitchDelayTime = 20; // Lockswitch debouncing constants
 const int lockSwitchCounterLimit = 30; // Lockswitch debouncing constants
 ```
 
-Please find below a table detailing the constants that you will need to change in order to calibrate each device.
-For each constant we have given a value that you can start your calibration at, but you may want to change these to modify how far each grip closes and opens, and the relative times that the fingers close for each grip type.
+ensure that the hand is opening and closing on both grips to the desired amount.
+
+Please find below a table detailing the constants that you will need to change in order to calibrate each hand.
+For each constant we have given a value that you can start with.
+
+You may want to change these to modify:
+- How far the hand opens and closes for each grip type.
+- Relative times when each finger closes for 
 
  Constant | Description | Recommended Starting Value
 ---|---|---
-OPEN_POS | The open position (in degrees) of Servo Motor 1. | 0
-CLOSED_POS_GRIP1 | The closed position (in degrees) of Servo Motor 1 in Grip 1. | 180
-CLOSED_POS_GRIP2 | The closed position (in degrees) of Servo Motor 1 in Grip 2. | 180
-OPEN_POS2 | The open position (in degrees) of Servo Motor 2. | 180
-CLOSED_POS2_GRIP1 | The closed position (in degrees) of Servo Motor 2 in Grip 1. | 0
-CLOSED_POS2_GRIP2 | The closed position (in degrees) of Servo Motor 2 in Grip 2. | 0
-DELAY_TIME_GRIP1 | Wait-time (in milliseconds) between Motor 1 and Motor 2 closing for Grip 1. | 300
-DELAY_TIME_GRIP2 | Wait-time (in milliseconds) between Motor 2 and Motor 1 closing for Grip 2. | 300
-SERVO_TIMEOUT_TIME | Time (in milliseconds) after which motors will switch off (to save power and prevent crushing of objects). | 1500
+OPEN_POS | The open position (deg) of Servo Motor 1. | 0
+CLOSED_POS_GRIP1 | The closed position (deg) of Servo 1 in Grip 1. | 180
+CLOSED_POS_GRIP2 | The closed position (deg) of Servo 1 in Grip 2. | 180
+OPEN_POS2 | The open position (deg) of Servo 2. | 180
+CLOSED_POS2_GRIP1 | The closed position (deg) of Servo 2 in Grip 1. | 0
+CLOSED_POS2_GRIP2 | The closed position (deg) of Servo 2 in Grip 2. | 0
+DELAY_TIME_GRIP1 | Delay-time (ms) between Servo 1 and Servo 2 for Grip 1. | 300
+DELAY_TIME_GRIP2 | Delay-time (ms) between Servo 2 and Servo 1 for Grip 2. | 300
+SERVO_TIMEOUT_TIME | Time (ms) after which motors will time out. | 1500
 
 ### EMG Parameters
 
