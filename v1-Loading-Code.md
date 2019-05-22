@@ -7,13 +7,13 @@ The Arduino code can be found [here](https://github.com/enable-medellin/robotic-
 ## Setting parameters
 
 ### Pins
-`''// Define pins
+```// Define pins
 #define servoPin 9
 #define servoPin2 11
 #define lockSwitchPin 10
 #define buttonPin A1
 #define sensorPin A0          // EMG sensor 1, corresponds to servo 1 closing first
-#define sensorPin2 A2         // EMG sensor 2, corresponds to servo 2 closing first`''
+#define sensorPin2 A2         // EMG sensor 2, corresponds to servo 2 closing first```
 
  Parameter | Description
 ---|---
