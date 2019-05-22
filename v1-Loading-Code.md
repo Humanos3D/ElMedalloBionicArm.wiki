@@ -1,7 +1,10 @@
 # Introduction
 This chapter will cover setting of all parameters and programming of the Arduino micro controller for the arm. Coding experience is not necessary.
 
-# Editing code
+# Code overview
+[Insert word flow chart showing how each of the functions in the code interact]
+
+# Preparing code
 The Arduino code can be found [here](https://github.com/enable-medellin/robotic-arm/blob/master/full_release_v1/full_release_v1.ino).
 
 ## Opening Arduino IDE
@@ -99,4 +102,4 @@ Once you have your code prepared you can load it onto the Arduino.
 3. Choose the correct serial port for your board. Choose Tools→Serial Port→comX and select the port marked with an arduino connected. In Windows the arduino should appear automatically in this list, if it does not try unplugging and plugging it back in. 
 4. Click the Upload button. This is the button that points to the right in the bottom of the Arduino IDE. You can also use the keyboard shortcut Ctrl+U for Windows.
 
-To test the code you can wire everything up by breadboard as suggested [here](v1-Circuitry#breadboarding) or test your already finished circuit. 
+To test the code you can wire everything up by breadboard as suggested [here](v1-Circuitry#breadboarding) or test your already finished circuit.
