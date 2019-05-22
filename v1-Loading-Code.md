@@ -40,6 +40,8 @@ When they are set to 1 (high), the debugging messages will print.
 
 The EMGDebugging mode will be used when [calibrating the EMG sensors for each patient](https://github.com/enable-medellin/robotic-arm/wiki/v1-EMG-Calibration).
 
+They should both be set to 0 for the arm to be functional.
+
 ```// Debugging options - 1 to show signals over serial interface (to viewed by Serial Monitor or Serial Plotter)
 boolean EMGDebugging = 0;
 boolean lockSwitchDebugging = 0;
@@ -89,7 +91,37 @@ DELAY_TIME_GRIP1 | Delay-time (ms) between Servo 1 and Servo 2 for Grip 1. | 300
 DELAY_TIME_GRIP2 | Delay-time (ms) between Servo 2 and Servo 1 for Grip 2. | 300
 SERVO_TIMEOUT_TIME | Time (ms) after which motors will time out (to save power and prevent crushing objects). | 1500
 
+### Setup Parameters
 
+These parameters are used to:
+- Activate and disactivate motors
+- Change sensor types, sensors positions
+- Activate the lock switch
+- Toggle input between the EMG sensors and the debugging button
+
+```// Setup parameters
+boolean buttonFlag = 0; // 0 to use EMG sensors; 1 to use button
+boolean lockSwitchFlag = 1; // 0 to have lockswitch toggle between which EMG signal the button simulates; 1 to use lockswitch as a lock switch
+boolean motorFlag1 = 1; // 0 to disable motor; 1 to enable
+boolean motorFlag2 = 1; // 0 to disable motor; 1 to enable
+boolean sensorType = 1;                   // 0 for Protesis Avanzada; 1 for OYMotion
+boolean sensorType2 = 1;                   // 0 for Protesis Avanzada; 1 for OYMotion
+int sensorFlag = 2;                    // 0 to disable sensor; 1 for bicep; 2 for foreearm
+int sensorFlag2 = 1;                   // 0 for disable sensor; 1 for bicep; 2 for forearm
+```
+
+Please find below an explanation of each parameter and recommended values for them.
+
+ Parameter | Description | Value
+---|---|---
+buttonFlag | 
+lockSwitchFlag | 
+motorFlag1 | 
+motorFlag2 | 
+sensorType | 
+sensorType2 | 
+sensorFlag | 
+sensorFlag2 | 
 
 ### EMG Parameters
 
