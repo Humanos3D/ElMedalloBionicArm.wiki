@@ -4,6 +4,16 @@ This chapter will cover setting of all parameters and programming of the Arduino
 # Editing code
 The Arduino code can be found [here](https://github.com/enable-medellin/robotic-arm/blob/master/full_release_v1/full_release_v1.ino).
 
+## Opening Arduino IDE
+
+We recommend loading the code on using the official Arduino IDE.
+
+The download link can be found [here](https://www.arduino.cc/en/Main/Software).
+
+The code when opened in the IDE should look something like this:
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-CircuitDiagram.png">
+
 ## Setting parameters
 
 ### Pins - Optional
