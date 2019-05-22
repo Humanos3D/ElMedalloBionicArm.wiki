@@ -52,7 +52,11 @@ Current design can be found [here](https://drive.google.com/file/d/1jPrklBUdTEo0
 1. Changing Connectors on EMG Sensors
 
 ### Instructions
+[Order to solder things in]
 
+### Tips
+- Check for and clean connections and no short-circuits (by measuring resistance with the multi-meter) as you are soldering to make sure that connections are correct
+  - This will make soldering take longer but likely save you time in the long-run is much easier to debug like this than waiting until you finish the soldering and not being able to identify where a short-circuit is.
 
 
 ## EMG Custom Leads?? (headphone stuff - optional)
