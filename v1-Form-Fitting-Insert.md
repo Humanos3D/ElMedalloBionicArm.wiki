@@ -1,6 +1,6 @@
 # Disclaimer
 
-The instructions presented here are for a form fitting insert, **not a prosthetic socket**. A prosthetic socket is designed to selectively apply pressure to different parts of the elbow joint of an amputee and allow free movement of the forearm without applying excessive pressure. Our design does not do this, this is due to a us not having specialist knowledge and that our first test patient had an atypical residual and no movement in the elbow. 
+The instructions presented here are for a form fitting insert, **not a prosthetic socket**. A prosthetic socket is designed to selectively apply pressure to different parts of the elbow joint of an amputee and allow free movement of the forearm without applying excessive pressure. Our design does not do this (this is due to a us not having the specialist knowledge required and that our first test patient had an atypical residual and no movement in the elbow). 
 
 The form fitting insert presented here is a more comfortable alternative of the velcro strap method used commonly by many eNABLE mechanical arm designs. 
 
