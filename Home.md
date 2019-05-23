@@ -4,6 +4,8 @@ Welcome to the Robotic Arm wiki!  Below is the link to the complete documentatio
 
 See the links below for more information on development.
 
+Please read the following [primer on GitHub](https://github.com/enable-medellin/general/wiki/Github) before making changes to the code base or Wiki documentation.
+
 [Sensor Documents](https://github.com/enable-medellin/robotic-arm/wiki/Sensor-Documents)
 
 [CAD Documents](https://github.com/enable-medellin/robotic-arm/wiki/CAD-Documents)
