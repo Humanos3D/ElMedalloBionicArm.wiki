@@ -3,8 +3,8 @@ This chapter will cover setting of all parameters and programming of the Arduino
 
 # Code Overview
 Please find below an overview of the basic logic and flow of the Arduino code for the robotic arm.
-
 For more detail in exactly what each parameter of the code can modify. Please keep reading.
+
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Programming-FlowChart.png">
 
 # Preparing Code
