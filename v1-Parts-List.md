@@ -34,7 +34,7 @@ These are the main components needed to make a functioning prototype of the pros
 If you cannot source some of these listed components as per the spreadsheet, then here are some suggested alternatives and notes on selecting alternatives.
 
 ### Arduino Beetle
-If you use a different type of micro-controller than you should ensure that the controller is Arduino-compatible and the code is able to be loaded identically and all of the necessary pin inputs and outputs are available as per the [circuit diagram](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry) (2 analog read pins, 1 digital read pin and 2 pins capable of outputting PWM signals at a minimum).
+If you use a different type of micro-controller than you should ensure that the controller is Arduino-compatible, the code is able to be loaded identically and that all of the necessary input and output pins are available as per the [circuit diagram](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry) (2 analog input pins, 1 digital input pin and 2 pins capable of outputting digital PWM signals at a minimum).
 
 One possible alternative would be an Arduino Uno clone such as [this](https://www.bigtronica.com/centro/sistemas-arduino/tarjetas-arduino/3-arduino-uno-smd-5053212000035.html?search_query=arduino&results=165) with a cost of 23.000 COP.
 ### Voltage Converters
