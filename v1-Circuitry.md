@@ -45,7 +45,7 @@ We highly recommend testing the servos, EMG sensors and Arduino before you begin
 # Recommended Circuit-board Layout
 Current design can be found [here](https://drive.google.com/file/d/1jPrklBUdTEo0xP6IZcU2mfT_UK6Pt8eC/view?usp=sharing).
 
------ MOHITH TO MODIFY ------
+----- MOHITH TO MODIFY AND REMOVE OLD DESIGN FROM PUBLIC GOOGLE DRIVE ------
 ### Components to Prepare
 1. Soldering Switches
 1. Changing Connectors on Servos
