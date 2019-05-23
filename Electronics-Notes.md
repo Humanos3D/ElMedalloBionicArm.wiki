@@ -39,7 +39,7 @@ $300 USD cap on components (~ 900.000 COP)
 - Soldering station
   - With clips, magnifying glass, light etc.
 
-# Alternatives
+# Alternatives Considered
 ## Battery system
 - 2x [1800mAh 3.7 V Li-Po batteries](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-po/1575-bateria-li-po-37v-1800mah-5053212015756.html) in series = 40.000 COP
   - May need higher capacity alternative?
