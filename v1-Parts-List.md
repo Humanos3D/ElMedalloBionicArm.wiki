@@ -44,7 +44,7 @@ One possible alternative would be an Arduino Uno clone such as [this](https://ww
 - Efficiency: > 90% ideally.
 - Dimensions: Less than 20mm x 20mm x 5mm
 ### Circuit board
-You may need to redesign you own circuit board. But you can follow the basic schematic diagram for the electronics found [here](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry).
+If you cannot find the specific strip-board/prototyping board layout that we have recommended in the parts list, then you may need to redesign you own circuit board layout to fit within the board that is available to you. But you can follow the basic schematic diagram for the electronics found [here](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry).
 ### 18650 charger
 - One alternative would be this [2-cell AC wall charger](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-ion/532-cargador-a-110vac-para-2-pilas-18650-5053212005320.html?search_query=18650+cargador&results=15)
 - We also have some cheaper alternatives like this [2-cell AC wall charger](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/cargadores-1/cargador-inteligente-para-baterias-de-litio-18650-de-36-37v-cargador-de-baterias-lipo-pol%C3%ADmero-3-7-detail), or this [Single-cell AC wall charger](https://suconel.com/nueva3/tienda/cargador-de-bateria-universal-li-ion-3-7v-dc-500ma/).
