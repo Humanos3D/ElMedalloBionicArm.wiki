@@ -14,24 +14,24 @@ Before starting please read each of the articles here understand the full proces
 
 
 1. Preparation
-    - [Parts List](v1-Parts-List) - Done
-    - [Patient Information Collection](v1-Patient-Information) - Oliver 
-    - [File Preparation](v1-File-Preparation) *Done*
-    - [Form Fitting Insert](v1-Form-Fitting-Insert) - Mohith
+    1. [Parts List](v1-Parts-List) - Done
+    1. [Patient Information Collection](v1-Patient-Information) - Oliver 
+    1. [File Preparation](v1-File-Preparation) *Done*
+    1. [Form Fitting Insert](v1-Form-Fitting-Insert) - Mohith
 1. Manufacture
-    - [Printing](v1-Printing) *Done* 
-    - [Circuitry](v1-Circuitry) - Mohith
-    - [EMG Calibration](v1-EMG-Calibration) - Ben
-    - [Loading Code](v1-Loading-Code) - Done
+    1. [Printing](v1-Printing) *Done* 
+    1. [Circuitry](v1-Circuitry) - Mohith
+    1. [EMG Calibration](v1-EMG-Calibration) - Ben
+    1. [Loading Code](v1-Loading-Code) - Done
 1. Assembly
-    - [Assembling Kwawu Arm](v1-Assembling-Kwawu-Arm) *Done*
-    - [Assembling Mechatronic Components](v1-Assembling-Mechatronic-Components) - Oliver
+    1. [Assembling Kwawu Arm](v1-Assembling-Kwawu-Arm) *Done*
+    1. [Assembling Mechatronic Components](v1-Assembling-Mechatronic-Components) - Oliver
 1. User Guide
-    - [User Guide](v1-User-Guide) - Oliver (w/ help from others)
-    - [Physiotherapy Info] - ?
+    1. [User Guide](v1-User-Guide) - Oliver (w/ help from others)
+    1. [Physiotherapy Info] - ?
 1. Future Work 
-    - [Development Findings for Wider Enable Community](v1-Developmental-Findings) **lower priority**
-    - For eNABLE Volunteers, check the GitHub issues page, suggestions for continued developing are listed there. 
+    1. [Development Findings for Wider Enable Community](v1-Developmental-Findings) **lower priority**
+    1. For eNABLE Volunteers, check the GitHub issues page, suggestions for continued developing are listed there. 
 
 
 
