@@ -54,11 +54,11 @@ $300 USD cap on components (~ 900.000 COP)
 - = 15.000-28.000 COP
 
 #### Expected Battery Life
-- Battery energy capacity: 2 * 2200-4000 mAh * 3.7 V = 58-106 kJ
-- Worst-case motor power usage: 3 * 6 V * 1.4 A (stall current, will be less than this) = 25.2 Watts
-- Voltage regulator efficiency = 60-70% (for L7805, L7806 or LM323) up to ~90% for some of the other ones.
-- 25-60 minute estimated run time (2200-4000 mAh battery and 60-90% efficient voltage regulator) under peak power usage (all 3 motors moving constantly under full load).
-- We want  >12 hours active under "normal usage conditions" (determine what these are exactly) and <8 hours charge time
+- Battery energy capacity: 2 * 3000 mAh * 3.7 V = 80 kJ
+- Worst-case motor power usage: 2 * 6 V * 1.4 A (stall current, will be less than this) = 16.8 Watts
+- Voltage regulator efficiency ~90%.
+- 70 minute estimated motor run time under peak power usage (both motors constantly under stall current).
+- It is expected that this will be sufficient for 12 hours of standard usage throughout the day, but further testing on this is needed.
 
 ## Micro-controller
 - 1x Arduino Uno such as [this](https://www.bigtronica.com/centro/sistemas-arduino/tarjetas-arduino/3-arduino-uno-smd-5053212000035.html?search_query=arduino&results=165) = 23.000 COP
