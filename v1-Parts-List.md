@@ -32,14 +32,19 @@ These are the main components needed to make a functioning prototype of the pros
 
 ## Alternative Components
 If you cannot source some of these listed components as per the spreadsheet, then here are some suggested alternatives and notes on selecting alternatives:
-- Arduino Beetle
-  - If you use a different type of micro-controller than you should ensure that the controller is Arduino-compatible and the code is able to be loaded identically and all of the necessary pin inputs and outputs are available as per the [circuit diagram](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry) (2 analog read pins, 1 digital read pin and 2 pins capable of outputting PWM signals at a minimum).
-  - One possible alternative would be an Arduino Uno clone such as [this](https://www.bigtronica.com/centro/sistemas-arduino/tarjetas-arduino/3-arduino-uno-smd-5053212000035.html?search_query=arduino&results=165) = 23.000 COP.
-- Voltage Converters
-  - 
-- Circuit board
+
+### Arduino Beetle
+- If you use a different type of micro-controller than you should ensure that the controller is Arduino-compatible and the code is able to be loaded identically and all of the necessary pin inputs and outputs are available as per the [circuit diagram](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry) (2 analog read pins, 1 digital read pin and 2 pins capable of outputting PWM signals at a minimum).
+- One possible alternative would be an Arduino Uno clone such as [this](https://www.bigtronica.com/centro/sistemas-arduino/tarjetas-arduino/3-arduino-uno-smd-5053212000035.html?search_query=arduino&results=165) = 23.000 COP.
+### Voltage Converters
+#### Required Specifications
+- Voltages: Arduino 5 V, Sensors 5 V, Motors 4.8 - 6.6 V
+- Amps: Motors 2-3x 1.4 A peak current draw, other devices negligible
+- Efficiency: > 90% ideally.
+- Dimensions: Less than 20mm x 20mm x 5mm
+### Circuit board
   - You may need to redesign you own circuit board. But you can follow the basic schematic diagram for the electronics found [here](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry).
-- 18650 charger
+### 18650 charger
   - [2-battery wall charger](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-ion/532-cargador-a-110vac-para-2-pilas-18650-5053212005320.html?search_query=18650+cargador&results=15)
   - Cheap alternatives: [Double - 1+D](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/cargadores-1/cargador-inteligente-para-baterias-de-litio-18650-de-36-37v-cargador-de-baterias-lipo-pol%C3%ADmero-3-7-detail), [Single - Suconel](https://suconel.com/nueva3/tienda/cargador-de-bateria-universal-li-ion-3-7v-dc-500ma/).
 
