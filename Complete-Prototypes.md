@@ -14,16 +14,15 @@ Before starting please read each of the articles here understand the full proces
 
 
 1. Preparation
-    - [Parts List](v1-Parts-List) - Mark
+    - [Parts List](v1-Parts-List) - Done
     - [Patient Information Collection](v1-Patient-Information) - Oliver 
     - [File Preparation](v1-File-Preparation) *Done*
     - [Form Fitting Insert](v1-Form-Fitting-Insert) - Mohith
 1. Manufacture
     - [Printing](v1-Printing) *Done* 
-    - [Circuitry](v1-Circuitry) - Mark & Mohith
+    - [Circuitry](v1-Circuitry) - Mohith
     - [EMG Calibration](v1-EMG-Calibration) - Ben
-    - [Loading Code](v1-Loading-Code) - Mark
-      - Parameters to set up, EMG thresholds etc. 
+    - [Loading Code](v1-Loading-Code) - Done
 1. Assembly
     - [Assembling Kwawu Arm](v1-Assembling-Kwawu-Arm) *Done*
     - [Assembling Mechatronic Components](v1-Assembling-Mechatronic-Components) - Oliver
