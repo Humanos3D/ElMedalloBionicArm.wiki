@@ -11,5 +11,3 @@ Pages related to sensors for the robotic arm
 1. [Initial EMG Algorithm](https://github.com/enable-medellin/robotic-arm/wiki/initial-EMG-Algorithm)
 
 1. [Patient Sensor Evaluation](https://github.com/enable-medellin/robotic-arm/wiki/Patient-Sensor-Evaluation)
-
-1. [Ultrasonic Range Finder](https://github.com/enable-medellin/robotic-arm/wiki/Ultrasonic-range-sensor)
