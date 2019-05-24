@@ -1,6 +1,6 @@
 # Introduction
 
-This document will walk you though using OpenSCAD to size and make printable STL files for the Kwawu Arm 2.0. You should already have the required patient measurements from the [Patient Information](v1-Patient-Information) document. This document will not cover how to make a custom socket using Fusion 360, that is a [seperate guide](v1-Socket-Preparation). 
+This document will walk you though using OpenSCAD to size and make printable STL files for the El Medallo. You should already have the required patient measurements from the [Patient Information](v1-Patient-Information) document. This document will not cover how to make a custom socket using Fusion 360, that is a [seperate guide](v1-Socket-Preparation). 
 
 > The majority of the documentation here was copied from the "Using OpenSCAD to Render Kwawu Arm 2.0 - Socket_Version" pdf which was written by Jacquin Buchanan, the original files can be found [here](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product).
 
@@ -10,7 +10,7 @@ All the necessary files can be grabbed from [our google drive](https://drive.goo
 
 # Downloading and Installing OpenSCAD
 1. Download and install OpenSCAD. You need the latest development snapshot to be able to use the customizer feature. Unlike the old stable version which has a yellow program icon, the development snapshot has a blue icon. You can find it here: [http://www.openscad.org/downloads.html#snapshots](http://www.openscad.org/downloads.html#snapshots)
-1. Once you have installed OpenSCAD, open the file “Kwawu 2.0 Prosthetic Arm-Mechatronic-Version.scad”
+1. Once you have installed OpenSCAD, open the file “El_Medallo_1.0_Prosthetic_Arm.scad”
 1. Go to the Preferences menu, and in the ‘Features’ section, ensure Customizer is enabled (you only need to do this once).
     
     <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD1.jpg" width="500"> 
@@ -52,12 +52,12 @@ Choose which arm you will be making left or right.
 ### Arm Length, Forearm Circumference, and BicepCircumference:
 All are from the direct measurements take in the previous section. While these can be any numbers allow by the sliders, you will want all four sliders to be roughly aligned vertically. If the sliders do not roughly line up vertically together then the arm will likely have an unnatural look to it. Meaning you will have a child’s hand on an adult’s arm or vice versa.
 
-### Additional Hand Scale
-This parameter allows scaling of the hand above or below the basic scale of the arm. This is sometimes necessary if the recipient has a particularly “stocky” arm, or the opposite a thin arm with large hands. Left at 100% the arm will always make a smooth transition to the hand. If this scale is less than 100% there will be an edge at the wrist, because the wrist is larger than the hand. If this is above 100% there will be an edge because the hand is larger than the arm.
-
 ### Padding Thickness
 Choose the thickness of the padding that will be used to line the cuff and forearm. This thickness will contribute to the overall circumference of the forearm and the cuff.
 > For the Bionic Prosthetic we found that often me make the stump and electronics fit into the socket we had to have a proportionally large forearm circumference/increase the Padding Thickness. To compensate for this setting hand scale between 80-90% makes the hand look normal.
+
+### Additional Hand Scale
+This parameter allows scaling of the hand above or below the basic scale of the arm. This is sometimes necessary if the recipient has a particularly “stocky” arm, or the opposite a thin arm with large hands. Left at 100% the arm will always make a smooth transition to the hand. If this scale is less than 100% there will be an edge at the wrist, because the wrist is larger than the hand. If this is above 100% there will be an edge because the hand is larger than the arm.
 
 ### Arm Pieces
 The forearm can be printed as one or two pieces. If it is printed as more than one piece you will glue the pieces together with 2-part epoxy or super glue. The only reason to use more than one piece is so it will fit on your printer bed. To get a rough idea to know if the part will fit on your printer, you can preview it specifically.
@@ -90,8 +90,11 @@ If chosen a cut out is made in the palm to slide a soft pencil holder.
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD11.jpg"> 
 
-### Mechatronic Modifications
-Current a non functional toggle that changes some of the Kwawu Arm Modifications, leave as "Yes".
+### Cuff Heighten
+This makes the cuff fit much better if the bicep circumference is much smaller than the forearm circumference. 
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD14.jpg"> 
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD15.jpg"> 
 
 # Render and Save STL files
 
@@ -104,11 +107,11 @@ You will have to select each part to preview then press Render, and then Save ST
 
 The parts contained in the folder "ready_for_print" do not need to be rendered in OpenSCAD, these files can be loaded directly into a slicer and printed, you will need 1 copy of each of these to assemble the bionic prosthetic. 
 
-# Exporting Files for Socket Preparation
+# Exporting Files for Fitted Insert Preparation
 
-If you are making a custom socket for the recipient render and export the Arm2Interior part, **do not print this file**, it is a template for the socket. The Arm2 part rendered export (or if you are printing a single arm component, the Arm part render) will also be modified in the process of making the custom socket. 
+If you are making a custom fitted insert for the recipient render and export the Arm2Interior part, **do not print this file**, it is a template for the socket. The Arm2 part rendered export (or if you are printing a single arm component, the Arm part render) will also be modified in the process of making the custom insert. 
 
-If you will be creating the custom socket, move to the [next chapter](v1-Socket-Preparation), if someone else is making the socket then pass them the 2 stl's as well as the scan of the recipients stump. 
+If you will be creating the custom insert, move to the [next chapter](v1-Socket-Preparation), if someone else is making the socket then pass them the 2 stl's as well as the scan of the recipients stump. 
 
 Have Fun!
 
