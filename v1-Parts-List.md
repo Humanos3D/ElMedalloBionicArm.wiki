@@ -1,5 +1,5 @@
 # Introduction
-This chapter contains a complete list of parts and tools needed/recommended for the assembly of the bionic arm.
+This chapter contains a [complete list](https://docs.google.com/spreadsheets/d/1J_KElpbI2e2fsmDbo6ZYc0AIcntSwFwn6EK6uJersbk/edit?usp=sharing) of parts and tools needed/recommended for the assembly of the bionic arm.
 
 > Some of the documentation here was copied from the "Printing and Assembly of Kwawu Arm 2.0 Socket Version" pdf which was written by Jacquin Buchanan, the original files can be found [here](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product).
 
