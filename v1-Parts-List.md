@@ -35,7 +35,7 @@ These are the main components needed to make a functioning prototype of the pros
 -----|---
 ![alt][sandpaper] | Sandpaper for cleaning up parts after printing
 ![alt][superglue] | Thick CA glue such as Super glue for assembling the forearm and sealing the knots in the fishing line. Two part epoxy can be used to assemble arm pieces.
-![alt][phillips] | Phillips head screwdriver to fit the tensioner bolts.
+![alt][phillips] | Phillips head screwdriver to for the servo screws, horns and other bolts. 
 ![alt][allen] | Hexagonal Allen wrench or Robertson square head drive. Depends if you use metal purchased bolts or the 3d printed bolts.
 ![alt][scissors] | Sharp knife or scissors to cut the fishing line.
 ![alt][water] | Pot of hot water for thermoforming.
