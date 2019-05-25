@@ -5,13 +5,8 @@ This chapter covers assembly of the majority of pieces of the original Kwawu arm
 > All of the documentation here was copied from the "Printing and Assembly of Kwawu Arm 2.0 Socket Version" pdf which was written by Jacquin Buchanan, the original files can be found [here](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product).
 
 # Preparation
-## Non-Printed Parts
-- 80-100 lbs Strength braided Fishing Line. Dyneema is the name of material used in recommended fishing line. For a 100% size hand you will need about 10 feet.
-- 3/8” Thick Self-Adhesive Firm Foam. This lines the inside of the Forearm (if you are not making a custom socket) and the Cuff. Medical grade foam is better. Inexpensive foam can grow mold, and deteriorate over extended use. I often use neoprene as a washable durable compromise.
-- 8 x Velcro straps, 8” to 12” long, 1” wide, non-elastic (often sold as cable straps). You may prefer 2” wide straps of the same type.
-- Metal or Nylon bolts. I recommend you use metal or store bought nylon bolts instead of the 3D printed ones. For the Elbow I recommend a Metal bolt. To hold the palm together I recommend store bought Nylon bolts (they are lighter than metal and durable). You may choose to use the printed ones for esthetic reasons in the palm and elbow. All the bolt threads are generated as standard ISO metric sizes.
-- 10mm small threaded screws
-- ThreadLocker Blue Gel. Recommended to put on the bolt threads so they do not work loose. You can use glue if you do not have this.
+## Parts and Tools
+Make sure you have all of the mechanical parts listed [here](https://docs.google.com/spreadsheets/d/1J_KElpbI2e2fsmDbo6ZYc0AIcntSwFwn6EK6uJersbk/edit?usp=sharing) as well as the [required tools](https://github.com/enable-medellin/robotic-arm/wiki/v1-Parts-List#required-tools) (The hot glue gun and soldering iron are not needed for this portion of the assembly though having the multimeter handy is useful for troubleshooting).
 
 ## Preparing the Printed Parts 
 Be prepared to sand, file and generally finish the parts. If you oriented the finger phalanx as suggested you will need to sand the curved back end of the parts. Added supports and spreading will mean the back is not round.
