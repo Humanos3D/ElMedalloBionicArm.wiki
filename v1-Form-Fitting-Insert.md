@@ -6,7 +6,7 @@ The form fitting insert presented here is a more comfortable alternative of the 
 
 If you want to create a proper socket that correctly interfaces with the elbow anatomy unfortunately there are no guides we feel that we can recommend that are comprehensive enough. If you wish to undertake this task feel free to use the methods here to interface the socket with the Kwawu arm if that is your 3D printed arm of choice. We strongly recommend you seek the advice of a professional as well as doing research on both 3D modelling AND the ergonomic design aspects of prosthetics if you want to design a 3D printed prosthetic socket workflow. 
 
-If you know a guide that would be appropriate for us to link to here please send an email to enablemedellin@gmail.com
+If you know a guide that would be appropriate for us to link to or if you have experience in prosthetics and want to help, please send an email to enablemedellin@gmail.com
 
 # Introduction
 
