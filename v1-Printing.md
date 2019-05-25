@@ -5,8 +5,7 @@ This chapter assumes you have already followed the instructions in the [File Pre
 > The majority of the documentation here was copied from the "Printing and Assembly of Kwawu Arm 2.0 Socket Version" pdf which was written by Jacquin Buchanan, the original files can be found [here](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product).
 
 # Print Settings and Suggestions
-Most parts can be printed in PETG, except the hinges which must be printed in a flexible material like
-TPE or TPU. Some of the parts requiring thermoforming like the cuff can be printed in PLA, though I
+Most parts can be printed in any solid printing material such as PLA, ABS or PETG; PETG is recommended as it is the strongest and still relatively easy to print with. The hinges which must be printed in a flexible material like TPE or TPU. Some of the parts requiring thermoforming like the cuff can be printed in PLA, though I
 still recommend PETG. Experiment with different materials if you like. I recommend printing the
 palm and finger parts in PETG. PETG does not deform in hot water like PLA, it’s harder than PLA and
 comes in food safe versions. This makes the hand safer and easier to use for eating and able to wash
@@ -72,7 +71,7 @@ Two orientations for printing finger parts. Use more scaffolding if the part com
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Printing-Orientation1.jpg" width="500"> 
 
-Three orientations to print the Palm Top. The 45 degree angle was suggested by Krzysztof Grandys and is the preferred orientation of Jacquin Buchanan for best look and strength.
+Three orientations to print the Palm Top. The 45 degree angle was suggested by Krzysztof Grandys and is the preferred orientation of Jacquin Buchanan (creator of the original Kwawu Arm) for best look and strength.
 
 Often different printers will prefer other orientations, so feel comfortable to experiment.
 
