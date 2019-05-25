@@ -5,7 +5,9 @@ This chapter contains a complete list of parts and tools needed/recommended for 
 
 
 # Consumable Parts
-The complete list can be seen at the Google Spreadsheet [here](https://docs.google.com/spreadsheets/d/1J_KElpbI2e2fsmDbo6ZYc0AIcntSwFwn6EK6uJersbk/edit?usp=sharing). **This spreadsheet is the master list for all the consumable components used by the prosthetic**
+The complete list can be seen at the Google Spreadsheet [here](https://docs.google.com/spreadsheets/d/1J_KElpbI2e2fsmDbo6ZYc0AIcntSwFwn6EK6uJersbk/edit?usp=sharing). 
+
+**This spreadsheet is the master list for all the consumable components used by the El Medallo, refer to this list often!**
 
 ## Key Components Overview
 These are the main components needed to make a functioning prototype of the prosthetic, many more small components are needed than this to construct an arm you can deliver to a recipient. This is simply meant to give you an idea of the primary components that go into the bionic prosthetic.
