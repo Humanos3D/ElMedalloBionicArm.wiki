@@ -1,6 +1,6 @@
 # Introduction
 
-This document will walk you though using OpenSCAD to size and make printable STL files for the El Medallo. You should already have the required patient measurements from the [Patient Information](v1-Patient-Information) document. This document will not cover how to make a custom socket using Fusion 360, that is a [seperate guide](v1-Socket-Preparation). 
+This document will walk you though using OpenSCAD to size and make printable STL files for the El Medallo. You should already have the required patient measurements from the [Patient Information](v1-Patient-Information) document. This document will not cover how to make a custom form fitting insert using Fusion 360, that is a [seperate guide](v1-Socket-Preparation). 
 
 > The majority of the documentation here was copied from the "Using OpenSCAD to Render Kwawu Arm 2.0 - Socket_Version" pdf which was written by Jacquin Buchanan, the original files can be found [here](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product).
 
@@ -109,9 +109,9 @@ The parts contained in the folder "ready_for_print" do not need to be rendered i
 
 # Exporting Files for Fitted Insert Preparation
 
-If you are making a custom fitted insert for the recipient render and export the Arm2Interior part, **do not print this file**, it is a template for the socket. The Arm2 part rendered export (or if you are printing a single arm component, the Arm part render) will also be modified in the process of making the custom insert. 
+If you are making a custom fitted insert for the recipient render and export the Arm2Interior part, **do not print this file**, it is a template for the form fitting insert. The Arm2 part rendered export (or if you are printing a single arm component, the Arm part render) will also be modified in the process of making the custom insert. 
 
-If you will be creating the custom insert, move to the [next chapter](v1-Socket-Preparation), if someone else is making the socket then pass them the 2 stl's as well as the scan of the recipients stump. 
+If you will be creating the custom insert, move to the [next chapter](v1-Socket-Preparation), if someone else is making the insert then pass them the 2 stl's as well as the scan of the recipients stump. 
 
 Have Fun!
 
