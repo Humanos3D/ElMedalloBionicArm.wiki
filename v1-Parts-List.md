@@ -1,5 +1,5 @@
 # Introduction
-This chapter contains a [complete list](https://docs.google.com/spreadsheets/d/1J_KElpbI2e2fsmDbo6ZYc0AIcntSwFwn6EK6uJersbk/edit?usp=sharing) of parts and tools needed/recommended for the assembly of the bionic arm.
+This chapter contains a complete list of parts and tools needed/recommended for the assembly of the bionic arm.
 
 > Some of the documentation here was copied from the "Printing and Assembly of Kwawu Arm 2.0 Socket Version" pdf which was written by Jacquin Buchanan, the original files can be found [here](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product).
 
@@ -7,7 +7,7 @@ This chapter contains a [complete list](https://docs.google.com/spreadsheets/d/1
 # Consumable Parts
 **This spreadsheet is the master list for all the consumable components used by the El Medallo, refer to this list often!**
 
-The complete list can be seen at the Google Spreadsheet [here](https://docs.google.com/spreadsheets/d/1J_KElpbI2e2fsmDbo6ZYc0AIcntSwFwn6EK6uJersbk/edit?usp=sharing). 
+The complete list can be seen at the Google Spreadsheet here: [https://docs.google.com/spreadsheets/d/1J_KElpbI2e2fsmDbo6ZYc0AIcntSwFwn6EK6uJersbk/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1J_KElpbI2e2fsmDbo6ZYc0AIcntSwFwn6EK6uJersbk/edit?usp=sharing). 
 
 ## Key Components Overview
 These are the main components needed to make a functioning prototype of the prosthetic, many more small components are needed than this to construct an arm you can deliver to a recipient. This is simply meant to give you an idea of the primary components that go into the bionic prosthetic.
@@ -91,7 +91,7 @@ If you cannot source some of these listed components as per the spreadsheet, the
 ## Arduino Beetle
 If you use a different type of micro-controller than you should ensure that the controller is Arduino-compatible, the code is able to be loaded identically and that all of the necessary input and output pins are available as per the [circuit diagram](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry) (2 analog input pins, 1 digital input pin and 2 pins capable of outputting digital PWM signals at a minimum).
 
-One possible alternative would be an Arduino nano or clone such as [this](https://www.bigtronica.com/centro/sistemas-arduino/tarjetas-arduino/3-arduino-uno-smd-5053212000035.html?search_query=arduino&results=165) with a cost of 23.000 COP.
+One possible alternative would be an Arduino nano or clone such as [this](https://www.bigtronica.com/centro/sistemas-arduino/tarjetas-arduino/9-arduino-nano-5053212000097.html?search_query=arduino+nano&results=7) with a cost of 18.000 COP.
 
 ## Voltage Converters
 The specific voltage converters may be hard to obtain, but any alternatives that meets the following specs below will work fine.
