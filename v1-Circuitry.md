@@ -40,10 +40,13 @@ We highly recommend testing the servos, EMG sensors and Arduino before you begin
     1. Check the output voltage until it is at 6.0V. Repeat from previous step until this condition is satisfied.
 1. Solder the header pins to the Arduino Beetle
 1. Preparing Battery
+1. Priming JST connectors. 
+1. Soldering Switches
 
 ------ MOHITH TO ADD -------
 
 ### Breadboard Layout
+Place the header pins into the board and attach the servos and emg sensors. The lock switch can be simulated with loose breadboard leads. 
 ------ MOHITH TO ADD -------
 
 # Recommended Circuit-board Layout
@@ -51,16 +54,21 @@ Current design can be found [here](https://drive.google.com/file/d/1jPrklBUdTEo0
 
 ----- MOHITH TO MODIFY AND REMOVE OLD DESIGN FROM PUBLIC GOOGLE DRIVE ------
 ### Components to Prepare
-1. Soldering Switches
 1. Changing Connectors on Servos
-1. Changing Connectors on EMG Sensors
+1. Stripping the wires for the EMG
 
 ### Instructions
-[Order to solder things in]
+1. Solder in emg wires
+1. Solder in servo JST connectors
+1. Solder in battery assembly JST
+1. Solder in jump wires
+1. Solder in resistor
+1. Solder in power management (5V and 6V line)
+1. Solder in button
+1. Solder in arduino
+1. Adhere power chips with foam
+1. Test and calibrate
 
 ### Tips
 - Check for and clean connections and no short-circuits (by measuring resistance with the multi-meter) as you are soldering to make sure that connections are correct
   - This will make soldering take longer but likely save you time in the long-run is much easier to debug like this than waiting until you finish the soldering and not being able to identify where a short-circuit is.
-
-
-## EMG Custom Leads?? (headphone stuff - optional)
