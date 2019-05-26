@@ -52,12 +52,12 @@ _**If computer is not detecting Arduino in the port, try all posible USB cable a
 5. Position Sensor 2 here, with the audio cable flowing down the arm, and tighten with the adjustable elasticated strap provided.
 6. In the Arduino IDE, under tools, open up the 'Serial Plotter' and wait 30 seconds for the signal to settle. It should look something like this:
 
-PHOTO of good looking signal. 
+![Clean, flat EMG signal viewed in the serial plotter](https://github.com/enable-medellin/general/blob/master/wiki_images/clean%20emg%20signal.jpg) 
 
 If it does, then there is no unwanted noise and you can skip steps 7 and 8.
 7. If the Serial Plotter does not look like this and instead looks similar to the screenshot below, there is a noisy signal coming from somewhere.
 
-PHOTO of noisy signal.
+![Noisy EMG signal when it is supposed to be flat](https://github.com/enable-medellin/general/blob/master/wiki_images/messy%20EMG%20signal.jpg)
 
 8. First check the EMG-skin surface connection. If there is full contact, then this is not the problem. The noise is highly likely to be from a connection issue. So ensure all audi-jack cables and wires are connected properly***.
 
@@ -65,15 +65,18 @@ _***If holding the cables or wires in place significantly reduces the noise dsip
 
 9. While observing the serial plotter, ask the patient to contract their bicep comofortably, but strongly, with as Little limb movement as posible, wait for two seconds and then do the same with the forearm. You should see a signal that looks like this:
 
-PHOTO of the serial plotter with two different signals. 
+![EMG signal after contraction at sensor 1 and then sensor 2, as viewed in the serial plotter](https://github.com/enable-medellin/general/blob/master/wiki_images/messy%20EMG%20signal.jpg)
 
 # Calibration
 1. Open PuTTY.
 2. In the sesión configuration window, select serial, define the COM port correctly (if you are unsure check under tools in the Arduino IDE) and set the speed to 38400.
 
-PHOTO of putty screen1.
+![PuTTY configuration initial screen where the COM port, serial and rate can be selected. Also where the settings are named and saved in step 4](https://github.com/enable-medellin/general/blob/master/wiki_images/PuTTY%20photo%201cropped.jpg)
 
 3. On the left hand side of the screen, open the logging options. Select All Session output and then click browse and select an appropriate location for your file to be saved and name it 'DataSet1'.
+
+![PuTTY screen two where the logging settings are set and the data name and folder is selected](https://github.com/enable-medellin/general/blob/master/wiki_images/PuTTY%20photo%202cropped.jpg)
+
 4. Using the left hand menu, navigate back to the original session window, under saved sessions, name the session 'sensor calibration' and press save.
 5. Inform the patient, that when indicated, the following protocol needs to be carried out **six** times, no more and no less:
 
