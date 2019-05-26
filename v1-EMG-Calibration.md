@@ -110,8 +110,11 @@ The signals picked up from Sensor 1 and Sensor 2 are shown as the blue and pink 
 
 14. In the command window, type 'pkg load signal' and press enter.
 15. Press run. A box will appear, and simply click 'add to path'.
-16. A graph will appear with the trasnsient signal from Sensor 1 plotted in blue and the transient signal plotted in red. Here is a good opportunity to ensure the signal is still relatively noise free, with six peaks in each color (twelve in total) rising above the noise clearly.
-17. close the graphs and look at the command window. Here the error messages relating to the signal are displayed if there are any. If there are errors check their meaning below and which sensor they refer to:
+16. A graph will appear with the trasnsient signal from Sensor 1 plotted in blue and the transient signal from Sensor 2 plotted in red. There is an example shown below. Here is a good opportunity to ensure the signal is still relatively noise free, with six peaks in each color (twelve in total) rising above the noise clearly. 
+
+![Octave Plot](https://github.com/enable-medellin/general/blob/master/wiki_images/plot.jpg)
+
+17. Minimise the graphs and look at the command window. Here the error messages relating to the signal are displayed if there are any. If there are errors check their meaning below and which sensor they refer to:
 * **ERROR 1**: More than the desired 6 contraction peaks have been detetced, The contraction signal is not strong enough to differentiate from general movements or other noise. These false positives will cause the hand to open/close at an undesired time. Try again with this position, stressing the importance of strong, consistent contractions. If the same error appears try a different position. However, if this is the only posible sensor location, and when observing the graph there are only 7/8 peaks then continue at your own risk and warn the patient of the error and what it physically means for the Medallo.
 * **ERROR 2**: Some peaks have been detected, but less than six. This is a sign of inconsistent contractions where some are too weak to be differentiated from surrounding noise. This will mean the hand will not always open/close when desired. Try this position again but stress the importance of strong, consistent contractions. If the error code appears again, try another position. However, not many risks come with this error code except frustration, therefore if there are four or more peaks observed on the graph and this is the only available position, continue with this sesnsor position. Inform the patient of the posible frustrations. 
 * **ERROR 3**: This position cannot be used as the peaks are lost in the surrounding noise and undesired signals. Change positions and try again.
@@ -120,6 +123,12 @@ The signals picked up from Sensor 1 and Sensor 2 are shown as the blue and pink 
 
 _****The rise times have been constant thus far, remaining at 2ms for the OYMotion sensors. However, this may differ if other sensors are being trialled._
 
+19. If ERROR 1 or ERROR 2 occur more than once, look at the recorded plots. If the noise level is below some distinct peaks that are not being discriminated from the rest of the signal, observe a clear value between the noise level and the peaks. On lines 23 and and 24 of the code (shown below), change peakfilter1 and peakfilter 2 to this inbetween value.
+* `[peakVal, locVal] = findpeaks(arduinodata(:,4),'MinPeakDistance',500,'MinPeakHeight',peakfilter1);
+`
+* `[peakVal2, locVal2] = findpeaks(arduinodata(:,8),'MinPeakDistance',500,'MinPeakHeight',peakfilter2);
+`
+An example of this is seen in the Octave plot above. The blue signal has some distinct peaks that weren't identified as peaks. At y=0.13 (the value can be detected by hovering over the graph with the mouse at different positions), there is clearly no noise and some peaks that have not been detected. peakfilter1 and peakfilter2 were Replaced with 0.13 and more peaks were detected.
 19. Repeat the process, saving the PuTTY data as 'DataSet2' and again as 'DataSet3', While changing the file name in the dirst line of the Octave code appropriately. If you are repeating the process after moving the sensor, esnsure you take a photo of the new sensor positions and write down which location goes with the corresponding threshold and rise times. 
 20. After recording three results in the same position (wihout any error codes or if you are happy with a minimal error from the error codes), use the minimum rise time and the median threshold (as it appears, because the units are correct) from each sesnsor and input it into the Arduino code in the correct position. 
 
