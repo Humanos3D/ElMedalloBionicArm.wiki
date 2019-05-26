@@ -126,5 +126,5 @@ For sensor 1:
 
 For sensor 2:
 * `float threshold_oy_forearm = .32;`
-* `float rise_time_oy_forearm = 100;`
+* `float rise_time_oy_forearm = 2;`
 21. Save the code with the new thresholds and you are ready to [load the final code](https://github.com/enable-medellin/robotic-arm/wiki/v1-Loading-Code).
