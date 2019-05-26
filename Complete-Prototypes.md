@@ -29,8 +29,11 @@ Before starting please read each of the articles here understand the full proces
 1. User Guide
     1. [User Guide](v1-User-Guide) - Oliver (w/ help from others)
     1. [Physiotherapy Info] - ?
-1. Future Work 
+1. Technical Documentation
+This documentation is not required reading for the 
     1. [Development Findings for Wider Enable Community](v1-Developmental-Findings) **lower priority**
+    1. Replacing Components
+    1. Modifying the Cad Design. 
     1. For eNABLE Volunteers, check the GitHub issues page, suggestions for continued developing are listed there. 
 
 
