@@ -95,3 +95,4 @@ PHOTO of putty screen1.
 14. In the command window, type 'pkg load signal' and press enter.
 15. Press run. A box will appear, and simply click 'add to path'. 
 
+check graphs, check error code print outs from code, take a note of rise times and thresholds, move sensors if necessary, stress importance of consistence cotractions, repeat in one position a total of 3 times, take minimum appropriate values for each sesnsor, input into Arduino code, reupload code, check in serial plotter for state change. badabingbadaboom.
