@@ -36,3 +36,10 @@ If you cannot find the specific strip-board/prototyping board layout that we hav
 ## 18650 charger
 - One alternative would be this [2-cell AC wall charger](https://www.bigtronica.com/centro/baterias-pilas-cargadores/baterias-li-ion/532-cargador-a-110vac-para-2-pilas-18650-5053212005320.html?search_query=18650+cargador&results=15)
 - We also have some cheaper alternatives like this [2-cell AC wall charger](https://www.didacticaselectronicas.com/index.php/baterias-cargadores/cargadores-1/cargador-inteligente-para-baterias-de-litio-18650-de-36-37v-cargador-de-baterias-lipo-pol%C3%ADmero-3-7-detail), or this [Single-cell AC wall charger](https://suconel.com/nueva3/tienda/cargador-de-bateria-universal-li-ion-3-7v-dc-500ma/).
+
+## Servo Motors
+If you cannot find the specific servos we recommend substituting a different servo shouldn't be a major issue. It must fit these requirements
+- Standard servo profile (low profile servos will also work but are significantly more expensive)
+- 5-7V operating range. This is to allow the PWM signals from the arduino to be read without additional electronics
+- 180 degree operating range
+- Internal Metal Gearing, this is **strongly recommended** as the force going through the servos can sometimes be quite high and plastic gears can strip under repeated stress. 
