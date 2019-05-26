@@ -119,9 +119,11 @@ _****The rise times have been constant thus far, remaining at 2ms for the OYMoti
 
 19. Repeat the process, saving the PuTTY data as 'DataSet2' and again as 'DataSet3'. If you are repeating the process after moving the sensor, esnsure you take a photo of the new sensor positions and write down which location goes with the corresponding threshold and rise times. 
 20. After recording three results in the same position (wihout any error codes or if you are happy with a minimal error from the error codes), use the minimum rise time and the median threshold (as it appears, because the units are correct) from each sesnsor and input it into the Arduino code in the correct position. 
+
 For sensor 1:
 * `float threshold_oy_bicep = .2;`
 * `float rise_time_oy_bicep = 2;`
+
 For sensor 2:
 * `float threshold_oy_forearm = .5;`
 * `float rise_time_pa_forearm = 100;`
