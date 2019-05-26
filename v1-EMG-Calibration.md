@@ -121,10 +121,10 @@ _****The rise times have been constant thus far, remaining at 2ms for the OYMoti
 20. After recording three results in the same position (wihout any error codes or if you are happy with a minimal error from the error codes), use the minimum rise time and the median threshold (as it appears, because the units are correct) from each sesnsor and input it into the Arduino code in the correct position. 
 
 For sensor 1:
-* `float threshold_oy_bicep = .2;`
+* `float threshold_oy_bicep = .25;`
 * `float rise_time_oy_bicep = 2;`
 
 For sensor 2:
-* `float threshold_oy_forearm = .5;`
-* `float rise_time_pa_forearm = 100;`
+* `float threshold_oy_forearm = .32;`
+* `float rise_time_oy_forearm = 100;`
 21. Save the code with the new thresholds and you are ready to [load the final code](https://github.com/enable-medellin/robotic-arm/wiki/v1-Loading-Code).
