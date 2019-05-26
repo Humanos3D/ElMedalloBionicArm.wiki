@@ -1,0 +1,97 @@
+# Introduction
+This chapter covers the sensor-patient EMG calibration. This document assumes you have the [circuitary](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry) completed.
+
+# Preparation
+## Required Software
+* Arduino IDE ([Download](https://www.arduino.cc/en/Main/Software))
+* Microsoft Excel 
+* Octave(GUI) ([Download](https://www.gnu.org/software/octave/))
+* PuTTY ([Download](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html))
+
+## Required Hardware
+* Previously assembled circuitary
+* Micro-USB cable
+* 2 OYMotion Sensors
+* Masking Tape
+* Pen
+* Paper
+* Razor
+* Shaving foam
+
+## Loading Code
+1. Open the [full code](https://github.com/enable-medellin/robotic-arm/blob/master/full_release_v1/full_release_v1.ino) in the Arduino IDE.
+2. Select the correct flags in the code are set (they appear in order here as they do in the code:
+      * `boolean EMGDebugging = 1;`
+      * `boolean lockSwitchDebugging = 0;`
+      * `boolean buttonFlag = 0;`
+      * `boolean motorFlag1 = 0;`
+      * `boolean motorFlag2 = 0;`
+      * `boolean sensorType = 1;`
+      * `boolean sensorType2 = 1;`
+      * `int sensorFlag = 1;`
+      * `int sensorFlag = 2;`*
+
+_*Sets Sensor Position: 0 for non-use, 1 for bicep and 2 for forearm. However, some patients may not have sufficient muscle activity in these areas and the sensors will require different positions, such as on the pectoral. These position names are the most common optimum combination, if available. However, they are only names and can be changed to suit the patient. If the positioning if the sensor is changed, follow the protocol through, replacing the initial position, e.g. forearm, with the new position e.g. pectoral, whenever it appears._
+
+3. Plug in the Micro-USB cable into the Arduino Beetle and a COM port of your choice.
+4. In the IDE, under tools, select the board as 'Arduino Leonardo' and the correct port**, that is connected to the Arduino Beetle. 
+
+_**If computer is not detecting Arduino in the port, try all posible USB cable and COM port combinations. If this fails Open the Device Manager by right clicking “My computer” and selecting control panel. Look under Ports (COM & LPT). You should see an open port named "USB Serial Port". Right click on the "USB Serial Port" and choose the "Update Driver Software" option. Then try again._
+
+5. Press upload and wait for a message in the bottom left corner to say the code has been uploaded.
+
+## Connecting Sensors
+1. Attach Sensor 1 to GND, 5V and ther serial connection to A0. With the masking tape and a pen, label it '1'.
+2. Attach Sensor 2 to GND, 5V and ther serial connection to A2. With the masking tape and a pen, label it '2'. 
+
+# Initial Sensor Positioning
+1. Ask the patient to contract their bicep comofotably, but strongly, with as Little limb movement as possible. Observe the position with the greatest muscle contraction through feel and sight. Repeat if necessary.
+2. Position Sensor 1 here, with the audio cable flowing down the arm, and tighten with the adjustable elasticated strap provided.
+3.  Ask the patient to contract their forearm comofotably, but strongly, with as Little limb movement as possible. Observe the position with the greatest muscle contraction through feel and sight. Repeat if necessary.
+4. If this position is covered in hair, shave it.
+5. Position Sensor 2 here, with the audio cable flowing down the arm, and tighten with the adjustable elasticated strap provided.
+6. In the Arduino IDE, under tools, open up the 'Serial Plotter' and wait 30 seconds for the signal to settle. It should look something like this:
+
+PHOTO of good looking signal. 
+
+If it does, then there is no unwanted noise and you can skip steps 7 and 8.
+7. If the Serial Plotter does not look like this and instead looks similar to the screenshot below, there is a noisy signal coming from somewhere.
+
+PHOTO of noisy signal.
+
+8. First check the EMG-skin surface connection. If there is full contact, then this is not the problem. The noise is highly likely to be from a connection issue. So ensure all audi-jack cables and wires are connected properly***.
+
+_***If holding the cables or wires in place significantly reduces the noise dsiplayed, they may need to be Replaced._ 
+
+9. While observing the serial plotter, ask the patient to contract their bicep comofortably, but strongly, with as Little limb movement as posible, wait for two seconds and then do the same with the forearm. You should see a signal that looks like this:
+
+PHOTO of the serial plotter with two different signals. 
+
+# Callibration
+1. Open PuTTY.
+2. In the sesión configuration window, select serial, define the COM port correctly (if you are unsure check under tools in the Arduino IDE) and set the speed to 38400.
+
+PHOTO of putty screen1.
+
+3. On the left hand side of the screen, open the logging options. Select All Session output and then click browse and select an appropriate location for your file to be saved and name it 'DataSet1'.
+4. Using the left hand menu, navigate back to the original session window, under saved sessions, name the session 'sensor calibration' and press save.
+5. Inform the patient, that when indicated, the following protocol needs to be carried out **six** times, no more and no less:
+
+* Contract bicep comorfotably, but strongly, trying to create a signal at the sesnsor, with as little limb movement as possible.
+* Wait for one second.
+* Contract forearm comofortably, but strongly, trying to create a signal at the sesnsor, with as little limb movement as possible.
+* Wait for one second.
+* Move limb, without focusing on contracting the muscles, up and down.
+* Wait for one second.
+
+6. Press open on the PuTTY session and instruct the patient to begin the calibration protocol. Help them count through the six repetitions. 
+7. Close the PuTTY window. 
+8. Open the saved data with Excel.
+9. Delete rows from the top and bottom of the data containing letters or that are incomplete. 
+10. Save the new file as a CSV (comma separated values) file in the same folder as before.
+11. Open the [Calibration Code](https://github.com/enable-medellin/robotic-arm/blob/master/Development%20files/EMG%20Callibration%2C%20Octave) in Octave(GUI). 
+12. In the Octave file explorer, open the folder with the data saved as the CSV.
+13. In line 1 of the code, edit 'myfilename.csv' to 'DataSet1.csv'.
+14. In the command window, type 'pkg load signal' and press enter.
+15. Press run. A box will appear, and simply click 'add to path'. 
+
