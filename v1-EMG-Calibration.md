@@ -1,7 +1,7 @@
 # Introduction
 This chapter covers the sensor-patient EMG calibration. This document assumes you have the [circuitary](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry) completed.
 
-# Preparation (Before Patient Arrival)
+# Preparation (_Before Patient Arrival_)
 ## Required Software
 * Arduino IDE ([Download](https://www.arduino.cc/en/Main/Software)) 
 * Arduino Library, [Open Source Filters Package](https://github.com/JonHub/Filters) (click link and Google search how to Download Arduino libraries)
@@ -46,7 +46,7 @@ _**If computer is not detecting Arduino in the port, try all posible USB cable a
 2. Attach Sensor 2 to GND, 5V and ther serial connection to A2. With the masking tape and a pen, label it '2'. 
 
 
-# Initial Sensor Positioning
+# Initial Sensor Positioning (_To be Carried Out Once on Yourself Before Patient Arrival and Upon Patient Arrivial_)
 1. Make the patient feel at home and exlain that this is a test to calibrate the patient's electrical muscle activity to the sesnsors which will control the grip of the Medallo.
 2. Ask the patient to contract their bicep comofotably, but strongly, with as Little limb movement as possible. Observe the position with the greatest muscle contraction through feel and sight. Repeat if necessary.
 3. Position Sensor 1 here, with the audio cable flowing down the arm, and tighten with the adjustable elasticated strap provided.
