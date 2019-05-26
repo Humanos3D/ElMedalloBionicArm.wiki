@@ -67,7 +67,7 @@ _***If holding the cables or wires in place significantly reduces the noise dsip
 
 PHOTO of the serial plotter with two different signals. 
 
-# Callibration
+# Calibration
 1. Open PuTTY.
 2. In the sesión configuration window, select serial, define the COM port correctly (if you are unsure check under tools in the Arduino IDE) and set the speed to 38400.
 
