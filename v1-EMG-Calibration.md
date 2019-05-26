@@ -118,7 +118,7 @@ The signals picked up from Sensor 1 and Sensor 2 are shown as the blue and pink 
 * **ERROR 4**: This sensor is picking up signals desired for the other sensor. This will result in incorrect grip selection. Move the sensor in the error message and try again.
 18. Note down the specific error code for each sesnsor if necessary and record the treshold and rise times**** for sensor 1 and 2.
 
-_****The rise times have been constant thus far, remaining at 2ms for the OYMotion sensors. However, this may differ if other sensors are being trialled. _
+_****The rise times have been constant thus far, remaining at 2ms for the OYMotion sensors. However, this may differ if other sensors are being trialled._
 
 19. Repeat the process, saving the PuTTY data as 'DataSet2' and again as 'DataSet3', While changing the file name in the dirst line of the Octave code appropriately. If you are repeating the process after moving the sensor, esnsure you take a photo of the new sensor positions and write down which location goes with the corresponding threshold and rise times. 
 20. After recording three results in the same position (wihout any error codes or if you are happy with a minimal error from the error codes), use the minimum rise time and the median threshold (as it appears, because the units are correct) from each sesnsor and input it into the Arduino code in the correct position. 
