@@ -5,7 +5,7 @@
 > - Battery Charger
 > - Your contact information so they can contact you if they have problems or questions.
 
-# Garcia Arm User Guide
+# El Medallo User Guide
 Name NOT Final
 
 # Overview
