@@ -130,7 +130,9 @@ _****The rise times have been constant thus far, remaining at 2ms for the OYMoti
 `
 
 An example of this is seen in the Octave plot above. The blue signal has some distinct peaks that weren't identified as peaks. At y=0.13 (the value can be detected by hovering over the graph with the mouse at different positions), there is clearly no noise and some peaks that have not been detected. peakfilter1 and peakfilter2 were Replaced with 0.13 and more peaks were detected.
-20. Repeat the process, saving the PuTTY data as 'DataSet2' and again as 'DataSet3', While changing the file name in the dirst line of the Octave code appropriately. If you are repeating the process after moving the sensor, esnsure you take a photo of the new sensor positions and write down which location goes with the corresponding threshold and rise times. 
+
+20. Repeat the process, saving the PuTTY data as 'DataSet2' and again as 'DataSet3', While changing the file name in the dirst line of the Octave code appropriately. If you are repeating the process after moving the sensor, esnsure you take a photo of the new sensor positions and write down which location goes with the corresponding threshold and rise times.
+ 
 21. After recording three results in the same position (wihout any error codes or if you are happy with a minimal error from the error codes), use the minimum rise time and the median threshold (as it appears, because the units are correct) from each sesnsor and input it into the Arduino code in the correct position. 
 
 For sensor 1:
