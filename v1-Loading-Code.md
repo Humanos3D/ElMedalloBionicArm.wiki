@@ -2,7 +2,7 @@
 This chapter will cover setting of all parameters and programming of the Arduino micro controller for the arm. Coding experience is not necessary.
 
 # Code Overview
-Please find below an overview of the basic logic and flow of the Arduino code for the robotic arm.
+Please find below an overview of the basic logic and flow of the Arduino code for the El Medallo arm.
 Please keep reading for more detail on exactly what each parameter controls.
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Programming-FlowChart.png">
