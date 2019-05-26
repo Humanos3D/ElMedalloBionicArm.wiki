@@ -43,7 +43,7 @@ At this point before thermoforming you can trace and cut the foam to fit inside 
 ## Stringing The Hand
 The hand is strung using the recommended Nylon Fishing which will be referred to as 'string' in the rest of this guide. 
 
->NOTE: The unpowered version of the Kwawu Arm that this arm is modelled from was originally strung using a different method. There are 5 places on the inside of the palm with holes that allow the string to be tied off in the palm. *Ignore these holes* as they are not used.
+>NOTE: The original Kwawu Arm was originally strung using a different method. There are 5 places on the inside of the palm with holes that allow the string to be tied off in the palm. *Ignore these holes* as they are not used.
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Stringing.jpg" height="500"> 
 
