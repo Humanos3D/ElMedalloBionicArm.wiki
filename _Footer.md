@@ -1,0 +1,1 @@
+If you have any questions please send a email to enablemedellin@gmail.com with your name (and organisation), question and the specific documentation the chapter refers to to. The email will be forwarded to the relevant persons and you question can be answered the documentation can be updated. 
