@@ -102,6 +102,7 @@ PHOTO of Octave, labelled with file explorer, comman window, script, workspace, 
  
 12. In the Octave file explorer, open the folder with the data saved as the CSV.
 13. In line 1 of the code, edit 'myfilename.csv' to 'DataSet1.csv'.
+`arduinodata = dlmread ('myfilename.csv',';',0,0); %importing data`
 14. In the command window, type 'pkg load signal' and press enter.
 15. Press run. A box will appear, and simply click 'add to path'.
 16. A graph will appear with the trasnsient signal from Sensor 1 plotted in blue and the transient signal plotted in red. Here is a good opportunity to ensure the signal is still relatively noise free, with six peaks in each color (twelve in total) rising above the noise clearly.
