@@ -3,7 +3,8 @@ This chapter covers the sensor-patient EMG calibration. This document assumes yo
 
 # Preparation
 ## Required Software
-* Arduino IDE ([Download](https://www.arduino.cc/en/Main/Software))
+* Arduino IDE ([Download](https://www.arduino.cc/en/Main/Software)) 
+* Arduino Library, [Open Source Filters Package](https://github.com/JonHub/Filters) (click link and Google search how to Download Arduino libraries)
 * Microsoft Excel 
 * Octave(GUI) ([Download](https://www.gnu.org/software/octave/))
 * PuTTY ([Download](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html))
@@ -68,6 +69,7 @@ _***If holding the cables or wires in place significantly reduces the noise dsip
 ![EMG signal after contraction at sensor 1 and then sensor 2, as viewed in the serial plotter](https://github.com/enable-medellin/general/blob/master/wiki_images/signal%20from%20sensor%201%20and%202.jpg)
 
 The signals picked up from Sensor 1 and Sensor 2 are shown as the blue and pink wave forms respectively. The orange and black waveforms are the respective transient forms of the EMG signals (rectified and removed the tracked background). Focus on identifying the orange and black waveforms, well apart from any noise, as these are the most important.
+10. Take a photo of the sensor positions.
 
 # Calibration
 1. Open PuTTY.
@@ -80,7 +82,7 @@ The signals picked up from Sensor 1 and Sensor 2 are shown as the blue and pink 
 ![PuTTY screen two where the logging settings are set and the data name and folder is selected](https://github.com/enable-medellin/general/blob/master/wiki_images/PuTTY%20photo%202cropped.jpg)
 
 4. Using the left hand menu, navigate back to the original session window, under saved sessions, name the session 'sensor calibration' and press save.
-5. Inform the patient, that when indicated, the following protocol needs to be carried out **six** times, no more and no less:
+5. Inform the patient, that when indicated, the following **protocol** needs to be carried out **six** times, no more and no less:
 
 * Contract bicep comorfotably, but strongly, trying to create a signal at the sesnsor, with as little limb movement as possible.
 * Wait for one second.
@@ -94,10 +96,30 @@ The signals picked up from Sensor 1 and Sensor 2 are shown as the blue and pink 
 8. Open the saved data with Excel.
 9. Delete rows from the top and bottom of the data containing letters or that are incomplete. 
 10. Save the new file as a CSV (comma separated values) file in the same folder as before.
-11. Open the [Calibration Code](https://github.com/enable-medellin/robotic-arm/blob/master/Development%20files/EMG%20Callibration%2C%20Octave) in Octave(GUI). 
+11. Open the [Calibration Code](https://github.com/enable-medellin/robotic-arm/blob/master/Development%20files/EMG%20Callibration%2C%20Octave) in Octave(GUI).
+
+PHOTO of Octave, labelled with file explorer, comman window, script, workspace, run button.
+ 
 12. In the Octave file explorer, open the folder with the data saved as the CSV.
 13. In line 1 of the code, edit 'myfilename.csv' to 'DataSet1.csv'.
 14. In the command window, type 'pkg load signal' and press enter.
-15. Press run. A box will appear, and simply click 'add to path'. 
+15. Press run. A box will appear, and simply click 'add to path'.
+16. A graph will appear with the trasnsient signal from Sensor 1 plotted in blue and the transient signal plotted in red. Here is a good opportunity to ensure the signal is still relatively noise free, with six peaks in each color (twelve in total) rising above the noise clearly.
+17. close the graphs and look at the command window. Here the error messages relating to the signal are displayed if there are any. If there are errors check their meaning below and which sensor they refer to:
+* 
+* 
+* 
+* stress importance of consistent contractions
+18. Note down the specific error code for each sesnsor if necessary and record the treshold and rise times**** for sensor 1 and 2.
 
-check graphs, check error code print outs from code, take a note of rise times and thresholds, move sensors if necessary, stress importance of consistence cotractions, repeat in one position a total of 3 times, take minimum appropriate values for each sesnsor, input into Arduino code, reupload code, check in serial plotter for state change. badabingbadaboom.
+_****The rise times have been constant thus far, remaining at 2ms for the OYMotion sensors. However, this may differ if other sensors are being trialled. _
+
+19. Repeat the process, saving the PuTTY data as 'DataSet2' and again as 'DataSet3'. If you are repeating the process after moving the sensor, esnsure you take a photo of the new sensor positions and write down which location goes with the corresponding threshold and rise times. 
+20. After recording three results in the same position (wihout any error codes or if you are happy with a minimal error from the error codes), use the minimum rise time and the median threshold (as it appears, because the units are correct) from each sesnsor and input it into the Arduino code in the correct position. 
+For sensor 1:
+* `float threshold_oy_bicep = .2;`
+* `float rise_time_oy_bicep = 2;`
+For sensor 2:
+* `float threshold_oy_forearm = .5;`
+* `float rise_time_pa_forearm = 100;`
+21. Save the code with the new thresholds and you are ready to [load the final code](https://github.com/enable-medellin/robotic-arm/wiki/v1-Loading-Code).
