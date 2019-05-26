@@ -65,7 +65,9 @@ _***If holding the cables or wires in place significantly reduces the noise dsip
 
 9. While observing the serial plotter, ask the patient to contract their bicep comofortably, but strongly, with as Little limb movement as posible, wait for two seconds and then do the same with the forearm. You should see a signal that looks like this:
 
-![EMG signal after contraction at sensor 1 and then sensor 2, as viewed in the serial plotter](https://github.com/enable-medellin/general/blob/master/wiki_images/messy%20EMG%20signal.jpg)
+![EMG signal after contraction at sensor 1 and then sensor 2, as viewed in the serial plotter](https://github.com/enable-medellin/general/blob/master/wiki_images/signal%20from%20sensor%201%20and%202.jpg)
+
+The signals picked up from Sensor 1 and Sensor 2 are shown as the blue and pink wave forms respectively. The orange and black waveforms are the respective transient forms of the EMG signals (rectified and removed the tracked background). Focus on identifying the orange and black waveforms, well apart from any noise, as these are the most important.
 
 # Calibration
 1. Open PuTTY.
