@@ -1,5 +1,5 @@
 # Introduction
-This chapter covers the sensor-patient EMG calibration. This document assumes you have the [circuitary](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry) completed.
+This chapter covers the sensor-patient EMG calibration. The calibration aims to find the ideal position for the sesnsors, if possible eliminating any false positive or false negative signals. This process can take from 20 minutes upwards, depending on the patient's electrical muscular activity. However, if this activity is poor, stick iwth the process, as it will be worth it in the end. This document assumes you have the [circuitary](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry) completed.
 
 # Preparation (_Before Patient Arrival_)
 ## Required Software
