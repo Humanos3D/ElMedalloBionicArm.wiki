@@ -96,12 +96,13 @@ The signals picked up from Sensor 1 and Sensor 2 are shown as the blue and pink 
 8. Open the saved data with Excel.
 9. Delete rows from the top and bottom of the data containing letters or that are incomplete. 
 10. Save the new file as a CSV (comma separated values) file in the same folder as before.
-11. Open the [Calibration Code](https://github.com/enable-medellin/robotic-arm/blob/master/Development%20files/EMG%20Callibration%2C%20Octave) in Octave(GUI).
+11. Open the [Calibration Code](https://github.com/enable-medellin/robotic-arm/blob/master/Development%20files/EMG%20Callibration%2C%20Octave) in Octave(GUI). For those new to Octave, the window layour is shown below:
 
-PHOTO of Octave, labelled with file explorer, comman window, script, workspace, run button.
+![Octave window with useful labelled sections](https://github.com/enable-medellin/general/blob/master/wiki_images/octave%20window.jpg)
  
 12. In the Octave file explorer, open the folder with the data saved as the CSV.
 13. In line 1 of the code, edit 'myfilename.csv' to 'DataSet1.csv'.
+
 `arduinodata = dlmread ('myfilename.csv',';',0,0); %importing data`
 14. In the command window, type 'pkg load signal' and press enter.
 15. Press run. A box will appear, and simply click 'add to path'.
