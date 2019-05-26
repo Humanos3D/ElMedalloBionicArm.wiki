@@ -9,6 +9,8 @@ This chapter contains a complete list of parts and tools needed/recommended for 
 
 The complete list can be seen at the Google Spreadsheet here: [https://docs.google.com/spreadsheets/d/1J_KElpbI2e2fsmDbo6ZYc0AIcntSwFwn6EK6uJersbk/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1J_KElpbI2e2fsmDbo6ZYc0AIcntSwFwn6EK6uJersbk/edit?usp=sharing). 
 
+If you cannot source some of the electronic components there is an article on [alternative component selection](https://github.com/enable-medellin/robotic-arm/wiki/v1-Replacing-Components). This article also goes over the technical requirements of some of the electronic components in the arm. 
+
 ## Key Components Overview
 These are the main components needed to make a functioning prototype of the prosthetic, many more small components are needed than this to construct an arm you can deliver to a recipient. This is simply meant to give you an idea of the primary components that go into the bionic prosthetic.
 
