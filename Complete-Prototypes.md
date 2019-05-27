@@ -1,8 +1,8 @@
-## Prototype v1 (May 2019)
+# El Medallo v1 (May 2019)
 
 >This work is licensed under the Creative Commons Attribution 4.0 International License. For more information see the bottom of the page.
 
-This robotic prosthetic from eNABLE Medellin is a mechatronic modification of the [Kwawu Arm (by Jacquin Buchanan)](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product). The arm is powered by 2 MG996R servos, 2 18650 batteries, 2 OYmotion EMG sensors and a custom PCB board powered by a leonardo chipset based Arduino beetle. 
+The El Medallo is the world's lowest cost open source bionic prosthetic. Created at eNABLE Medellin arm is developed as variant of the [Kwawu Arm (by Jacquin Buchanan)](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product). The arm is powered by 2 MG996R servos, 2 18650 batteries, 2 OYmotion EMG sensors and a custom PCB board powered by an Arduino. 
 
 The arm features 2 different grips from activation of the 2 different EMG sensors, a pinch grip and a power grip. This is achieved by altering the timing of the 2 servo motors to achieve either grip. 
 
