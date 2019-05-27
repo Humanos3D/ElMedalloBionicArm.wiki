@@ -45,6 +45,9 @@ _**If computer is not detecting Arduino in the port, try all posible USB cable a
 1. Attach Sensor 1 to GND, 5V and ther serial connection to A0. With the masking tape and a pen, label it '1'.
 2. Attach Sensor 2 to GND, 5V and ther serial connection to A2. With the masking tape and a pen, label it '2'. 
 
+An example photograph is shown below:
+![EMG Debugging Setup](https://github.com/enable-medellin/general/blob/master/wiki_images/Sensor%20Debugging%20Setup.jpg)
+
 
 # Initial Sensor Positioning (_To be Carried Out Once on Yourself Before Patient Arrival and Upon Patient Arrivial_)
 1. Make the patient feel at home and exlain that this is a test to calibrate the patient's electrical muscle activity to the sesnsors which will control the grip of the Medallo.
