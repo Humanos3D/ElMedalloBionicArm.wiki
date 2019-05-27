@@ -9,9 +9,9 @@ This document is not designed for people interested in pursuing the design we ha
 ### Potentially Interested Parties
 Please see [this issue](https://github.com/enable-medellin/robotic-arm/issues/34)
 
-
 ### Sensor Selection
 ### Motor Selection
-### Battery Life findings
+### Battery Selection and Battery Life
+
 ### Electronics Development and circuitry
 ### Design Findings and Problems
