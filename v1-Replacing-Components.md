@@ -43,3 +43,8 @@ If you cannot find the specific servos we recommend substituting a different ser
 - 5-7V operating range. This is to allow the PWM signals from the arduino to be read without additional electronics
 - 180 degree operating range
 - Internal Metal Gearing, this is **strongly recommended** as the force going through the servos can sometimes be quite high and plastic gears can strip under repeated stress. 
+
+## Batteries
+Please read [this chapter](https://github.com/enable-medellin/robotic-arm/wiki/v1-Developmental-Findings#battery-selection-and-battery-life) on battery selection. In short, the batteries must have a high maximum discharge rate (for when the servos activate) as well as a high capacity per KG. If you are simply looking for a smaller battery then an [18500 lithium ion cell](https://www.ebay.com.au/itm/Panasonic-NCR18500A-18500-2040mAh-3880mA-3-6V-Lithium-Ion-Rechargeable-Battery/153478706305?hash=item23bc0b3481:g:f2QAAOSwmAlc50ew&frcectupt=true) is likely the best option. 
+
+We found lithium polymer batteries (like the ones in RC cars, drones and phones) were unsuitable due to the low maximum discharge rate of the cells. 
