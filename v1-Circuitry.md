@@ -21,13 +21,6 @@ Please note: The micro controller specified in the diagram is the Arduino Uno, b
 
 The source for this circuit diagram can be found at [this file](https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-CircuitDiagram.cddx) and may be edited on [this website](https://www.circuit-diagram.org/editor/) if needed.
 
-> A Note on Estimated Battery Life
-> - Battery energy capacity: 2 * 3000 mAh * 3.7 V = 80 kJ
-> - Worst-case motor power usage: 2 * 6 V * 1.4 A (stall current, will be less than this) = 16.8 Watts
-> - Voltage regulator efficiency ~90%.
-
-> This equates to a 70 minute estimated motor run time under peak power usage (both motors constantly under stall current). It is expected that this will be sufficient for 12 hours of standard usage throughout the day, but further testing on this is needed.
-
 # Breadboarding
 We highly recommend testing the servos, EMG sensors and Arduino before you begin soldering them to a circuit board. You can load the code using [these instructions](v1-Loading-Code). 
 
