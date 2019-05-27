@@ -2,7 +2,7 @@
 This chapter covers the sensor-patient EMG calibration. The calibration aims to find the ideal position for the sesnsors, if possible eliminating any false positive from surrounding noise or other day-to-day movements or false negative signals due to a low trigger threshold. This process can take from 20 minutes upwards, depending on the patient's electrical muscular activity. However, if this activity is poor, stick with the process, as it will be worth it in the end to achieve the correct, desired grip as often as possible. This document assumes you have the [circuitary](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry) completed.
 
 # Preparation 
-(_To be Carried Out Before Patient Arrival_)
+_To be Carried Out Before Patient Arrival_
 ## Required Software
 * Arduino IDE ([Download](https://www.arduino.cc/en/Main/Software)) 
 * Arduino Library, [Open Source Filters Package](https://github.com/JonHub/Filters) (click link and Google search how to Download Arduino libraries)
@@ -50,8 +50,8 @@ An example photograph is shown below:
 ![EMG Debugging Setup](https://github.com/enable-medellin/general/blob/master/wiki_images/Sensor%20Debugging%20Setup.jpg)
 
 
-# Initial Sensor Positioning 
-(_To be Carried Out Once on Yourself Before Patient Arrival and on the Patient Upon Arrivial_)
+# Initial Sensor Functionality and Positioning
+_To be Carried Out Once on Yourself Before Patient Arrival and on the Patient Upon Arrivial_
 1. Make the patient feel at home and exlain that this is a test to calibrate the patient's electrical muscle activity to the sesnsors which will control the grip of the Medallo.
 2. Ask the patient to contract their bicep comofotably, but strongly, with as Little limb movement as possible. Observe the position with the greatest muscle contraction through feel and sight. Repeat if necessary.
 3. Position Sensor 1 here, with the audio cable flowing down the arm, and tighten with the adjustable elasticated strap provided.
