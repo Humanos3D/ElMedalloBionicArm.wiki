@@ -1,8 +1,6 @@
 Welcome to the Robotic Arm wiki!  Below is the link to the complete documentation for the El Medallo, our first prototype.
 
-[El Medallo](https://github.com/enable-medellin/robotic-arm/wiki/Complete-Prototypes)
-
-
+**[El Medallo](https://github.com/enable-medellin/robotic-arm/wiki/Complete-Prototypes)**
 
 See the links below for more information on development:
 
