@@ -56,7 +56,7 @@ An example photograph is shown below:
 4.  Ask the patient to contract their forearm comofotably, but strongly, with as Little limb movement as possible. Observe the position with the greatest muscle contraction through feel and sight. Repeat if necessary.
 5. If this position is covered in hair, shave it.
 6. Position Sensor 2 here, with the audio cable flowing down the arm, and tighten with the adjustable elasticated strap provided.
-7. In the Arduino IDE, under tools, open up the 'Serial Plotter' and wait 30 seconds for the signal to settle. It should look something like this:
+7. In the Arduino IDE, under tools, open up the 'Serial Plotter' and wait for 30 seconds for the signal to settle. It should look something like this (don`t worry about the larger, top blue signal looking similar):
 
 ![Clean, flat EMG signal viewed in the serial plotter](https://github.com/enable-medellin/general/blob/master/wiki_images/clean%20emg%20signal.jpg) 
 
@@ -69,9 +69,11 @@ If it does, then there is no unwanted noise and you can skip steps 7 and 8.
 
 _***If holding the cables or wires in place significantly reduces the noise dsiplayed, they may need to be Replaced._ 
 
-10. While observing the serial plotter, ask the patient to contract their bicep comofortably, but strongly, with as Little limb movement as posible, wait for two seconds and then do the same with the forearm. You should see a signal that looks like this:
+10. While observing the serial plotter, ask the patient to contract their bicep comofortably, but strongly, with as Little limb movement as posible, wait for two seconds and then do the same with the forearm. You should see a signal that looks like this****:
 
 ![EMG signal after contraction at sensor 1 and then sensor 2, as viewed in the serial plotter](https://github.com/enable-medellin/general/blob/master/wiki_images/signal%20from%20sensor%201%20and%202.jpg)
+
+_****However, this is a signal from a healthy volunteer with a fully functional arm, so the patient's may be weaker._
 
 The signals picked up from Sensor 1 and Sensor 2 are shown as the blue and pink wave forms respectively. The orange and black waveforms are the respective transient forms of the EMG signals (rectified and removed the tracked background). Focus on identifying the orange and black waveforms, well apart from any noise, as these are the most important.
 11. Take a photo of the sensor positions.
