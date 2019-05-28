@@ -41,7 +41,7 @@ This documentation is not required reading for the
 - Mohith Mothukuri: Socket Design, Electronics
 - Oliver Vogel-Reed: Kwawu Arm Modifications, System Integration
 - Brynmor Davis: Sensor Research and Development of EMG Patient Protocol
-- Ben Complin: EMG Debugging and Documentation
+- Ben Complin: EMG Calibration Protocol and Algorithm Debugging
 - Esteban Rojas: 3D Printing Wizard
 - Adam Armfield: Director of eNABLE Medellin
 
