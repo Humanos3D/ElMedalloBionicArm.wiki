@@ -1,14 +1,14 @@
 # Disclaimer
 
-The instructions presented here are for a form fitting insert, **not a prosthetic socket**. A prosthetic socket is designed to selectively apply pressure to different parts of the elbow joint of an amputee and allow free movement of the forearm without applying excessive pressure. Our design does not do this (this is due to a us not having the specialist knowledge required and that our first test patient had an atypical residual and no movement in the elbow). 
+The instructions presented below are for a form fitting insert, **not a prosthetic socket**. A prosthetic socket is designed to selectively apply pressure to the patient’s elbow joint to provide firm support. Our design instead integrates the bionic to the residual limb using a form fitting “socket shape” secured with straps wrapping around the lower humerus and tricep brachii region. While this approach has proven to be functional thus far, it is _not_ considered to be a prosthetic socket. 
 
-The form fitting insert presented here is a more comfortable alternative of the velcro strap method used commonly by many eNABLE mechanical arm designs. 
+If you wish to create a proper socket that correctly interfaces with residual limb anatomies unfortunately there are no guides we feel we can recommend that are comprehensive enough. However, if you decide to undertake this task the workflow outlined below can easily be applied to produce a functional bionic-limb interface. We strongly recommend you consult professionals with specialist knowledge in prosthetic design.
 
-If you want to create a proper socket that correctly interfaces with the elbow anatomy unfortunately there are no guides we feel that we can recommend that are comprehensive enough. If you wish to undertake this task feel free to use the methods here to interface the socket with the Kwawu arm if that is your 3D printed arm of choice. We strongly recommend you seek the advice of a professional as well as doing research on both 3D modelling AND the design of professional prosthetics if you want to create a 3D printed prosthetic socket workflow. 
+If you have any suggested guides/resources appropriate for this application or have experience in prosthetics and want to help, please contact us at enablemedellin@gmail.com
 
-If you know a guide that would be appropriate for us to link to or if you have experience in prosthetics and want to help, please send an email to enablemedellin@gmail.com
 
 # Introduction
+
 
 
 
