@@ -93,7 +93,7 @@ The signals picked up from Sensor 1 and Sensor 2 are shown as the blue and pink 
 
 4. Using the left hand menu, navigate back to the original session window, under saved sessions, name the session 'sensor calibration' and press save.
 
-5. Inform the patient, that when indicated, the following **protocol** needs to be carried out **six** times, no more and no less:
+5. Inform the patient, that when indicated, the following **movements** needs to be carried out **six** times, no more and no less:
 
 * Contract bicep comorfotably, but strongly, trying to create a signal at the sesnsor, with as little limb movement as possible.
 * Wait for one second.
@@ -102,7 +102,7 @@ The signals picked up from Sensor 1 and Sensor 2 are shown as the blue and pink 
 * Move limb, without focusing on contracting the muscles, up and down.
 * Wait for one second.
 
-6. Press open on the PuTTY session and instruct the patient to begin the calibration protocol. Help them count through the six repetitions. 
+6. Press open on the PuTTY session and instruct the patient to begin the calibration movements. Help them count through the six repetitions. 
 7. Close the PuTTY window. 
 8. Open the saved data with Excel.
 9. Delete rows from the top and bottom of the data containing letters or that are incomplete. 
