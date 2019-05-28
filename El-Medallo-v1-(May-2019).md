@@ -6,7 +6,7 @@ Our design features 2 different grips, a pinch grip and a power grip, each activ
 
 Construction of this prosthetic is complicated; the estimated fabrication time from start to finish is approximately 80 hours. If you are creating a custom fit insert, add another 10 hours; this will be longer if you are unfamiliar with fusion 360. This estimate includes file preparation, sourcing parts, soldering circuitry, calibrating the EMG sensors with the patient and assembly. This time may be longer if you need to alter this prosthetic for a particular patient or if the prosthetic does not fit in the first attempt (this can happen).
 
-Before starting please read each of the articles here understand the full process of creating this prosthetic. 
+Before starting please read each of the articles below to understand the full process of fabricating this bionic arm. 
 
 > Disclaimer: This prosthetic is still being developed and the prosthetic and documentation is subject to change. We do not recommend this prosthetic for recipients who can receive and use a mechanical prosthesis such as an unmodified Kwawu Arm. The final fitting of this prosthetic and patient training should be completed by an individual with experience in medical prosthetics.
 
