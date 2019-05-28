@@ -10,7 +10,7 @@ If you have any suggested guides/resources appropriate for this application or h
 # Introduction
 
 
-# 3d Scan Preparation - Meshmixer/Meshlab
+# 3D Scan Preparation - Meshmixer/Meshlab
 
 
 # Creating the Socket Body - Autodesk Fusion360
