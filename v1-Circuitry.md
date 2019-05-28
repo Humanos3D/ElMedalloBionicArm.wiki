@@ -3,11 +3,11 @@ This document will cover the preparation of all of the electronic components of 
 It will include a general schematic of the electronic components of the arm as well as a detailed suggested layout for the main circuit board.
 
 Basic electronics skills are assumed such as:
-- Soldering
-- Using a multimeter
-- Attaching heat-shrink to wires
+- Soldering/Desoldering components
+- Connection testing using a multimeter
+- Incorporating insulation solutions such as heat shrink, glues and foam
 
-If you do not feel confident there are a lot of guides online for good soldering practises and basic hobbyist electronics. You can always practice by soldering header pins to a PCB and soldering wires together. 
+If you do not feel confident there are a lot of guides online for good soldering practices and basic hobbyist electronics. You can always practice by soldering (and desoldering) header pins to a PCB and soldering wires together. 
 
 # Overall Schematic
 The complete electronic circuit for the robotic arm is seen below.
@@ -62,6 +62,6 @@ Current design can be found [here](https://drive.google.com/file/d/1jPrklBUdTEo0
 1. Adhere power chips with foam
 1. Test and calibrate
 
-### Tips
-- Check for and clean connections and no short-circuits (by measuring resistance with the multi-meter) as you are soldering to make sure that connections are correct
-  - This will make soldering take longer but likely save you time in the long-run is much easier to debug like this than waiting until you finish the soldering and not being able to identify where a short-circuit is.
+### Circuit Fabrication Tips
+- Visually inspect each soldered joint for compliance with schematic, size, appearance, shorts, and residual damage to components/PCB; cooled solder joints will appear dull and globular, indicating questionable continuity across the connection; long applications of heat to the PCB, integrated circuits, and other components can lead to circuit failure/shorting and potential fire hazard
+  - Use a multi-meter to test connections (by measuring the resistance across contacts) after creating each new soldering joint; this will slow down your fabrication process, but likely save future worry during test/debugging; identified discontinuities can be addressed immediately rather having to reverse engineer in the case of future malfunction
