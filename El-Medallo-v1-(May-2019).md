@@ -8,7 +8,7 @@ Construction of this prosthetic is complicated; the estimated fabrication time f
 
 Before starting please read each of the articles here understand the full process of creating this prosthetic. 
 
-> Disclaimer: This prosthetic is still being developed and the prosthetic and documentation is subject to change. We do not recommend this prosthetic for recipients who can receive and use a mechanical prosthesis such as an unmodified Kwawu Arm. The final fitting of this prosthetic and training should be done by someone with experience in medical prosthetics.
+> Disclaimer: This prosthetic is still being developed and the prosthetic and documentation is subject to change. We do not recommend this prosthetic for recipients who can receive and use a mechanical prosthesis such as an unmodified Kwawu Arm. The final fitting of this prosthetic and patient training should be completed by an individual with experience in medical prosthetics.
 
 
 1. Preparation
