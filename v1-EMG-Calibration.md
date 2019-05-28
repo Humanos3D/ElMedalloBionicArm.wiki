@@ -78,6 +78,7 @@ _***If holding the cables or wires in place significantly reduces the noise dsip
 _****However, this is a signal from a healthy volunteer with a fully functional arm, so the patient's may be weaker._
 
 The signals picked up from Sensor 1 and Sensor 2 are shown as the blue and pink wave forms respectively. The orange and black waveforms are the respective transient forms of the EMG signals (rectified and removed the tracked background). Focus on identifying the orange and black waveforms, well apart from any noise, as these are the most important.
+
 11. Take a photo of the sensor positions.
 
 # Calibration
