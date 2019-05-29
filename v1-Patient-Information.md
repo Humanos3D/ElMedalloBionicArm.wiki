@@ -4,6 +4,10 @@ This page covers the process of scanning the recipients forearm residual and mea
 
 > Some of the documentation here was copied from the "Using OpenSCAD to Render Kwawu Arm 2.0 - Socket_Version" pdf which was written by Jacquin Buchanan, the original files can be found [here](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product).
 
+# Assessing EMG Viability 
+
+First time you should make sure you have the Breadboard, Arduino and EMG's. You can then use this circuit to test the viability of the EMG's working on the patient. *Make sure to do this first* as there is a change that the EMG signals from the patient won't be strong enough to work reliably. 
+
 # Measuring Your Recipient
 
 There are several measurements you will need from the recipient. The circumference measurements you will want to make on the residual arm. The Forearm Length and Hand Width you will make on the intact arm, if the recipient does not have an intact arm find someone with a similar build and base the measurements off them. All measurements are in millimeters.
