@@ -9,7 +9,7 @@
 Name NOT Final
 
 # Overview
-The *Garcia* Bionic Arm is an EMG controlled motorised prosthetic. It is controlled by 2 EMG sensors mounted on the arm residual which link to a custom electronics board powered 2 motors inside the forearm. It is powered by 2 long-lasting lithium-ion batteries that can be removed after each day of use for overnight charging. There is a custom socket inside to ensure 
+The El Medallo Bionic Arm is an EMG controlled motorised prosthetic. It is controlled by 2 EMG sensors mounted on the arm residual which link to a custom electronics board powered 2 motors inside the forearm. It is powered by 2 long-lasting lithium-ion batteries that can be removed after each day of use for overnight charging. There is a custom socket inside to ensure 
 
 # How to Put on your Bionic Arm 
 Put on your provided prosthetic sock and then simply place your arm into the socket. Rotate the upper arm cuff into place and secure everything with velcro straps. 
