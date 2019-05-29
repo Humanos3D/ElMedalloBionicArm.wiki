@@ -109,5 +109,5 @@ Lee Tippi gel fingertips can be stretched over each finger and thumb tip to prov
 
 ### Finished Arm 
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-18.jpg" width="400" align="middle"> 
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-19.jpg" width="600" align="middle"> 
 
