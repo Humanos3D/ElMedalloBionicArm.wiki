@@ -47,9 +47,9 @@ Place the header pins into the board and attach the servos and emg sensors. The 
 ------ MOHITH TO ADD -------
 
 # Recommended Circuit-board Layout
-Current design can be found [here](https://drive.google.com/file/d/1jPrklBUdTEo0xP6IZcU2mfT_UK6Pt8eC/view?usp=sharing).
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/recommended%20circuit%20layout.jpg" height=500>
 
------ MOHITH TO MODIFY AND REMOVE OLD DESIGN FROM PUBLIC GOOGLE DRIVE ------
+
 ### Components to Prepare
 1. Changing Connectors on Servos
 1. Stripping the wires for the EMG
