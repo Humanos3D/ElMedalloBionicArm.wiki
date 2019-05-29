@@ -80,19 +80,34 @@ Load the nuts (M8) into the insert and then place it into the arm. Be careful no
 
 # Finishing the Arm
 
+### Put on the Lids
+
+Epoxy or superglue the lid coverings onto their corresponding TPU lids. These simply press fit onto the arm. 
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-15.jpg" height="300" align="middle"> 
 
 ### Attach the Palm Top
-Run the string from the whippletree in the hand down the center of the Wrist Bolt. Use the Palm bolts to screw the top and bottom together. Take care to make sure the knuckle hinges have seated properly on both sides of the palm. I recommend store bought Nylon bolts to hold the palm together. They are durable and lighter than metal.
+Use the Palm bolts to screw the top and bottom together. Take care to make sure the knuckle hinges have seated properly on both sides of the palm. I recommend store bought Nylon bolts to hold the palm together. They are durable and lighter than metal.
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-16.jpg" height="300" align="middle"> 
 
 ### Attach the Cuff
 Use the Elbow bolts to attach the cuff to the arm. You can print a sample of the elbow bolt as provided by the OpenSCAD assembly to know the correct size to buy in the hardware store.
 
+
+### Attach the EMG Sensors
+If one of the EMG pads is mounted on the forearm run the lead through the custom insert so that it can be attached to the forearm before the recipient puts on the prosthetic. If the EMG pad is outside where the custom insert will cover, run the cable between the insert and the outer shell of the prosthetic. It is recommended to print out the EMG cover and place that over the sensor as shown below. 
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-17.jpg" height="250" align="middle"> 
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-18.jpg" height="250" align="middle"> 
+
 ### Fingertips and Palm Grip
 Follow the instructions for the Plasti Dip and Plasti Dip Primer to paint on the fingertips and the entire palm grip area. It is durable when used with the primer. I tend to follow the instructions to use a brush and paint the Plasti-dip on two layers.
 
 Lee Tippi gel fingertips can be stretched over each finger and thumb tip to provide a soft and tacky surface for an improved grip. Lee Tippi gel finger tips provide a very good grips though tend to wear out in a few months.
+
+### Finished Arm 
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-18.jpg" width="400" align="middle"> 
 
