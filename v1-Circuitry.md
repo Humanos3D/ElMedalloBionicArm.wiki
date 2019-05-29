@@ -45,6 +45,7 @@ Place the header pins into the board and attach the servos and emg sensors. The 
 
 # Recommended Circuit-board Layout
 <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/recommended%20circuit%20layout.jpg" height=500>
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/circuit%20finalized.jpg" height=500>
 
 
 ### Components to Prepare
