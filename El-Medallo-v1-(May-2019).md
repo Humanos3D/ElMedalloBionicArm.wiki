@@ -1,6 +1,6 @@
 >This work is licensed under the Creative Commons Attribution 4.0 International License. For more information see the bottom of the page.
 
-_El Medallo_ is the world's lowest cost open source bionic prosthetic. Created at eNABLE Medellin, the device developed is a variant of the [Kwawu Arm (by Jacquin Buchanan)](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product). The arm is powered by 2 MG996R servos, 2 18650 batteries, 2 OYmotion EMG sensors and an Arduino Beetle. 
+_El Medallo_ is the world's cheapest-to-fabricate open source bionic prosthetic. Created at eNABLE Medellin, the device developed is a variant of the [Kwawu Arm (by Jacquin Buchanan)](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product). The arm is powered by 2 MG996R servos, 2 18650 batteries, 2 OYmotion EMG sensors and an Arduino Beetle. 
 
 Our design features 2 different grips, a pinch grip and a power grip, each activated by EMG sensor signals from 2 unique muscle contractions. These 2 unique grips are achieved by altering the timing of the 2 servo motors controlling the pointer & middle and ring, pinky, & thumb respectively. 
 
