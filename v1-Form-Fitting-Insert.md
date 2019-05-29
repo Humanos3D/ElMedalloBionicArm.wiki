@@ -35,6 +35,13 @@ The full process outlined here took 20 hours (start to finish) to complete for o
 
 
 # Refining the 3D Scan - Meshmixer/Meshlab
+3D scans are a versatile tool for capturing digital models of the patient's residual limb. However, often times scans require some processing and repair before beginning the socket design process.
+
+
+1.	Acquire scan as OBJ File
+2.	Import OBJ file to Meshmixer environment
+3.	Use Lasso tool under the Select tab to gradually delete necessary details from the scan such as people and other objects captured in the scan. We simply want a clean image of the patient's residual limb. 
+
 
 
 # Creating the Socket Body - Autodesk Fusion360
