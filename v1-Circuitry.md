@@ -26,15 +26,19 @@ We highly recommend testing the servos, EMG sensors and Arduino before you begin
 
 ### Preparing Components for Breadboarding
 1. Set MP1584 variable voltage converter to 6V
-    1. Attach 7.4 V power source across "In+" and "In-" terminals
+    1. Attach the power source (2x18650 Batteries) across "In+" and "In-" terminals
     1. Attach multi-meter probes across "Out+" and "Out-" terminals
     1. Turn the multimeter on to Voltage mode
     1. Use a screwdriver (if you don't have a screwdriver you can use a knife tip) to turn the screw on the voltage converter.
     1. Check the output voltage until it is at 6.0V. Repeat from previous step until this condition is satisfied.
 1. Solder the header pins to the Arduino Beetle
 1. Preparing Battery
-1. Priming JST connectors. 
+1. Priming JST connectors
 1. Soldering Switches
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-Breadboard.png">
+
+
 
 ------ MOHITH TO ADD -------
 
