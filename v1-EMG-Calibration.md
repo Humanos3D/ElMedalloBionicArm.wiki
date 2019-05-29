@@ -58,6 +58,7 @@ _To be Carried Out Once on Yourself Before Patient Arrival and on the Patient Up
 4.  Ask the patient to contract their forearm comofotably, but strongly, with as Little limb movement as possible. Observe the position with the greatest muscle contraction through feel and sight. Repeat if necessary.
 5. If this position is covered in hair, shave it.
 6. Position Sensor 2 here, with the audio cable flowing down the arm, and tighten with the adjustable elasticated strap provided.
+![attaching sesnsors](https://github.com/enable-medellin/general/blob/master/wiki_images/applying%20sensors%20.jpg)
 7. In the Arduino IDE, under tools, open up the 'Serial Plotter' and wait for 30 seconds for the signal to settle. It should look something like this (don`t worry about the larger, top blue signal looking similar):
 
 ![Clean, flat EMG signal viewed in the serial plotter](https://github.com/enable-medellin/general/blob/master/wiki_images/clean%20emg%20signal.jpg) 
