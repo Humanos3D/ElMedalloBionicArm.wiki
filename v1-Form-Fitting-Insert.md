@@ -45,8 +45,8 @@ _raw scan capturing full scene_
 
 
 2.	The scan usually captures extraneous details such as other people and objects. Use **Lasso **tool under the **Select **tab to gradually remove components until only the patient’s residual limb remains.
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/removed%20excess%20details.png" height="300">
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/removing%20extra%20details%20from%20scan.png" height="300">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/removed%20excess%20details.png" height="200">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/removing%20extra%20details%20from%20scan.png" height="200">
 
 _isolating the residual limb portion_
 
