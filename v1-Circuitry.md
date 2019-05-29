@@ -60,7 +60,7 @@ Place the header pins into the board and attach the servos and emg sensors. The 
 1. Solder in resistor
 1. Solder in power management (5V and 6V line)
 1. Solder in button
-1. Solder in arduino
+1. Solder in arduino - must be the last component soldered to the PCB in order to reduce heat flow through integrated circuit
 1. Adhere power chips with foam
 1. Test and calibrate
 
