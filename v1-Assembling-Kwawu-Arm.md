@@ -65,6 +65,16 @@ Red, Orange, Purple and Pink Strings.
 
 Once you have finished tug on each of the strings to ensure that the pairs of fingers are balance, that the fingers can pull in fully and that there are no other issues.
 
+## Attaching the Wrist Bolt and Brushing
+
+Screw the wrist bolt into the forearm. Then put the 3D printed Wrist Compression Bushing over the
+wrist bolt and screw the hand on. Make sure the flat side is towards the hand and the open side
+towards the arm. The outer rim of the bushing will fit over the arm covering the gap. The Wrist
+Compression Bushing allows the recipient to adjust the position of the hand by 1/4 turn in either
+direction and still hold position. You can cut a washer out of the foam you are using for the lining rather then the TPU printed Bushing. The important thing is that the foam provides enough compression to hold the hand at various angles.
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-ArmBolt.jpg" height="500"> 
+
 You can now continue onto the [next chapter](v1-Assembling-Mechatronic-Components) for instructions on assembling the mechatronic components.
 
 
