@@ -1,4 +1,4 @@
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/real%20xploded%20view.jpg" height="300"> 
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/Upper%20Arm%20Assembly%20Rendering.jpg" height="500">
 
 # Disclaimer
 The instructions presented below are for a form fitting insert, **not a prosthetic socket**. A prosthetic socket is designed to selectively apply pressure to the patient’s elbow joint to provide firm support. Our design instead integrates the bionic to the residual limb using a custom fit insert with straps wrapping around the lower humerus and tricep brachii region. Patient feedback on comfort and areas of sensitivity was utilized to fine tune the final product. While this approach has proven to be functional thus far, it is _not_ considered to be a prosthetic socket. 
@@ -9,10 +9,14 @@ If you have any suggested guides/resources appropriate for this application or h
 
 
 # Introduction
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/real%20xploded%20view.jpg" height="300"> 
+
+
 The design we've devised here is a bionic to residual limb interface that integrates directly into the upper forearm and satisfies our goal of full modularity of all internal components. The workflow illustrated below walks through the process of preparing patient scans, creating "castings" of the arm model, and integrating socket designs for the Kwawu Arm 2.0. As stated earlier, for those interested in utilizing other arm designs or classical sockets, this workflow is easily translatable (notes for these modifications are also included below).
 
 
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/Upper%20Arm%20Assembly%20Rendering.jpg" height="300">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/rendered%20final%20product.png" height="300">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/exploded%20view.png" height="300">
 
 
 # Prerequisites
