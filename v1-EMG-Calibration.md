@@ -1,6 +1,11 @@
 # Introduction
 This chapter covers the sensor-patient EMG calibration. The calibration aims to find the ideal position for the sesnsors, if possible eliminating any false positive from surrounding noise or other day-to-day movements or false negative signals due to a low trigger threshold. This process can take from 20 minutes upwards, depending on the patient's electrical muscular activity. However, if this activity is poor, stick with the process, as it will be worth it in the end to achieve the correct, desired grip as often as possible. This document assumes you have the [circuitary](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry) completed.
+## Overview of Code
+Below is a flow diagram of the Arduino EMG detection Algorithm.
+![flow diagram detection algorithm](https://github.com/enable-medellin/general/blob/master/wiki_images/flow%20diagram%20of%20algo.jpg)
 
+Below is a flow diagram of the Octave sensor-patient calibration code.
+![Flow diagram of calibration code](https://github.com/enable-medellin/general/blob/master/wiki_images/flow%20diagram%20for%20calibration%20cod.jpg)
 # Preparation 
 _To be Carried Out Before Patient Arrival_
 ## Required Software
