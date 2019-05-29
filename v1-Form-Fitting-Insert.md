@@ -40,13 +40,17 @@ The full process outlined here took 20 hours (start to finish) to complete for o
 
 1.	Acquire patient scan in OBJ file format. Import to **Meshmixer** and use the view cube to inspect the mesh.
 <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/arm%20scan.jpg" height="300">
+
 2.	The scan usually captures extraneous details such as other people and objects. Use **Lasso **tool under the **Select **tab to gradually remove components until only the patient’s residual limb remains.
 <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/removed%20excess%20details.png" height="300">
 <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/removing%20extra%20details%20from%20scan.png" height="300">
+
 3.	At this point, some scrap meshes will likely remain. To remove these features, use the **Separate Shells **tool under the **Edit **tab to view the separate scrap meshes. Select unwanted scrap meshes from the Object Browser and delete them from the model.
 <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/removing%20scrap%20meshes.png" height="300">
+
 4.	Finally, auto-repair the residual limb model using the **Inspector **tool under the **Analysis **tab. This will usually eliminate all critical mesh errors that can lead to design and print challenges down the road.
 <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/fully%20editted%20scan.png" height="300">
+
 5.	With the refined scan model, use the **File – Export **function to export the model as an OBJ.
 
 
