@@ -46,38 +46,47 @@ Insert the electronics boards into the soft TPU casing as shown below. The casin
 
 Once this is done you can connect the audio cables and optionally tape the electronics case together with electrical tape. 
 
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-8.jpg" height="300"> 
+
+
 > NOTE: Even though it is not shown we **strongly** recommend you use audio cables with a 'L' connector on one end to connect the cables to the emg circuits. This prevents the cables from being damaged and makes assembly easier. See the picture below for an example.
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-7.jpg" height="200"> 
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-9.jpg" height="200"> 
 
-Next, insert the electronics box into the arm and insert the tabs into the matching tabs in the forearm case. Its recommended that before placing the tabs to connect the 
+Next, insert the electronics box into the arm and insert the tabs into the matching tabs in the forearm case. Its recommended that before placing the tabs to connect the motors to the main board. THe easiest way to do this is to pull both ends of the connects out of the forearm via the battery access hole, plug them in, then place the plugged-in connectors back inside the forearm.
 
-### Insert the Switches and Battery Case
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-10.jpg" height="250" align="middle"> 
 
-Feed the battery leads through the battery opening in the case. Help to feed them through by grabbing them via the open end of the arm. The battery box should fit in snugly.
+### Insert Battery and Switches
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-6.jpg" height="250" align="middle"> 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-7.jpg" height="250" align="middle"> 
+Feed the battery leads through the battery opening in the case. You want them to thread through the gab in the electronics mount closest to the opening, this is to assist with opening and closing. You want the end of the battery lead to end up in the open end of the forearm. 
 
-Feed the switch leads through the hole in the case similar to the battery, these should press fit into place.
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-11.jpg" height="300" align="middle"> 
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingMech-Switch1.jpg" height="250" align="middle"> 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingMech-Switch2.jpg" height="250" align="middle"> 
+Next put in the switches pulling the cables through via the open end of the arm. The switches should secure with a press fit. Repeat with the other switch. 
 
-Repeat with the Other Switch
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-12.jpg" height="300" align="middle"> 
 
-### Assemble the EMG Units
+You can now connect the battery and switches to the main board. Make sure that both switches are off and that the switch next to the battery opening is the power switch. If you made the board correctly there should be no way that you can plug the battery into the board via a switch plug, however, still *double check* that all the switches and batteries get plugged into the correct places. 
 
-### Attach and Insert the Circuit Board
+### Attach the Custom Insert
 
-### Insert the Socket
+Load the nuts (M8) into the insert and then place it into the arm. Be careful not to tip the insert so that the nuts fall out, you will have to hold the arm with the hand side upwards and place in the custom insert. Secure with 12mm M8 Bolts.
 
-# Finishing the Hand
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-13.jpg" height="250" align="middle"> 
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-14.jpg" height="250" align="middle"> 
+
+# Finishing the Arm
+
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-15.jpg" height="300" align="middle"> 
 
 ### Attach the Palm Top
 Run the string from the whippletree in the hand down the center of the Wrist Bolt. Use the Palm bolts to screw the top and bottom together. Take care to make sure the knuckle hinges have seated properly on both sides of the palm. I recommend store bought Nylon bolts to hold the palm together. They are durable and lighter than metal.
 
-### Put on the Lids
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-16.jpg" height="300" align="middle"> 
 
 ### Attach the Cuff
 Use the Elbow bolts to attach the cuff to the arm. You can print a sample of the elbow bolt as provided by the OpenSCAD assembly to know the correct size to buy in the hardware store.
