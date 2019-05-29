@@ -44,6 +44,8 @@ Place the header pins into the board and attach the servos and emg sensors. The 
 
 
 # Recommended Circuit-board Layout
+This layout is based on the components and PCB available to us at the time. Your goal during circuit fabrication should be to have overall dimensions of 40mm by 40mm by 12mm (thickness). Based on your specific parts availability the best layout may be different.
+
 <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/recommended%20circuit%20layout.jpg" height=500>
 <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/circuit%20finalized.jpg" height=500>
 
