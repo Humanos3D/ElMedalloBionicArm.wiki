@@ -9,19 +9,15 @@ This section covers the assembly of the mechatronic components of the bionic arm
 
 First screw the servo motors into the 'Motor Box' component. Once they are mounted rotate the servos as far as they will go to their neutral position as shown below, in operation the servos will move in opposite directions to close the fingers. Then insert the mounted servos into the forearm.
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor1.jpg" width="300"> 
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-1.jpg" height="300"> 
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor2.jpg" width="300"> 
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-2.jpg" height="300"> 
 
-### Attaching the Hand
+### Attach the Hand
 
-Screw the wrist bolt into the forearm. Then put the 3D printed Wrist Compression Bushing over the
-wrist bolt and screw the hand on. Make sure the flat side is towards the hand and the open side
-towards the arm. The outer rim of the bushing will fit over the arm covering the gap. The Wrist
-Compression Bushing allows the recipient to adjust the position of the hand by 1/4 turn in either
-direction and still hold position. You can cut a washer out of the foam you are using for the lining rather then the TPU printed Bushing. The important thing is that the foam provides enough compression to hold the hand at various angles.
+First fun the hand tendons through the wrist bolt and then up through the motor access hole as show in the image Below. Then, screw in the hand. 
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor3.jpg" width="600"> 
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-3.jpg" width="600"> 
 
 ### Tie the Tendons into the Motors
 
@@ -31,20 +27,37 @@ Tie the thumb string on last as it needs some slack relative to the fingers on t
 
 Once you have tied all the strings to the horns (1.) rotate them to tighten the string and (2.) press them onto the servos. The strings should be slightly tight without pulling in any of the fingers and all strings should run between the 2 servos as the horns will be rotating in opposite directions to close the fingers.  Screw the horns into the servos using the bolts supplied with the servo. 
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor5.jpg" height="300"> 
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-4.jpg" height="300"> 
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor6.jpg" height="300"> 
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-5.jpg" height="300"> 
 
 >The recommended way to tie the knots is show below. This is a simple knot that is easy to tie that will hold very well. The only downside is that the knot is difficult to take apart and it is often easier to cut the knot off and tie it again assuming you have enough excess string. 
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Motor4.jpg" width="400" align="middle"> 
 
+
+### Assemble and Insert Electronics Case. 
+
+Insert the electronics boards into the soft TPU casing as shown below. The casing can then be put together with the push tabs.
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-6.jpg" height="300"> 
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-7.jpg" height="300"> 
+
+Once this is done you can connect the audio cables and optionally tape the electronics case together with electrical tape. 
+
+> NOTE: Even though it is not shown we **strongly** recommend you use audio cables with a 'L' connector on one end to connect the cables to the emg circuits. This prevents the cables from being damaged and makes assembly easier. See the picture below for an example.
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-7.jpg" height="200"> 
+
+Next, insert the electronics box into the arm and insert the tabs into the matching tabs in the forearm case. Its recommended that before placing the tabs to connect the 
+
 ### Insert the Switches and Battery Case
 
 Feed the battery leads through the battery opening in the case. Help to feed them through by grabbing them via the open end of the arm. The battery box should fit in snugly.
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingMech-Battery1.jpg" height="250" align="middle"> 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingMech-Battery2.jpg" height="250" align="middle"> 
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-6.jpg" height="250" align="middle"> 
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-MechAssemb-7.jpg" height="250" align="middle"> 
 
 Feed the switch leads through the hole in the case similar to the battery, these should press fit into place.
 
