@@ -39,12 +39,9 @@ We highly recommend testing the servos, EMG sensors and Arduino before you begin
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-Breadboard.png">
 
 
-
------- MOHITH TO ADD -------
-
 ### Breadboard Layout
 Place the header pins into the board and attach the servos and emg sensors. The lock switch can be simulated with loose breadboard leads. 
------- MOHITH TO ADD -------
+
 
 # Recommended Circuit-board Layout
 <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/recommended%20circuit%20layout.jpg" height=500>
