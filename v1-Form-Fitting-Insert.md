@@ -11,6 +11,21 @@ If you have any suggested guides/resources appropriate for this application or h
 
 The design we've devised here is a bionic to residual limb interface that integrates directly into the upper forearm and satisfies our goal of full modularity of all internal components. The workflow illustrated below walks through the process of preparing patient scans, creating "castings" of the arm model, and integrating socket designs for the Kwawu Arm 2.0. As stated earlier, for those interested in utilizing other arm designs or classical sockets, this workflow is easily translatable (notes for these modifications are also included below).
 
+
+# Prerequisites
+Prior to beginning your design process for a patient in need of custom socket interface, we highly recommend taking the Autodesk Product Design Course in Prosthetic Design (you can find it [here](https://academy.autodesk.com/course/119049/product-design-prosthetic-design)). While the course focuses on leg prostheses, the content is highly adaptable to our purposes and provides a strong foundation in manipulating Fusion360, which is the tool of choice for most prosthesic design.
+
+## Required Software
+* Meshmixer - for agile modification/simplification of 3D scans
+* Meshlab (optional) - for detailed mesh repair/analysis
+* Fusion360 - for socket casting and upper arm integration
+* Slicing Software of choice - for 3D printing in desired quality
+
+## Recommended Tools
+* Powerful Workstation - ensure minimum system requirements for 3D modelling/rendering tasks
+* Drawing Tablet (optional) - useful for ideation process (sketches and brainstorming)
+
+
 # Refining the 3D Scan - Meshmixer/Meshlab
 
 
