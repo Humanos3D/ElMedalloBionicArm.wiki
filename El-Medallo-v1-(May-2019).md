@@ -4,7 +4,7 @@ _El Medallo_ is the world's lowest cost open source bionic prosthetic. Created a
 
 Our design features 2 different grips, a pinch grip and a power grip, each activated by EMG sensor signals from 2 unique muscle contractions. These 2 unique grips are achieved by altering the timing of the 2 servo motors controlling the pointer & middle and ring, pinky, & thumb respectively. 
 
-Construction of this prosthetic is complicated; the estimated fabrication time from start to finish is approximately 80 hours. If you are creating a custom fit insert, add another 10 hours; this will be longer if you are unfamiliar with fusion 360. This estimate includes file preparation, sourcing parts, soldering circuitry, calibrating the EMG sensors with the patient and assembly. This time may be longer if you need to alter this prosthetic for a particular patient or if the prosthetic does not fit in the first attempt (this can happen).
+Construction of this prosthetic appears complicated at first, however we provide a step-by-step guide here and anyone with basic electronics and 3D printing experience can make this themselves. The estimated fabrication time from start to finish is approximately 80 hours. If you are creating a custom fit insert, add another 10 hours; this will be longer if you are unfamiliar with fusion 360. This estimate includes file preparation, sourcing parts, soldering circuitry, calibrating the EMG sensors with the patient and assembly. This time may be longer if you need to alter this prosthetic for a particular patient or if the prosthetic does not fit in the first attempt (this can happen).
 
 Before starting please read each of the articles below to understand the full process of fabricating this bionic arm. 
 
@@ -44,8 +44,11 @@ This documentation is not required reading for the
 - Ben Complin: EMG Calibration Protocol and Algorithm Debugging
 - Esteban Rojas: 3D Printing Wizard
 - Adam Armfield: Director of eNABLE Medellin
+- Vincent ~: Socket Design
+- Elena ~: General Engineer and Assembly
+- Natasha ~: Administration
 
-TODO: Insert Headshots & add Vincent and Elena to credit
+TODO: Insert Headshots 
 
 
 
