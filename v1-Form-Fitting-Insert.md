@@ -13,7 +13,11 @@ The design we've devised here is a bionic to residual limb interface that integr
 
 
 # Prerequisites
-Prior to beginning your design process for a patient in need of custom socket interface, we highly recommend taking the Autodesk Product Design Course in Prosthetic Design (you can find it [here](https://academy.autodesk.com/course/119049/product-design-prosthetic-design)). While the course focuses on leg prostheses, the content is highly adaptable to our purposes and provides a strong foundation in manipulating Fusion360, which is the tool of choice for most prosthesic design.
+This tutorial is geared towards individuals with some experience with common CAD modeling tools such as Autodesk Inventor or SolidWorks. Experience in manipulating meshes is also highly recommended to reduce deign and printing issues down the line. 
+
+Prior to beginning your design process for a patient in need of custom socket interface, we highly recommend taking the Autodesk Product Design Course in Prosthetic Design (you can find it [here](https://academy.autodesk.com/course/119049/product-design-prosthetic-design)). While the course focuses on leg prostheses, the content is highly adaptable to our purposes and provides a strong foundation in utilizing Fusion360's suite of modeling environments.
+
+The full process outlined here took 20 hours (start to finish) to complete for our patient, including course completion, learning mesh modification procedures, and socket integration. However, now we're been able to replicate the workflow under 2 hours consistently.
 
 ## Required Software
 * Meshmixer - for agile modification/simplification of 3D scans
