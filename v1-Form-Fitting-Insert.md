@@ -1,6 +1,5 @@
 <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/rendered%20final%20product.png" height="500"> 
 
-
 # Disclaimer
 
 The instructions presented below are for a form fitting insert, **not a prosthetic socket**. A prosthetic socket is designed to selectively apply pressure to the patient’s elbow joint to provide firm support. Our design instead integrates the bionic to the residual limb using a form fitting “socket shape” secured with straps wrapping around the lower humerus and tricep brachii region. While this approach has proven to be functional thus far, it is _not_ considered to be a prosthetic socket. 
