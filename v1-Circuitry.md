@@ -47,8 +47,8 @@ Place the header pins into the board and attach the servos and emg sensors. The 
 This layout is based on the components and PCB available to us at the time. Your goal during circuit fabrication should be to have overall dimensions of 40mm by 40mm by 12mm (thickness). Based on your specific parts availability the optimal layout may differ.
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-PCB.png" width=800>
-The layout above is an accurate representation of how each component is positioned and wired in the circuit. However, we were able to replicate this design with a smaller PCB by place components under the arduino and voltage regulators. This allowed us to comply with the size requirements to smoothly position in the device's forearm.
 
+The layout above is an accurate representation of how each component is positioned and wired in the circuit. However, we were able to replicate this design with a smaller PCB by place components under the arduino and voltage regulators. This allowed us to comply with the size requirements to smoothly position in the device's forearm.
 
 <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/circuit%20finalized.jpg" height=500>
 
