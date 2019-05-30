@@ -47,6 +47,8 @@ These are the main components needed to make a functioning prototype of the pros
 ![alt][multi] | Multimeter. Required to set the voltage converter correctly.
 ![alt][gluegun] | Hot glue gun for securing electronics. 
 ![alt][cutter] | Wire cutters
+![alt][tape] | Tape, this is used to mark various components and will be useful.
+![alt][shaving] | If the recipient has a lot of body hair small areas of their arms will need to be shaved for the EMG's to work most effectively. 
 
 [sandpaper]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Sandpaper.jpg
 [superglue]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Superglue.jpg
