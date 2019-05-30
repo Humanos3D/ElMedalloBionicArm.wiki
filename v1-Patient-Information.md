@@ -55,14 +55,14 @@ Hardware:
 1. Seat the patient on the chair. 
 1. Position the patient's residual limb where:
     1. The patient can hold it comfortably for an extended period of time without tiring or moving. 
-    1. The target surfaces for the socket, and therefore the scan, can be rotated round easily without the technician constorting into difficult positions (e.g. crawling beneath the residual limb).
+    1. The target surfaces of the residual limb for the socket can be rotated around easily, without the technician constorting into difficult positions (e.g. crawling beneath the residual limb).
 From our scanning experience, the optimal position for this is held directly upwards as the weight of the arm is supported through the shoulder. If needed, the limb can be supported by the second thechnician's hands in a clasping grip around the part of the limb closest to the shoulder.
 1. Open skanect scan app on the iPad (circled in the photo above).
 1. Open skanect software on computer. 
 1. Ensure the settings in the 'prepare' window are as shown below and select an appropriate file path to save the scan:
 ![comp1](https://github.com/enable-medellin/general/blob/master/wiki_images/1comp.jpg)
 1. Go to the record window on the computer and set the delay (top left) to 3 seconds.
-1. Select 'UPLINK' on the right hand side. The computer and the iPad should now show the same screen. 
+1. On the iPad, select 'UPLINK' on the right hand side. The computer and the iPad should now show the same screen. 
 1. Aim the iPad camera at the residual limb and to a distance where it appears Green on both screens (shown below, first on the iPad and then on the computer screen):
 ![ipad2](https://github.com/enable-medellin/general/blob/master/wiki_images/2ipad.jpg)
 ![comp2](https://github.com/enable-medellin/general/blob/master/wiki_images/2comp.jpg)
