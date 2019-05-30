@@ -27,7 +27,7 @@ Before starting please read each of the articles below to understand the full pr
     1. [Assembling Kwawu Arm](v1-Assembling-Kwawu-Arm) *Done*
     1. [Assembling Mechatronic Components](v1-Assembling-Mechatronic-Components) - Oliver
 1. User Guide
-    1. [User Guide](v1-User-Guide) - Oliver (w/ help from others)
+    1. [User Guide](El-Medallo-User-Guide-(v1)) 
     1. [Physiotherapy Info] - ?
 1. Technical Documentation
 This documentation is not required reading for the 
