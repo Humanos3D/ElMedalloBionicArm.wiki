@@ -61,4 +61,7 @@ If you are not going to use the batteries for a long time fully charge them befo
 ## Replacing your Bionic Arm 
 If your bionic arm become uncomfortable as your residual arm grows and changes contact the organisation you received your arm from. It is likely that you will need to re-measured and re-fit with an arm. Don't worry, this will be a relatively easy process compared to assembling a whole arm!
 
+## Feedback
+If your El Medallo breaks during normal use, emits strange noises or behaves abnormally. Contact the e-NABLE medellin chapter at [enablemedellin@gmail.com](mailto:enablemedellin@gmail.com). 
+
 
