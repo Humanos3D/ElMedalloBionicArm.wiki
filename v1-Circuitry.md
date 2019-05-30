@@ -1,4 +1,4 @@
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/electronics%20outside%20forearm.JPG" height=200>
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/electronics%20outside%20forearm.JPG" width=700>
 
 
 # Introduction
