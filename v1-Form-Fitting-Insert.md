@@ -73,7 +73,16 @@ _refined scan mesh ready for use_
 With a clean model of the patient's residual limb, we can proceed to creating the socket body. Fusion360 allows us to effectively create a casting of the patient's limb and modify regions of the socket body based on support and comfort considerations. We would like to again reiterate that are design is not considered a true prosthetic socket, but the same workflow can be utilized to produce sockets provided you have specialist knowledge.
 
 
-1. 
+1.	Open Fusion 360 and in the left panel, create a New Project for your socket design process. Within the project, you can upload the modified scan OBJ as well as any other models you would like to use later in the design process. 
+
+2.	Open the arm scan file to begin work on the socket. Use the View Cube and Orbit tools to inspect the modified scan and workspace.
+
+3.	Switch from the Model environment to the Sculpt environment. Make a plane normal to the tip of the residual limb. Then create a cylinder that fits over the stump like a sleeve. Increase the height and diameter faces to 8 and 10 respectively. Once the cylinder is position around the portion of limb where the socket will be prepared, hit OK and finish the form. Using the Modify tools, extend the edges of the cylinder and seal off the stump end with the Fill Hole function. Then use the Pull function under the Modify tab and pull the cylinder to the residual limb. Be sur to select all vertices. 
+ 
+4.	Now, the spline body is looking a bit more like a socket. However, there are regions where the spline is inside the residual limb. We need to use the modify tool to lift faces out of the limb. The goal is the modify the spline until no limb (pink) is visible. We also want this spline to be as close to (but not touching) the limb. 
+
+5.	Now, we have a spline body that is effectively a skin (exterior profile) of the residual limb. It also effectively serves as the internal profile of the socket body. Name this spline body as “Limb Topography”. Copy the spline and name the copy “Socket Body”. Use the Scale function under the Modify tab in the Model environment to scale the Socket Body spline by 5%. Then return to the Sculpt environment and use the Thicken function under the Modify tab to thicken the spline by 2.5 mm outwards. The Socket Body is finished.
+
 
 
 # Upper Forearm Socket Integration - Autodesk Fusion360
