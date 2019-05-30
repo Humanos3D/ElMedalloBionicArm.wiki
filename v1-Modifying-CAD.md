@@ -78,14 +78,51 @@ Some of these parts will be covered with more detail after a technical overview 
 ## Technical Overview of the Code
 The Original Kwawu arm code and thus the El Medallo arm code works in the following way. Since it is easier to follow the workflow the code will be run through starting at the end.
 
-- At the end of the file (~line 900) all the individual STL files that make the arm are imported. Here scaling, and minor mirrors and transformations that do not need to be modified are. This escencially prepares the files for further modification.
-- Lines ~680-900 consist of code to generate bolt threads, I personally did not touch this code and have since ignored it.
-- Lines 330-680
+- At the end of the file (~line 900) all the individual STL files that make the arm are imported. Here scaling, and minor mirrors and transformations that do not need to be modified are done. This especially prepares the files for further modification.
+- Lines ~680-900 consist of code to generate bolt threads, I personally did not touch this code and have ignored it.
+- Lines ~330-680 are modules (functions) that do any complex transforms and boolean operations on the objects. The part with the most complexity and most modifications done is the `arm1` piece
+- Lines ~80-330 consist of the `print_part` module which manages part selection and final transforms to make the hands left/right and orients them for ideal printability. 
+- Lines 1-80 take in user input and calculate variables to scale the parts in the rest of the code
 
-## The Motor Mount Piece
+Parts that are very simple and do not need boolean operations do not have a module and are simply generate within that `print_part` module 
+
+## The Motor Box Part
+The motor mount consists of the stl o_motorbox.stl which is **never** scaled intersected with the o_arm1interior.stl which **is scaled** with the rest of the arm based on user input. This creates a part that will *always* fit the 2 servo motors and will reliably fit inside the arm1 piece. 
 
 ## Arm1 Modifications
+The modifications for the Arm1 part is more complex, it begins at ~line 490 with `module MakeArm(PieceNumber)`.
 
+The best way to think of this code is as follows:
+1. You want to add in space for 2 servo motors and 2 batteries
+2. You create 2 'containers' which these batteries and servos will fit into (o_MotorAccess.stl and o_BatteryAccess.stl)
+3. You remove the exterior walls of the arm that are encapsulated within these containers 
+4. You remove the parts of the containers that are inside the arm
+
+Unfortunately what happens in practice is that you cannot do these steps in order fragmenting the code. 
+Pseudocode representing this process is as follows:
+``` 
+difference {
+    Arm
+    - MotorInterior
+    - BatteryContainerInterior
+    - ThreadsForBolt
+    - HolesForElectronicsSeperator
+}
+
++ difference {
+    MotorBox 
+    - Arm1Interior
+}
+
++ difference {
+    BatteryBox 
+    - Arm1Interior
+}
+```
+
+First it checks if you have the arm printing as 1 or 2 parts, then begins to subtract anything necessary, this includes spaces for the batteries, motors, wrist screws and electronics separator tab holes. 
+
+## 'Test' part
 
 
 If you have any questions please email me at ovogelreed@gmail.com
