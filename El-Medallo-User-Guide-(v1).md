@@ -56,7 +56,7 @@ Safety Precautions to follow:
 
 If the battery is heating up rapidly or swelling, remove the battery safely from your El Medallo and place it away from people for an hour. After this time dispose of the battery safely and contact your bionic arm supplier. 
 
-If you are not going to use the batteries for a long time fully charge them before storing and make sure they are charged then discharged at least once a year.  
+If you are not going to use the batteries for a long time fully charge them before storing and make sure they are charged then discharged at least once a year. Lithium Ion batteries naturally become less effective over time, if you notice that the arm is not performing for an entire day anymore contact your El Medallo supplier. They will be able to provide you with new batteries. 
 
 ## Replacing your Bionic Arm 
 If your bionic arm become uncomfortable as your residual arm grows and changes contact the organisation you received your arm from. It is likely that you will need to re-measured and re-fit with an arm. Don't worry, this will be a relatively easy process compared to assembling a whole arm!
