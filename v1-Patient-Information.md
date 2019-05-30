@@ -42,9 +42,9 @@ Hardware:
     * All downloaded (at a cost) [here](https://skanect.occipital.com/).
 
 ### Conditions
-* A spacious, well lit (with natural light) room, with a chair positioned in the centre.
+* A spacious, well lit (with natural light) room, with a chair positioned in the centre. - this cannot be outside due to overexposure.
 * No background movement.
-* Much easier with two people carrying out the can on the patient, however not crucial.
+* Much easier with two people carrying out the scan on the patient, however not crucial.
 
 ### Method
 
@@ -70,10 +70,10 @@ From our scanning experience, the optimal position for this is held directly upw
 ![ipad3](https://github.com/enable-medellin/general/blob/master/wiki_images/3ipad.jpg)
 ![ipad4](https://github.com/enable-medellin/general/blob/master/wiki_images/3comp.jpg)
 1. Move around the patient, capturing every angle of the desired residual limb by:
-    1. Moving in a full circle around the patient one step at a time, in robotic-like movements, so that it is easy to move back to the previous position of the software instrcuts you to.
+    1. Moving in a full circle around the patient one step at a time, in robotic-like movements, so that it is easy to move back to the previous position if the software instrcuts you to.
     1. Pausing for three seconds (count to three), this corresponds to the three second delay set earlier, after each movement. 
     1. Ensuring as much of the residual limb is imaged in Green at all times.
-    1. If the software begins to lag, does not load the next position or the FPS fall dramitcally (shown by a 'slow' apeearing next to the current FPS rate at the bottom middle of the computer screen - see photograph), waiting patiently as it will sort itself out.
+    1. If the software begins to lag, does not load the next position or the FPS fall dramitcally (shown by a 'slow' apeearing next to the current FPS rate at the bottom middle of the computer screen - see photograph), waiting patiently in the same position as it will sort itself out.
     1. Maintaining equal distance from the limb at all times where possible.
     1. Avoiding background movement.
     1. Avoiding any movement from the patient's residual limb (MOST IMPORTANT).
@@ -83,7 +83,7 @@ From our scanning experience, the optimal position for this is held directly upw
 1. If there are big holes or deformities on the part of the residual limb that is required for the socket, delete the scan and take another one following the same procedure. However, if it is perfect (very small holes that don't edit the Surface shape of the residual limb are okay and can be filled in later) then carry on with the next steps.
 1. Go to the process window and under the 'colorize' tab, input the parameters shown in the photo below and press Run.
 ![comp4](https://github.com/enable-medellin/general/blob/master/wiki_images/4comp.jpg)
-1. Go to the Share window and under the 'export model' tab, and input the other parameters as shown in the photo below (· faces should be at máximum) and press export.
+1. Go to the Share window and under the 'export model' tab, and input the other parameters as shown in the photo below (No. of faces should be at the maximum) and press export.
 ![comp6](https://github.com/enable-medellin/general/blob/master/wiki_images/6comp.jpg)
 1. Your scan will look similar to this when you open it in Meshmixer for creating the [form fitting insert](https://github.com/enable-medellin/robotic-arm/wiki/v1-Form-Fitting-Insert).
 ![finalscanrobarm](https://github.com/enable-medellin/general/blob/master/wiki_images/2019-05-30.jpg) (remember to check the scale).
