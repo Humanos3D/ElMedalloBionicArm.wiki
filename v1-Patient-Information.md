@@ -6,7 +6,9 @@ This page covers the process of scanning the recipients forearm residual and mea
 
 # Assessing EMG Viability 
 
-First time you should make sure you have the Breadboard, Arduino and EMG's. You can then use this circuit to test the viability of the EMG's working on the patient. *Make sure to do this first* as there is a change that the EMG signals from the patient won't be strong enough to work reliably. 
+First time you should make sure you have the Breadboard, Arduino (can be any Arduino, we used an Uno) and EMG's. You can then use this circuit to test that the EMG's work for your specific patient. First follow the instructions from the [Loading Code chapter](v1-Loading-Code) and then the [EMG Calibration chapter](v1-EMG-Calibration). *Make sure to do this before constructing the arm* as there is a change that the EMG signals from the patient won't be strong enough to work reliably.
+
+ <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-PatientInfo-BreadBoardEMGViability.png" height="500"> 
 
 # Measuring Your Recipient
 
