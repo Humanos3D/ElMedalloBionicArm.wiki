@@ -83,12 +83,8 @@ From our scanning experience, the optimal position for this is held directly upw
 1. If there are big holes or deformities on the part of the residual limb that is required for the socket, delete the scan and take another one following the same procedure. However, if it is perfect (very small holes that don't edit the Surface shape of the residual limb are okay and can be filled in later) then carry on with the next steps.
 1. Go to the process window and under the 'colorize' tab, input the parameters shown in the photo below and press Run.
 ![comp4](https://github.com/enable-medellin/general/blob/master/wiki_images/4comp.jpg)
-1. Go to the Share window and under the 'export model' tab, select OBJ (NOT PLY) and input the other parameters as shown in the photo below and press export.
-![comp5](https://github.com/enable-medellin/general/blob/master/wiki_images/5comp.jpg)
-1. Your scan will look similar to this when you open it in Meshmixer when creating the [form fitting insert](https://github.com/enable-medellin/robotic-arm/wiki/v1-Form-Fitting-Insert).
-![finalscanrobarm](https://github.com/enable-medellin/general/blob/master/wiki_images/2019-05-30.jpg)
-
-
-Before you begin scanning, clearly and accurately mark out all the relevant anatomy of the patient’s residual limb. This allows you to accurately modify the 3D model later on. 
-Refer to this article on [Anatomy of the Elbow for e-NABLErs](https://docs.google.com/document/d/12To0gM6TY2hzxI2KuGfBxE8_ESJ8NGhvxhxpWVezP_M/edit?usp=sharing) for how to position and mark the residua
+1. Go to the Share window and under the 'export model' tab, and input the other parameters as shown in the photo below (· faces should be at máximum) and press export.
+![comp6](https://github.com/enable-medellin/general/blob/master/wiki_images/6comp.jpg)
+1. Your scan will look similar to this when you open it in Meshmixer for creating the [form fitting insert](https://github.com/enable-medellin/robotic-arm/wiki/v1-Form-Fitting-Insert).
+![finalscanrobarm](https://github.com/enable-medellin/general/blob/master/wiki_images/2019-05-30.jpg) (remember to check the scale).
 
