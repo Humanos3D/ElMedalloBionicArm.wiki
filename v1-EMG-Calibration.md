@@ -1,5 +1,6 @@
 # Introduction
 This chapter covers the sensor-patient EMG calibration. The calibration aims to find the ideal position for the sesnsors, if possible eliminating any false positive from surrounding noise or other day-to-day movements or false negative signals due to a low trigger threshold. This process can take from 20 minutes upwards, depending on the patient's electrical muscular activity. However, if this activity is poor, stick with the process, as it will be worth it in the end to achieve the correct, desired grip as often as possible. This document assumes you have the [circuitary](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry) completed.
+
 ## Overview of Code
 Below is a flow diagram of the Arduino EMG detection Algorithm.
 ![flow diagram detection algorithm](https://github.com/enable-medellin/general/blob/master/wiki_images/flow%20diagram%20of%20algo.jpg)
@@ -19,11 +20,7 @@ _To be Carried Out Before Patient Arrival_
 * Previously assembled circuitary
 * Micro-USB cable
 * 2 [OYMotion Sensors](https://github.com/enable-medellin/robotic-arm/wiki/The-OYMotion-EMG-Sensor)
-* Masking Tape
-* Pen
-* Paper
-* Razor
-* Shaving foam
+* Shaving Kit
 
 ## Loading Code
 1. Open the [full code](https://github.com/enable-medellin/robotic-arm/blob/master/full_release_v1/full_release_v1.ino) in the Arduino IDE.
