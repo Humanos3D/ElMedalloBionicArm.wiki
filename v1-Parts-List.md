@@ -60,6 +60,8 @@ These are the main components needed to make a functioning prototype of the pros
 [multi]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Multimeter.jpg
 [gluegun]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-GlueGun.jpg
 [cutter]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-WireCutter.jpg
+[tape]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Tape.jpg
+[shaving]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Razor.jpg
 
 # Recommended Tools
  Picture | Description
