@@ -54,7 +54,7 @@ This layout is based on the components and PCB available to us at the time. Your
 
 The layout above is an accurate representation of how each component is positioned and wired in the circuit. However, we were able to replicate this design with a smaller PCB by place components under the arduino and voltage regulators. This allowed us to comply with the size requirements to smoothly position in the device's forearm.
 
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/circuit%20finalized.jpg" height=300>
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/circuit%20finalized.jpg" height=500>
 
 
 ### Components to Prepare
