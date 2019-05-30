@@ -39,7 +39,8 @@ Hardware:
 * Skanect Scanner app 
 * Skanect Calibrator app (For the initial calibration of the Structure Scanner to the camera on your device. You can follow the instructions in the app. 
 * Skanect Computer Software Package
-    * All downloaded (at a cost) [here](https://skanect.occipital.com/).
+
+All Skanect scanning software and hardware can be purchased and downloaded (at a cost) [here](https://skanect.occipital.com/).
 
 ### Conditions
 * A spacious, well lit (with natural light) room, with a chair positioned in the centre. - this cannot be outside due to overexposure.
