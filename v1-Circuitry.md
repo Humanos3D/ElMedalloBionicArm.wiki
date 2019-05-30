@@ -1,3 +1,6 @@
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/electronics%20outside%20forearm.JPG" height=400>
+
+
 # Introduction
 This document will cover the preparation of all of the electronic components of the arm.
 It will include a general schematic of the electronic components of the arm as well as a detailed suggested layout for the main circuit board.
