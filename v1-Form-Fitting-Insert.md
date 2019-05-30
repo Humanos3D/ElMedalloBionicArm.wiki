@@ -84,16 +84,16 @@ With a clean model of the patient's residual limb, we can proceed to creating th
 <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/create%20cylinder.png" height="200">
 <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/edit%20cylinder.png" height="200">
 <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/sealing%20cylinder%201.png" height="200">
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/sealing%20cylinder%202.png" height="200">
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/sealing%20sylinder%203.png" height="200">
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/pull%20function%201.png" height="200">
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/pull%20function%202.png" height="200">
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/pull%20complete.png" height="200">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/sealing%20cylinder%202.png" width="200">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/sealing%20sylinder%203.png" width="200">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/pull%20function%201.png" width="200">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/pull%20function%202.png" width="200">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/pull%20complete.png" width="200">
  
 4.	Now, the spline body is looking a bit more like a socket. However, there are regions where the spline is inside the residual limb. We need to use the modify tool to lift faces out of the limb. The goal is the modify the spline until no limb (pink) is visible. We also want this spline to be as close to (but not touching) the limb. 
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/modify%201.png" height="200">
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/modify%202.png" height="200">
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/modify%20final.png" height="200">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/modify%201.png" width="200">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/modify%202.png" width="200">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/modify%20final.png" width="200">
 
 5.	Now, we have a spline body that is effectively a skin (exterior profile) of the residual limb. It also effectively serves as the internal profile of the socket body. Name this spline body as “Limb Topography”. Copy the spline and name the copy “Socket Body”. Use the Scale function under the Modify tab in the Model environment to scale the Socket Body spline by 5%. Then return to the Sculpt environment and use the Thicken function under the Modify tab to thicken the spline by 2.5 mm outwards. The Socket Body spline is complete.
 <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/scale%20up%20skin.png" height="200">
