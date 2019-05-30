@@ -21,7 +21,7 @@ Once the batteries are inside simply push on the lid. To turn on your bionic arm
 
 ## How to Control your Bionic Arm
 
-There will be 1-2 EMG sensors attached to your residual limb that will activate the arm. If you have 2 different sensors then you will be able to use the 2 different grips, a pinch grip and a power grip. Simply flex the muscle where the EMG sensor is placed and you will be able to activate the arm!
+There will be 1-2 EMG sensors attached to your residual limb that will activate the arm. If you have 2 different sensors then you will be able to use the 2 different grips, a pinch grip and a power grip. Simply flex the muscle where the EMG sensor is placed and you will activate the arm!
 
 PICTURES
 
