@@ -74,15 +74,33 @@ With a clean model of the patient's residual limb, we can proceed to creating th
 
 
 1.	Open Fusion 360 and in the left panel, create a New Project for your socket design process. Within the project, you can upload the modified scan OBJ as well as any other models you would like to use later in the design process. 
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/upload%20scan%20to%20fusion.png" height="500">
 
 2.	Open the arm scan file to begin work on the socket. Use the View Cube and Orbit tools to inspect the modified scan and workspace.
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/scaned%20object%20in%20fusion%20environment.png" height="500">
 
-3.	Switch from the Model environment to the Sculpt environment. Make a plane normal to the tip of the residual limb. Then create a cylinder that fits over the stump like a sleeve. Increase the height and diameter faces to 8 and 10 respectively. Once the cylinder is position around the portion of limb where the socket will be prepared, hit OK and finish the form. Using the Modify tools, extend the edges of the cylinder and seal off the stump end with the Fill Hole function. Then use the Pull function under the Modify tab and pull the cylinder to the residual limb. Be sur to select all vertices. 
+3.	Switch from the Model environment to the Sculpt environment. Make a plane normal to the tip of the residual limb. Then create a cylinder that fits over the stump like a sleeve. Increase the height and diameter faces to 8 and 10 respectively. Once the cylinder is position around the portion of limb where the socket will be prepared, hit OK and finish the form. Using the Modify tools, extend the edges of the cylinder and seal off the stump end with the Fill Hole function. Then use the Pull function under the Modify tab and pull the cylinder to the residual limb. Be sure to select all vertices. 
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/created%20plane%20for%20cylinder.png" height="300">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/create%20cylinder.png" height="300">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/edit%20cylinder.png" height="300">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/sealing%20cylinder%201.png" height="300">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/sealing%20cylinder%202.png" height="300">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/sealing%20sylinder%203.png" height="300">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/pull%20function%201.png" height="300">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/pull%20function%202.png" height="300">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/pull%20complete.png" height="300">
  
 4.	Now, the spline body is looking a bit more like a socket. However, there are regions where the spline is inside the residual limb. We need to use the modify tool to lift faces out of the limb. The goal is the modify the spline until no limb (pink) is visible. We also want this spline to be as close to (but not touching) the limb. 
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/modify%201.png" height="300">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/modify%202.png" height="300">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/modify%20final.png" height="300">
 
-5.	Now, we have a spline body that is effectively a skin (exterior profile) of the residual limb. It also effectively serves as the internal profile of the socket body. Name this spline body as “Limb Topography”. Copy the spline and name the copy “Socket Body”. Use the Scale function under the Modify tab in the Model environment to scale the Socket Body spline by 5%. Then return to the Sculpt environment and use the Thicken function under the Modify tab to thicken the spline by 2.5 mm outwards. The Socket Body is finished.
+5.	Now, we have a spline body that is effectively a skin (exterior profile) of the residual limb. It also effectively serves as the internal profile of the socket body. Name this spline body as “Limb Topography”. Copy the spline and name the copy “Socket Body”. Use the Scale function under the Modify tab in the Model environment to scale the Socket Body spline by 5%. Then return to the Sculpt environment and use the Thicken function under the Modify tab to thicken the spline by 2.5 mm outwards. The Socket Body spline is complete.
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/scale%20up%20skin.png" height="300">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/thicken%20spline.png" height="300">
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/thickened%20spline.png" height="300">
 
+NOTE: For those interested in designing a proper prosthetic socket interface, you can complete steps 1-4 and then use the Modify functions to create modifications on where pressure or decompression ought to be applied. Once happy, you can scale the model so that the printed socket will comfortably fit the patient. For our purposes printing in TPU, scaling the model by 5% was perfect. The scale factor is subject to change based on the material, type of extruder, and print bed your printer possesses.
 
 
 # Upper Forearm Socket Integration - Autodesk Fusion360
