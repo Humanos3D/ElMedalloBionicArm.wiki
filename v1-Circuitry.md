@@ -37,14 +37,14 @@ We highly recommend testing the servos, EMG sensors and Arduino before you begin
     1. Check the output voltage until it is at 6.0V. Repeat from previous step until this condition is satisfied.
 1. Solder the header pins to the Arduino Beetle
     Get a row of header pins (like the ones below) and push out every second pin. You want to end up with remaining pins in a row. Then solder 2 sets of header pins onto the holes on the arduino indicated below.
-    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-HeaderPins.png" align="middle" height=200>
-    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-BeetlePins.png" align="middle" height=200>
+    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-BeetlePins.jpg" align="middle" height=200>
+    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-BeetlePins.jpg" align="middle" height=200>
 1. Battery unit
     The battery module consists of 
     1. a male JST connector (to lead to the board) 
     1. a 10A fuse and a container to mount it in (a micro size fuse is preferable for size)
     Solder these pieces together as shown below. 
-    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-BatteryUnit.png" align="middle">
+    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-BatteryUnit.png" align="middle" height=300>
 
 ### Breadboard Layout
 Place the header pins into the board and attach the servos and emg sensors. The switches can be simulated with breadboard leads. You can also connect the battery to the breadboard by sticking breadboard leads into the terminals of the male JST or, you can get a female JST connector and 'tin' (cover the ends with solder) the wires and use that to attach the battery to the breadboard. 
@@ -72,7 +72,7 @@ This layout is based on the components and PCB available to us at the time. Your
     1. Tin the ends with solder to prepare them for board mounting. 
 1. Soldering Switches
     Prepare both switches by soldering a female JST connector to the 2 terminals of the switch 
-    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-Switch.png" align="middle">
+    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-Switch.jpg" align="middle">
 
 ### Recommended Circuit-board Layout
 This layout is based on the components and PCB available to us at the time. Your goal during circuit fabrication should be to have overall dimensions of 40mm by 40mm by 12mm (thickness). Based on your specific parts availability the optimal layout may differ. The recommended layout we used is shown below as well as our final prototype board. 
