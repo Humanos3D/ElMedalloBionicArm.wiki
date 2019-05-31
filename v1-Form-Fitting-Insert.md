@@ -104,3 +104,4 @@ NOTE: For those interested in designing a proper prosthetic socket interface, yo
 
 
 # Upper Forearm Socket Integration - Autodesk Fusion360
+This section will be an outline on how to modify files generated form OpenSCAD to 
