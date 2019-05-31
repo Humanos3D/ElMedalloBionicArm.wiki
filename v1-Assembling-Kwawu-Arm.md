@@ -6,7 +6,7 @@ This chapter covers assembly of the majority of pieces of the original Kwawu arm
 
 # Preparation
 ## Parts and Tools
-Make sure you have all of the mechanical parts listed [here](https://docs.google.com/spreadsheets/d/1J_KElpbI2e2fsmDbo6ZYc0AIcntSwFwn6EK6uJersbk/edit?usp=sharing) as well as the [required tools](https://github.com/enable-medellin/robotic-arm/wiki/v1-Parts-List#required-tools) (The hot glue gun and soldering iron are not needed for this portion of the assembly though having the multimeter handy is useful for troubleshooting).
+Make sure you have all of the mechanical parts listed [here](https://docs.google.com/spreadsheets/d/1J_KElpbI2e2fsmDbo6ZYc0AIcntSwFwn6EK6uJersbk/edit?usp=sharing) as well as the [required tools](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-Parts-List#required-tools) (The hot glue gun and soldering iron are not needed for this portion of the assembly though having the multimeter handy is useful for troubleshooting).
 
 ## Preparing the Printed Parts 
 Be prepared to sand, file and generally finish the parts. If you oriented the finger phalanx as suggested you will need to sand the curved back end of the parts. Added supports and spreading will mean the back is not round.
@@ -16,11 +16,11 @@ If the hand is printed small the holes for the strings can close from stringing 
 Clean the threads with a metal bolt or a Tap tool. The top of the palm has threads matching the setting in OpenSCAD. Try screwing the bolts in just the top of the palm. You may need to heat the bolt to help clean the plastic threads.
 # Assembly
 ## Assembling the Hand
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-HandRender.jpg" width="500"> 
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-HandRender.jpg" width="500"> 
 
 Arrange the finger pieces in order that they will fit on the hand. Each of the finger parts is different so you will want to be sure you have the right pieces in the correct order before you begin assembling the hand.
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-FingerNumber.jpg" width="500"> 
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-FingerNumber.jpg" width="500"> 
 
 > Note: The finger pieces have numbers embossed in them. These correspond to the finger numbers 1 to 5 starting with the thumb. The finger hinges only vary in length. So you can generally figure out which hinge is which by which hinge fits correctly in the finger slot. The hinge should fit snugly. Depending on your printer you may need to print the hinge slightly larger or slightly smaller to get a snug fit. This could be anywhere between 90%-115% scale, make sure you only scale along 2 axes to keep the length of the hinges the same if this is required. 
 
@@ -35,8 +35,8 @@ For PLA you can create a slurry of PLA and chloroform to bond the 2 pieces toget
 ## Thermoforming the Cuff
 At this point before thermoforming you can trace and cut the foam to fit inside the cuff. Do NOT adhere the foam until after thermoforming. There is no form for the cuff. Just make sure when you form the cuff you use the end of the forearm to make sure the bolt holes line up.
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Cuff1.jpg" height="300"> 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Cuff2.jpg" height="300"> 
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Cuff1.jpg" height="300"> 
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Cuff2.jpg" height="300"> 
 
 >NOTE: This document will not review how to thermoform, there are many videos online. Basically you heat the plastic until it is soft, form it, and wait of the plastic to cool in its new shape. Repeat until desired shape is created. PLA can be thermoformed using boiling water. PETG will require a heat gun to thermoform.
 
@@ -45,7 +45,7 @@ The hand is strung using the recommended Nylon Fishing which will be referred to
 
 >NOTE: The original Kwawu Arm was originally strung using a different method. There are 5 places on the inside of the palm with holes that allow the string to be tied off in the palm. *Ignore these holes* as they are not used.
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Stringing.jpg" height="500"> 
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-Stringing.jpg" height="500"> 
 
 ### Fingers
 Red, Orange, Purple and Pink Strings.
@@ -73,7 +73,7 @@ towards the arm. The outer rim of the bushing will fit over the arm covering the
 Compression Bushing allows the recipient to adjust the position of the hand by 1/4 turn in either
 direction and still hold position. You can cut a washer out of the foam you are using for the lining rather then the TPU printed Bushing. The important thing is that the foam provides enough compression to hold the hand at various angles.
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-ArmBolt.jpg" height="500"> 
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-ArmBolt.jpg" height="500"> 
 
 You can now continue onto the [next chapter](v1-Assembling-Mechatronic-Components) for instructions on assembling the mechatronic components.
 
