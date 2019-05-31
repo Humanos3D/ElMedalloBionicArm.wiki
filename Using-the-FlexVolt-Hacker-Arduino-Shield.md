@@ -16,7 +16,7 @@ To get started you need the following hardware
 
 There are two fairly straightforward steps to getting the FlexVolt Hacker setup.
 
-1. Connect the Arduino board and install the FlexVolt driver using the Arduino IDE. The driver is kept [in our repository](https://github.com/enable-medellin/robotic-arm/blob/master/emg/flex_volt/arduino/FlexVolt_Hacker_release_V1_3/FlexVolt_Hacker_release_V1_3.ino).
+1. Connect the Arduino board and install the FlexVolt driver using the Arduino IDE. The driver is kept [in our repository](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/emg/flex_volt/arduino/FlexVolt_Hacker_release_V1_3/FlexVolt_Hacker_release_V1_3.ino).
 2. Install the [Chrome plugin](https://chrome.google.com/webstore/detail/flexvolt-viewer/oggkjipknfjppalhffdjjmbedlleamii) on your Chrome browser. You can read and manipulate the data on the Arduino, but this is a very convenient way of visualizing and recording signals (including the raw data).
 
 ## Taking Measurements
@@ -29,7 +29,7 @@ To take basic measurements follow these steps.
 1. Take a 3-clip lead and attach it to the desired channel input on the FlexVolt Hacker.  Then clip the white clip to the reference electrode, and the red and black to the other two (in either order is fine).
 1. You can take up to four channels simultaneously.  If desired add additional sets of electrodes in suitable locations and connect to the FlexVolt Hacker.  Note that the reference signals are physically connected on the Arduino shield, so it's not necessary to add additional reference electrodes if you'd prefer not to.  Just add pairs of electrodes at the measurement location(s) and use 2-clip leads to connect.  
 1. Use the Chrome app (see above) to view and record data.
-1. If desired, use the `read_flexvolt` function in [this file](https://github.com/enable-medellin/robotic-arm/blob/master/emg/flex_volt/python/flexvolt_tools.py) to pull data into Python for more detailed analysis.
+1. If desired, use the `read_flexvolt` function in [this file](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/emg/flex_volt/python/flexvolt_tools.py) to pull data into Python for more detailed analysis.
 
 ## Use With Other Sensors
 
@@ -38,4 +38,4 @@ The FlexVolt electronics are primarily signal conditioning (differential amplifi
 
 ## Use as a Baseline Muscle Evaluation Tool
 
-Gel-based sticker electrodes are a gold-standard for signal strength and quality, and so the FlexVolt potentially serves as a good system for experimentation and baselining. For example, we use it in our [patient evaluation](https://github.com/enable-medellin/robotic-arm/wiki/Patient-Sensor-Evaluation).
+Gel-based sticker electrodes are a gold-standard for signal strength and quality, and so the FlexVolt potentially serves as a good system for experimentation and baselining. For example, we use it in our [patient evaluation](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/Patient-Sensor-Evaluation).
