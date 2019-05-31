@@ -5,10 +5,10 @@ This chapter will cover setting of all parameters and programming of the Arduino
 Please find below an overview of the basic logic and flow of the Arduino code for the El Medallo arm.
 Please keep reading for more detail on exactly what each parameter controls.
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Programming-FlowChart.png">
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Programming-FlowChart.png">
 
 # Preparing Code
-The Arduino code can be found [here](https://github.com/enable-medellin/robotic-arm/blob/master/full_release_v1/full_release_v1.ino).
+The Arduino code can be found [here](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/full_release_v1/full_release_v1.ino).
 
 ## Opening Arduino IDE
 
@@ -18,7 +18,7 @@ The download link can be found [here](https://www.arduino.cc/en/Main/Software).
 
 The code when opened in the IDE should look something like this:
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-ArduinoIDE.png">
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-ArduinoIDE.png">
 
 ## Setting parameters
 In the following section you will find:
@@ -29,7 +29,7 @@ In the following section you will find:
 ### Pins - Optional
 If you follow our recommended component list and circuit diagram than this will not need to be changed.
 
-If you do choose to change the pin layout, then you will need to modify the [circuit diagram](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry) to correspond to your new layout.
+If you do choose to change the pin layout, then you will need to modify the [circuit diagram](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-Circuitry) to correspond to your new layout.
 
 ```
 // Define pins
@@ -46,7 +46,7 @@ If you do choose to change the pin layout, then you will need to modify the [cir
 These parameters can be set to high to enable system debugging messages over the Serial port.
 When they are set to 1 (high), the debugging messages will print.
 
-The EMGDebugging mode will be used when [calibrating the EMG sensors for each patient](https://github.com/enable-medellin/robotic-arm/wiki/v1-EMG-Calibration).
+The EMGDebugging mode will be used when [calibrating the EMG sensors for each patient](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-EMG-Calibration).
 
 They should both be set to 0 for the arm to be functional.
 
@@ -139,7 +139,7 @@ sensorFlag | Position for Sensor 1. 0 to disable; 1 if mounted on patient bicep;
 sensorFlag2 | Position for Sensor 2 (as above). |  
 
 ### EMG Parameters
-A much more detailed explanation on the EMG parameters and advice on setting their values can be found [here](https://github.com/enable-medellin/robotic-arm/wiki/v1-EMG-Calibration).
+A much more detailed explanation on the EMG parameters and advice on setting their values can be found [here](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-EMG-Calibration).
 
 A brief summary of the changeable parameters can be found below.
 
