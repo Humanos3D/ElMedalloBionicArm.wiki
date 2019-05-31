@@ -9,7 +9,7 @@ This chapter contains a complete list of parts and tools needed/recommended for 
 
 The complete list can be seen at the Google Spreadsheet here: [https://docs.google.com/spreadsheets/d/1J_KElpbI2e2fsmDbo6ZYc0AIcntSwFwn6EK6uJersbk/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1J_KElpbI2e2fsmDbo6ZYc0AIcntSwFwn6EK6uJersbk/edit?usp=sharing). 
 
-If you cannot source some of the electronic components there is an article on [alternative component selection](https://github.com/enable-medellin/robotic-arm/wiki/v1-Replacing-Components). This article also goes over the technical requirements of some of the electronic components in the arm. 
+If you cannot source some of the electronic components there is an article on [alternative component selection](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-Replacing-Components). This article also goes over the technical requirements of some of the electronic components in the arm. 
 
 ## Key Components Overview
 These are the main components needed to make a functioning prototype of the prosthetic, many more small components are needed than this to construct an arm you can deliver to a recipient. This is simply meant to give you an idea of the primary components that go into the bionic prosthetic.
@@ -26,13 +26,13 @@ These are the main components needed to make a functioning prototype of the pros
 
 
 
-[servo]: https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Part-Servo.jpg 
-[battery]: https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Part-Battery.jpg 
-[EMG]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Part-EMG.jpg 
-[beetle]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Part-Arduino.jpg 
-[miscelec]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Parts-MiscElec.jpg 
-[batterycharger]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Part-BatteryCharger.jpg 
-[fishing]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Part-FishingLine.jpg 
+[servo]: https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-Servo.jpg 
+[battery]: https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-Battery.jpg 
+[EMG]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-EMG.jpg 
+[beetle]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-Arduino.jpg 
+[miscelec]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Parts-MiscElec.jpg 
+[batterycharger]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-BatteryCharger.jpg 
+[fishing]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-FishingLine.jpg 
 
 # Required Tools
  Picture | Description
@@ -50,18 +50,18 @@ These are the main components needed to make a functioning prototype of the pros
 ![alt][tape] | Tape, this is used to mark various components and will be useful.
 ![alt][shaving] | Shaving Kit. If the recipient has a lot of body hair small areas of their arms will need to be shaved for the EMG's to work most effectively. 
 
-[sandpaper]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Sandpaper.jpg
-[superglue]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Superglue.jpg
-[phillips]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Phillips.jpg
-[allen]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-AllenKey.jpg
-[scissors]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Scissors.jpg
-[water]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Water.jpg
-[solder]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Solder.jpg
-[multi]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Multimeter.jpg
-[gluegun]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-GlueGun.jpg
-[cutter]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-WireCutter.jpg
-[tape]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Tape.jpg
-[shaving]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Razor.jpg
+[sandpaper]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-Sandpaper.jpg
+[superglue]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-Superglue.jpg
+[phillips]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-Phillips.jpg
+[allen]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-AllenKey.jpg
+[scissors]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-Scissors.jpg
+[water]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-Water.jpg
+[solder]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-Solder.jpg
+[multi]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-Multimeter.jpg
+[gluegun]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-GlueGun.jpg
+[cutter]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-WireCutter.jpg
+[tape]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-Tape.jpg
+[shaving]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-Razor.jpg
 
 # Recommended Tools
  Picture | Description
@@ -78,16 +78,16 @@ These are the main components needed to make a functioning prototype of the pros
 ![alt][goodsolder] | Temperature adjustable soldering iron.
 ![alt][solderstation] | Soldering station. With clips to hold components in place, magnifying glass, light etc.
 
-[file]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Files.jpg
-[toothpick]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Toothpick.jpg
-[utilityknife]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Knife.jpg
-[pliers]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Pliers.jpg
-[heatgun]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-HeatGun.jpg
-[plasti]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Plasti.jpg
-[thread]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-ThreadTap.jpg
-[epoxy]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-Epoxy.jpg
-[strippers]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-WireStripper.jpg
-[goodsolder]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-GoodSolder.jpg
-[solderstation]:https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Tool-SolderStation.jpg
+[file]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-Files.jpg
+[toothpick]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-Toothpick.jpg
+[utilityknife]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-Knife.jpg
+[pliers]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-Pliers.jpg
+[heatgun]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-HeatGun.jpg
+[plasti]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-Plasti.jpg
+[thread]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-ThreadTap.jpg
+[epoxy]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-Epoxy.jpg
+[strippers]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-WireStripper.jpg
+[goodsolder]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-GoodSolder.jpg
+[solderstation]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-SolderStation.jpg
 
 
