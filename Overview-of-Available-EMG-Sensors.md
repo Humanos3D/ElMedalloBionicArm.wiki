@@ -4,7 +4,7 @@ Surface EMG (sEMG) appears to be the method of choice for existing robotic prost
 
 ## Quick Summary
 
-Full details are given below, but the crux is that we have narrowed the choice to the [OYMotion Sensor](https://github.com/enable-medellin/robotic-arm/wiki/The-OYMotion-EMG-Sensor) and the [Protesis Avanzadas sensor](https://github.com/enable-medellin/robotic-arm/wiki/Protesis-Avanzadas-EMG-Sensor).  The Protesis Avanzadas sensor seems generally a little better behaved in terms of noise, and it is also specifically built for our use case.  However it did not do well in our first patient test, while the OYMotion sensor was fine.  We have observed a problematic noise oscillation on the OYMotion sensor though.  **At this point both are valid candidates and should be evaluated further as we progress and gain more experience**.
+Full details are given below, but the crux is that we have narrowed the choice to the [OYMotion Sensor](The-OYMotion-EMG-Sensor) and the [Protesis Avanzadas sensor](Protesis-Avanzadas-EMG-Sensor).  The Protesis Avanzadas sensor seems generally a little better behaved in terms of noise, and it is also specifically built for our use case.  However it did not do well in our first patient test, while the OYMotion sensor was fine.  We have observed a problematic noise oscillation on the OYMotion sensor though.  **At this point both are valid candidates and should be evaluated further as we progress and gain more experience**.
 
 ## Specific Sensors
 
