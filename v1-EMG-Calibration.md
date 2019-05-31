@@ -1,5 +1,5 @@
 # Introduction
-This chapter covers the sensor-patient EMG calibration. The calibration aims to find the ideal position for the sesnsors, if possible eliminating any false positive from surrounding noise or other day-to-day movements or false negative signals due to a low trigger threshold. This process can take from 20 minutes upwards, depending on the patient's electrical muscular activity. However, if this activity is poor, stick with the process, as it will be worth it in the end to achieve the correct, desired grip as often as possible. This document assumes you have the [circuitry](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry) completed.
+This chapter covers the sensor-patient EMG calibration. The calibration aims to find the ideal position for the sesnsors, if possible eliminating any false positive from surrounding noise or other day-to-day movements or false negative signals due to a low trigger threshold. This process can take from 20 minutes upwards, depending on the patient's electrical muscular activity. However, if this activity is poor, stick with the process, as it will be worth it in the end to achieve the correct, desired grip as often as possible. This document assumes you have the [circuitry](v1-Circuitry) completed.
 
 ## Overview of Code
 This flow diagaram describes the detection algorithm flow for one sensor (written by Bryn Davies), however, the EMG code to be uploaded (edited by Mark Wallbran and Ben Complin) for the EMG detection contains the same Flow for two sensors.
@@ -19,11 +19,11 @@ _To be Carried Out Before Patient Arrival_
 ## Required Hardware
 * Previously assembled circuitry
 * Micro-USB cable
-* 2 [OYMotion Sensors](https://github.com/enable-medellin/robotic-arm/wiki/The-OYMotion-EMG-Sensor)
+* 2 [OYMotion Sensors](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/The-OYMotion-EMG-Sensor)
 * Shaving Kit
 
 ## Loading Code
-1. Open the [full code](https://github.com/enable-medellin/robotic-arm/blob/master/full_release_v1/full_release_v1.ino) in the Arduino IDE.
+1. Open the [full code](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/full_release_v1/full_release_v1.ino) in the Arduino IDE.
 2. Select the correct flags in the code are set (they appear in the order here as they do in the code):
       * `boolean EMGDebugging = 1;`
       * `boolean lockSwitchDebugging = 0;`
@@ -110,7 +110,7 @@ The signals picked up from Sensor 1 and Sensor 2 are shown as the blue and pink 
 8. Open the saved data with Excel.
 9. Delete rows from the top and bottom of the data containing letters or that are incomplete. 
 10. Save the new file as a CSV (comma separated values) file in the same folder as before.
-11. Open the [Calibration Code](https://github.com/enable-medellin/robotic-arm/blob/master/Development%20files/EMG%20Callibration%2C%20Octave) in Octave(GUI). For those new to Octave, the window layour is shown below:
+11. Open the [Calibration Code](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/Development%20files/EMG%20Callibration%2C%20Octave) in Octave(GUI). For those new to Octave, the window layout is shown below:
 
 ![Octave window with useful labelled sections](https://github.com/enable-medellin/general/blob/master/wiki_images/octave%20window.jpg)
  
@@ -153,4 +153,4 @@ For sensor 1:
 For sensor 2:
 * `float threshold_oy_forearm = .32;`
 * `float rise_time_oy_forearm = 2;`
-21. Save the code with the new thresholds and you are ready to [load the final code](https://github.com/enable-medellin/robotic-arm/wiki/v1-Loading-Code).
+21. Save the code with the new thresholds and you are ready to [load the final code](v1-Loading-Code).
