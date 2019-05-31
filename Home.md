@@ -6,13 +6,10 @@ Welcome to the Bionic Arm wiki!  Below is a link to the complete documentation f
 
 See the links below for more information on development:
 
-Please read the following [primer on GitHub](https://github.com/enable-medellin/general/wiki/Github) before making changes to the code base or Wiki documentation.
+[Sensor Documents](Sensor-Documents)
 
-[Sensor Documents](https://github.com/enable-medellin/robotic-arm/wiki/Sensor-Documents)
+[CAD Documents](CAD-Documents)
 
-[CAD Documents](https://github.com/enable-medellin/robotic-arm/wiki/CAD-Documents)
+[Mechatronics Documents](Mechatronics-Documents)
 
-[Mechatronics Documents](https://github.com/enable-medellin/robotic-arm/wiki/Mechatronics-Documents)
-
-[Recipient Testing Sessions and Data](https://github.com/enable-medellin/robotic-arm/wiki/Beneficiary-Testing)
 
