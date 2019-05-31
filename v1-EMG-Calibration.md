@@ -1,11 +1,11 @@
 # Introduction
-This chapter covers the sensor-patient EMG calibration. The calibration aims to find the ideal position for the sesnsors, if possible eliminating any false positive from surrounding noise or other day-to-day movements or false negative signals due to a low trigger threshold. This process can take from 20 minutes upwards, depending on the patient's electrical muscular activity. However, if this activity is poor, stick with the process, as it will be worth it in the end to achieve the correct, desired grip as often as possible. This document assumes you have the [circuitary](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry) completed.
+This chapter covers the sensor-patient EMG calibration. The calibration aims to find the ideal position for the sesnsors, if possible eliminating any false positive from surrounding noise or other day-to-day movements or false negative signals due to a low trigger threshold. This process can take from 20 minutes upwards, depending on the patient's electrical muscular activity. However, if this activity is poor, stick with the process, as it will be worth it in the end to achieve the correct, desired grip as often as possible. This document assumes you have the [circuitry](https://github.com/enable-medellin/robotic-arm/wiki/v1-Circuitry) completed.
 
 ## Overview of Code
-Below is a flow diagram of the Arduino EMG detection Algorithm.
+This flow diagaram describes the detection algorithm flow for one sensor (written by Bryn Davies), however, the EMG code to be uploaded (edited by Mark Wallbran and Ben Complin) for the EMG detection contains the same Flow for two sensors.
 ![flow diagram detection algorithm](https://github.com/enable-medellin/general/blob/master/wiki_images/flow%20diagram%20of%20algo.jpg)
 
-Below is a flow diagram of the Octave sensor-patient calibration code.
+Below is a flow diagram of the Octave sensor-patient calibration code (written by Ben Complin) showing the process for one sensor, however, the full callibration code is for two sensors following the same flow.
 ![Flow diagram of calibration code](https://github.com/enable-medellin/general/blob/master/wiki_images/flow%20diagram%20for%20calibration%20cod.jpg)
 # Preparation 
 _To be Carried Out Before Patient Arrival_
@@ -17,7 +17,7 @@ _To be Carried Out Before Patient Arrival_
 * PuTTY ([Download](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html))
 
 ## Required Hardware
-* Previously assembled circuitary
+* Previously assembled circuitry
 * Micro-USB cable
 * 2 [OYMotion Sensors](https://github.com/enable-medellin/robotic-arm/wiki/The-OYMotion-EMG-Sensor)
 * Shaving Kit
@@ -33,7 +33,7 @@ _To be Carried Out Before Patient Arrival_
       * `boolean sensorType = 1;`
       * `boolean sensorType2 = 1;`
       * `int sensorFlag = 1;`
-      * `int sensorFlag = 2;`*
+      * `int sensorFlag2 = 2;`*
 
 _*Sets Sensor Position: 0 for non-use, 1 for bicep and 2 for forearm. However, some patients may not have sufficient muscle activity in these areas and the sensors will require different positions, such as on the pectoral. These position names are the most common optimum combination, if available. However, they are only names and can be changed to suit the patient. If the positioning of the sensor is changed, follow the protocol through, replacing the initial position, e.g. forearm, with the new position e.g. pectoral, whenever it appears._
 
