@@ -2,7 +2,7 @@
 
 _El Medallo_ is the world's cheapest-to-fabricate open source bionic prosthetic. Created at eNABLE Medellin, the device developed is a variant of the [Kwawu Arm (by Jacquin Buchanan)](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product). 
 
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/Documentation-MechAssemb-19.jpg" width="700" align="middle"> 
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-MechAssemb-19.jpg" width="700" align="middle"> 
 
 
 
@@ -30,13 +30,12 @@ Before starting please read each of the articles below to understand the full pr
     1. [Assembling Mechatronic Components](v1-Assembling-Mechatronic-Components) - Oliver
 1. User Guide
     1. [User Guide](El-Medallo-User-Guide-(v1)) 
-    1. [Physiotherapy Info] - ?
 1. Technical Documentation
 This documentation is not required reading for the 
     1. [Development Findings for Wider Enable Community](v1-Developmental-Findings) **lower priority**
     1. [Replacing Components](v1-Replacing-Components)
     1. [Modifying the Cad Design](v1-Modifying-CAD)
-    1. For eNABLE Volunteers, check the GitHub issues page, suggestions for continued developing are listed there. 
+    1. For eNABLE Volunteers, check our private GitHub repositories, suggestions for continued developing are listed there. 
 
 
 
@@ -48,12 +47,9 @@ This documentation is not required reading for the
 - Ben Complin: EMG Calibration Protocol and Algorithm Debugging
 - Esteban Rojas: 3D Printing Wizard
 - Adam Armfield: Director of eNABLE Medellin
-- Vincent ~: Socket Design
+- Vincent Nguyen: Socket Design
 - Elena ~: General Engineer and Assembly
-- Natasha ~: Administration
-
-TODO: Insert Headshots 
-
+- Natasha Pentin: Administration
 
 
 
