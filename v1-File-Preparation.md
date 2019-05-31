@@ -13,27 +13,27 @@ All the necessary files can be grabbed from [our google drive](https://drive.goo
 1. Once you have installed OpenSCAD, open the file “El_Medallo_1.0_Prosthetic_Arm.scad”
 1. Go to the Preferences menu, and in the ‘Features’ section, ensure Customizer is enabled (you only need to do this once).
     
-    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD1.jpg" width="500"> 
+    <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD1.jpg" width="500"> 
     
 1. Uncheck ‘Hide Customizer’ in the View menu to show the Customizer UI at the right.
     
-    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD2.jpg" height="500"> 
+    <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD2.jpg" height="500"> 
     
 1. In the Customizer menu on the Right Hand side, click the little black arrow to display the parameters. Make sure “Automatic Preview” and “Show Details” are both checked.
     
-    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD3.jpg"> 
+    <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD3.jpg"> 
     
 1. Hit the Preview button (F5) to get a quick preview (should not be necessary if ‘Automatic preview’ is enabled).
     
-    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD4.jpg"> 
+    <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD4.jpg"> 
     
 You should see a preview of the palm in the main window it looks something like this.
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD5.jpg"> 
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD5.jpg"> 
 
 If the object is too large or small press the “View all” button
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD6.jpg"> 
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD6.jpg"> 
 
 Now you are ready to set all the sizing parameters. Once you have set all the parameters you will need to render each part and save to an STL file.
 
@@ -41,7 +41,7 @@ Now you are ready to set all the sizing parameters. Once you have set all the pa
 
 Enter the patient measurements as various parameters into the Customizer Parameters sidebar.
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD7.jpg" height="500"> 
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD7.jpg" height="500"> 
 
 ### Part 
 Only one part can be previewed, and/or render at a time.
@@ -63,45 +63,45 @@ This parameter allows scaling of the hand above or below the basic scale of the 
 The forearm can be printed as one or two pieces. If it is printed as more than one piece you will glue the pieces together with 2-part epoxy or super glue. The only reason to use more than one piece is so it will fit on your printer bed. To get a rough idea to know if the part will fit on your printer, you can preview it specifically.
 
 
-If you choose orthogonal view <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCADicon1.jpg"> markings in the arm. and view from the front, <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCADicon2.jpg"> you can see the measurement
+If you choose orthogonal view <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCADicon1.jpg"> markings in the arm. and view from the front, <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCADicon2.jpg"> you can see the measurement
  
 If you select Arm Pieces “1” and Preview Part “Arm1”, you get a view where you can estimate this arm would require a 31 centimeter long bed to print.
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD8.jpg" height="350"> 
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD8.jpg" height="350"> 
 
 ### Palm Bolt Diameter
 Choose a threading size for the bolts holding the palm together. All threads are rendered as standard ISO metric threading, so you can use manufactured bolts rather than the printed ones.
 
 To Choose the palm bolt size, select “Palm” as the part to preview. If the hole looks too larger adjust to a different size bolt.
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD9.jpg"> 
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD9.jpg"> 
 
 Preview of Palm Bolt sizes; too large, too small, and just right.
 
 ### Elbow Bolt Diameter
 Choose the threading size for the bolts holding the arm to the cuff. This is best decided while viewing the cuff from the top or bottom.
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD10.jpg"> 
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD10.jpg"> 
 
 Preview of Elbow Bolt sizes; too large, too small, and just right.
 
 ### Pencil Holder
 If chosen a cut out is made in the palm to slide a soft pencil holder.
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD11.jpg"> 
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD11.jpg"> 
 
 ### Cuff Heighten
 This makes the cuff fit much better if the bicep circumference is much smaller than the forearm circumference. 
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD14.jpg"> 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD15.jpg"> 
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD14.jpg"> 
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD15.jpg"> 
 
 # Render and Save STL files
 
 You will have to select each part to preview then press Render, and then Save STL button.
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD12.jpg"> 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD13.jpg"> 
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD12.jpg"> 
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-FilePreperation-OpenSCAD13.jpg"> 
 
 > NOTE: The render button can take a long time for some parts (20 minutes or more).
 
