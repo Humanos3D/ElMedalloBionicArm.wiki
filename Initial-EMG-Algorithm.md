@@ -1,6 +1,6 @@
 ## Introduction
 
-Note that this document is current as of commit [7dc8be1](https://github.com/enable-medellin/robotic-arm/commit/7dc8be192e54ff094515db9a7223738c809d3a37).  It probably makes sense to do additional algorithm work in a new sketch, and leave [InitialDetectorAlgorithm.ino](https://github.com/enable-medellin/robotic-arm/blob/master/emg/detection_algorithm/InitialDetectorAlgorithm/InitialDetectorAlgorithm.ino) intact as a working prototype.
+Note that this document is current as of commit [7dc8be1](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/commit/7dc8be192e54ff094515db9a7223738c809d3a37).  It probably makes sense to do additional algorithm work in a new sketch, and leave [InitialDetectorAlgorithm.ino](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/emg/detection_algorithm/InitialDetectorAlgorithm/InitialDetectorAlgorithm.ino) intact as a working prototype.
 
 The EMG sensor provides an analog voltage that we need to convert into a suitable binary triggering signal for the hand.  The simplest approach would be a threshold, but we have observed noise, offsets and varying signal levels in the analog EMG voltage.  Something a little more sophisticated is needed, but it should be very low computational cost.
 
@@ -18,7 +18,7 @@ The algorithm needs to be
 
 For initial prototyping, I have written a simple Arduino sketch.  This has a few benefits: it ensures we have a relatively computationally inexpensive algorithm, as the Arduino cannot handle much processing; it allows easy development and testing; and given that the sketch is more or less written in C, we should be able to easily transfer it to other microprocessors if necessary.
 
-The Arduino [EMG sketch](https://github.com/enable-medellin/robotic-arm/blob/master/emg/detection_algorithm/InitialDetectorAlgorithm/InitialDetectorAlgorithm.ino) is in the repository, alongside an [open-source filtering package](https://github.com/JonHub/Filters) that you'll need to add as a library to the Arduino IDE.
+The Arduino [EMG sketch](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/emg/detection_algorithm/InitialDetectorAlgorithm/InitialDetectorAlgorithm.ino) is in the repository, alongside an [open-source filtering package](https://github.com/JonHub/Filters) that you'll need to add as a library to the Arduino IDE.
 
 The goal of the algorithm is to output a stable binary signal that is high when the muscle is being flexed, and low otherwise.  The method for achieving this is described below.
 
@@ -34,7 +34,7 @@ Here I'll step through the code and explain the functionality as we go.
   from either EMG sensor
 
   For a detailed discussion of functionality and defining parameters, 
-  see https://github.com/enable-medellin/robotic-arm/wiki/Initial-EMG-Algorithm
+  see https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/Initial-EMG-Algorithm
 
   Bryn Davis
 
@@ -256,7 +256,7 @@ But if we haven't updated the background estimate in a long time, we go ahead an
 
 This block outputs the most useful signals over serial.  Visualization with the serial plotter is particularly informative.  Note that `high_now` is commented out above, as it's generally a bit redundant when plotted with both `emg_signal` and `state`.  However, if things are really misbehaving, it might be necessary to look at this signal too.
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/initial_alg_serial_plot.png" width="1000">
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/initial_alg_serial_plot.png" width="1000">
 
 The image above shows a screenshot from the Arduino serial plotter for the Protesis Avanzadas sensor.  Here the blue line is `emg_signal`, the red line is `state`, the green line is `background`, and the orange line is the sample rate in 100s of Hz (see below).  This plot illustrates a number of features of the algorithm, e.g.; a sustained `emg_signal` is required to raise the output `state` to high; `state` remains high for a significant period after the signal drops; and that a relatively brief drop in won't change the state.
 
