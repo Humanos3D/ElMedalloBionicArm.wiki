@@ -6,9 +6,6 @@ This document lays out the findings of a small team working part time for ~4 mon
 
 This document is not designed for people interested in pursuing the design we have created but for people wishing to pursue their own low-cost robotic arm designs. This document should give you a big head start in component selection and speed up your initial research and experimentation process. 
 
-### Potentially Interested Parties
-Please see [this issue](https://github.com/enable-medellin/robotic-arm/issues/34)
-
 ### Sensor Selection
 For a few months in early 2019 eNABLE did an investigation of low cost EMG sensors. This work was done by Brynmor Davis and the results of his research can be found [here](Sensor-Documents). The articles on the [OYMotion](The-OYMotion-EMG-Sensor) sensor (that eventually ended up in the EL Medallo) and the [EMG algorithm](initial-EMG-Algorithm) are recommended reading if you are interested in this aspect of the design. 
 
