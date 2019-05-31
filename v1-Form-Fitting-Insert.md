@@ -1,4 +1,4 @@
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/Upper%20Arm%20Assembly%20Rendering.jpg" width="700" align="middle">
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Upper%20Arm%20Assembly%20Rendering.jpg" width="700" align="middle">
 
 # Disclaimer
 The instructions presented below are for a form fitting insert, **not a prosthetic socket**. A prosthetic socket is designed to selectively apply pressure to the patient’s elbow joint to provide firm support. Our design instead integrates the bionic to the residual limb using a custom fit insert with straps wrapping around the lower humerus and tricep brachii region. Patient feedback on comfort and areas of sensitivity was utilized to fine tune the final product. While this approach has proven to be functional thus far, it is _not_ considered to be a prosthetic socket. 
