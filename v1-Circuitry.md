@@ -36,40 +36,62 @@ We highly recommend testing the servos, EMG sensors and Arduino before you begin
     1. Use a screwdriver (if you don't have a screwdriver you can use a knife tip) to turn the screw on the voltage converter.
     1. Check the output voltage until it is at 6.0V. Repeat from previous step until this condition is satisfied.
 1. Solder the header pins to the Arduino Beetle
-1. Preparing Battery
-1. Priming JST connectors
-1. Soldering Switches
-
-
+    Get a row of header pins (like the ones below) and push out every second pin. You want to end up with remaining pins in a row. Then solder 2 sets of header pins onto the holes on the arduino indicated below.
+    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-HeaderPins.png" align="middle" height=200>
+    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-BeetlePins.png" align="middle" height=200>
+1. Battery unit
+    The battery module consists of 
+    1. a male JST connector (to lead to the board) 
+    1. a 10A fuse and a container to mount it in (a micro size fuse is preferable for size)
+    Solder these pieces together as shown below. 
+    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-BatteryUnit.png" align="middle">
 
 ### Breadboard Layout
-Place the header pins into the board and attach the servos and emg sensors. The lock switch can be simulated with loose breadboard leads. 
+Place the header pins into the board and attach the servos and emg sensors. The switches can be simulated with breadboard leads. You can also connect the battery to the breadboard by sticking breadboard leads into the terminals of the male JST or, you can get a female JST connector and 'tin' (cover the ends with solder) the wires and use that to attach the battery to the breadboard. 
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-Breadboard.png" align="middle">
 
-# Recommended Circuit-board Layout
-This layout is based on the components and PCB available to us at the time. Your goal during circuit fabrication should be to have overall dimensions of 40mm by 40mm by 12mm (thickness). Based on your specific parts availability the optimal layout may differ.
+# Circuit Board
+
+### Recommended Layout
+This layout is based on the components and PCB available to us at the time. Your goal during circuit fabrication should be to have overall dimensions of 40mm by 40mm by 12mm (thickness). Based on your specific parts availability the optimal layout may differ. The recommended layout we used is shown below as well as our final prototype board. 
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-PCB.png" width=800 align="middle">
 
-The layout above is an accurate representation of how each component is positioned and wired in the circuit. However, we were able to replicate this design with a smaller PCB by place components under the arduino and voltage regulators. This allowed us to comply with the size requirements to smoothly position in the device's forearm.
-
 <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/circuit%20finalized.jpg" height=500 align="middle">
-
 
 ### Components to Prepare
 1. Changing Connectors on Servos
+    1. Cut the wires on the Servos so they are only ~6cm long and expose the ends, either with the wire stripper (if you have one) or the wire cutters
+    1. Tin the ends of the wire with solder
+    1. Solder the wires to the board end of a 3 pin JST connecter
+    <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/Documentation-Circuitry-CustomServo.jpg" height=500 align="middle">
 1. Stripping the wires for the EMG
+    We will be attaching the '3 pin female header - 3 pin male JST' leads that come with the EMG sensor directly to our custom board. 
+    1. Cut the leads leaving ~8cm of lead between the cut and the male JST connector. Expose the ends
+    1. Tin the ends with solder to prepare them for board mounting. 
+1. Soldering Switches
+    Prepare both switches by soldering a female JST connector to the 2 terminals of the switch 
+    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Switch.png" align="middle">
+
+### Recommended Circuit-board Layout
+This layout is based on the components and PCB available to us at the time. Your goal during circuit fabrication should be to have overall dimensions of 40mm by 40mm by 12mm (thickness). Based on your specific parts availability the optimal layout may differ. The recommended layout we used is shown below as well as our final prototype board. 
+
+<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-PCB.png" width=800 align="middle">
+
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/circuit%20finalized.jpg" height=500 align="middle">
 
 ### Instructions
+For each of these components, make sure that they are pre tinned with solder (except the arduino beetle) and then attach them to the board as shown in the graphic above. Below is our recommended order for soldering, this helps to prevent excessively heating any of sensitive electronics like the 6V regulator and Arduino. 
 1. Solder in emg wires
 1. Solder in servo JST connectors
-1. Solder in battery assembly JST
-1. Solder in jump wires
+1. Solder in the JST connectors for the battery and power switch
+1. Solder the battery and power switch JST free ends to each other
+1. Solder in jumper wires (the various leads connecting points of the board together)
 1. Solder in resistor
-1. Solder in power management (5V and 6V line)
+1. Solder in power management chips (5V and 6V line)
 1. Solder in button
-1. Solder in arduino - must be the last component soldered to the PCB in order to reduce heat flow through integrated circuit
+1. Solder in arduino. This should be the last component soldered to the PCB in order to reduce heat flow through integrated circuit
 1. Adhere power chips with foam
 1. Test and calibrate
 
