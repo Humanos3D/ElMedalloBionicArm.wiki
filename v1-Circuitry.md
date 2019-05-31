@@ -15,15 +15,15 @@ If you do not feel confident there are a lot of guides online for good soldering
 
 # Overall Schematic
 The complete electronic circuit for the robotic arm is seen below.
-The components referred to may be seen [here](https://github.com/enable-medellin/robotic-arm/wiki/v1-Parts-List).
+The components referred to may be seen [here](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-Parts-List).
 The 6V voltage converter is the [MP1584](https://didacticaselectronicas.com/index.php/fuentes-adaptadores/fuentes-variables/mini-fuente-voltaje-variable-alimentaci%C3%B3n-poder-suicheada-swicheada-regualdor-step-down-mp1584-detail).
 The 5V voltage converter is the [7805](https://www.adafruit.com/product/2164).
 
 Please note: The micro controller specified in the diagram is the Arduino Uno, but any Arduino-style micro controller may be used.
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-CircuitDiagram.png" align="middle">
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-CircuitDiagram.png" align="middle">
 
-The source for this circuit diagram can be found at [this file](https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-CircuitDiagram.cddx) and may be edited on [this website](https://www.circuit-diagram.org/editor/) if needed.
+The source for this circuit diagram can be found at [this file](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-CircuitDiagram.cddx) and may be edited on [this website](https://www.circuit-diagram.org/editor/) if needed.
 
 # Breadboarding
 We highly recommend testing the servos, EMG sensors and Arduino before you begin soldering them to a circuit board. You can load the code using [these instructions](v1-Loading-Code). 
@@ -39,8 +39,8 @@ We highly recommend testing the servos, EMG sensors and Arduino before you begin
 
     Get a row of header pins (like the ones below) and push out every second pin. You want to end up with remaining pins in a row. Then solder 2 sets of header pins onto the holes on the arduino indicated below.
 
-    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-HeaderPins.jpg" align="middle" height=200>
-    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-BeetlePins.jpg" align="middle" height=200>
+    <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Circuitry-HeaderPins.jpg" align="middle" height=200>
+    <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Circuitry-BeetlePins.jpg" align="middle" height=200>
 1. Battery unit
 
     The battery module consists of: 
@@ -49,19 +49,19 @@ We highly recommend testing the servos, EMG sensors and Arduino before you begin
     
     Solder these pieces together as shown below. 
 
-    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-BatteryUnit.png" align="middle" height=300>
+    <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Circuitry-BatteryUnit.png" align="middle" height=300>
 
 ### Breadboard Layout
 Place the header pins into the board and attach the servos and emg sensors. The switches can be simulated with breadboard leads. You can also connect the battery to the breadboard by sticking breadboard leads into the terminals of the male JST or, you can get a female JST connector and 'tin' (cover the ends with solder) the wires and use that to attach the battery to the breadboard. 
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-Breadboard.png" align="middle">
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Circuitry-Breadboard.png" align="middle">
 
 # Circuit Board
 
 ### Recommended Layout
 This layout is based on the components and PCB available to us at the time. Your goal during circuit fabrication should be to have overall dimensions of 40mm by 40mm by 12mm (thickness). Based on your specific parts availability the optimal layout may differ. The recommended layout we used is shown below as well as our final prototype board. 
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-PCB.png" width=800 align="middle">
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Circuitry-PCB.png" width=800 align="middle">
 
 <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/circuit%20finalized.jpg" height=500 align="middle">
 
@@ -71,7 +71,7 @@ This layout is based on the components and PCB available to us at the time. Your
     1. Tin the ends of the wire with solder
     1. Solder the wires to the board end of a 3 pin JST connecter
 
-    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-CustomServo.jpg" height=300 align="middle">
+    <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Circuitry-CustomServo.jpg" height=300 align="middle">
 1. Stripping the wires for the EMG
 
     We will be attaching the '3 pin female header - 3 pin male JST' leads that come with the EMG sensor directly to our custom board. 
@@ -81,12 +81,12 @@ This layout is based on the components and PCB available to us at the time. Your
 
     Prepare both switches by soldering a female JST connector to the 2 terminals of the switch 
 
-    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-Switch.jpg" align="middle" height=300>
+    <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Circuitry-Switch.jpg" align="middle" height=300>
 
 ### Recommended Circuit-board Layout
 This layout is based on the components and PCB available to us at the time. Your goal during circuit fabrication should be to have overall dimensions of 40mm by 40mm by 12mm (thickness). Based on your specific parts availability the optimal layout may differ. The recommended layout we used is shown below as well as our final prototype board. 
 
-<img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-PCB.png" width=800 align="middle">
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Circuitry-PCB.png" width=800 align="middle">
 
 <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/circuit%20finalized.jpg" height=500 align="middle">
 
