@@ -67,7 +67,7 @@ This layout is based on the components and PCB available to us at the time. Your
     1. Tin the ends of the wire with solder
     1. Solder the wires to the board end of a 3 pin JST connecter
 
-    <img src="https://github.com/enable-medellin/general/blob/master/wiki_images/Documentation-Circuitry-CustomServo.jpg" height=300 align="middle">
+    <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-Circuitry-CustomServo.jpg" height=300 align="middle">
 1. Stripping the wires for the EMG
     We will be attaching the '3 pin female header - 3 pin male JST' leads that come with the EMG sensor directly to our custom board. 
     1. Cut the leads leaving ~8cm of lead between the cut and the male JST connector. Expose the ends
