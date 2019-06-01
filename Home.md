@@ -4,7 +4,7 @@
 
 _El Medallo_ is the world's cheapest-to-fabricate open source bionic prosthetic. Created at eNABLE Medellin, the device developed is a variant of the [Kwawu Arm (by Jacquin Buchanan)](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product). 
 
-<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-MechAssemb-19.jpg" width="700" align="middle"> 
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/cool%20render%20image%201.jpg" width="700" align="middle"> 
 
 
 
