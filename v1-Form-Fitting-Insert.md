@@ -9,7 +9,7 @@ If you have any suggested guides/resources appropriate for this application or h
 
 
 # Introduction
-<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/real%20xploded%20view.jpg" height="300"> 
+<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/exploded%20view%204.jpg" width="700" align="middle"> 
 
 
 The design we've devised here is a bionic to residual limb interface that integrates directly into the upper forearm and satisfies our goal of full modularity of all internal components. The workflow illustrated below walks through the process of preparing patient scans, creating "castings" of the arm model, and integrating socket designs for the Kwawu Arm 2.0. As stated earlier, for those interested in utilizing other arm designs or classical sockets, this workflow is easily translatable (notes for these modifications are also included below).
