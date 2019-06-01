@@ -100,8 +100,13 @@ With a clean model of the patient's residual limb, we can proceed to creating th
 <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/thicken%20spline.png" height="200">
 <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/thickened%20spline.png" height="200">
 
+6. Now to convert the **T-Spline** model of the socket into a **Fusion Body**, use the **Convert** function under the **Modify** tab and specify **T-spline to BRep** as the type of conversion. Now, the model is ready to be integrated into the upper arm components of the bionic.
+
 NOTE: For those interested in designing a proper prosthetic socket interface, you can complete steps 1-4 and then use the **Modify** functions to create modifications on where pressure or decompression ought to be applied. Once satisfied, you can scale and thicken the model so that the printed socket will comfortably fit the patient. For our purposes printing in TPU, scaling the model by 5% was perfect. The scale factor is subject to change based on the material, type of extruder, and print bed your printer possesses.
 
 
 # Upper Forearm Socket Integration - Autodesk Fusion360
-This section will be an outline on how to modify files generated form OpenSCAD to 
+This section will be an outline on how to modify files generated form OpenSCAD to integrate the patient's socket directly into the bionic. In order to do this, you need files for the sized Arm2 and its interior profile. Instructions to generate these files can be found in an earlier chapter of this wiki.
+
+1. Open the Arm2, Arm2 Interior, and Socket Body in a new Fusion project. Position the socket inside the Arm2 Interior for optimum support and security for the patient. Then use the **Combine-Join** function under the **Modify** tab in order to fuse together the internal profile and the socket body.
+2. Now, you need to make modifications to the fused socket body and the Arm2 File to make create openings for the EMG sensor and a mechanism to fasten the two parts together. The EMG positioning in the patient's forearm will depend on each case and therefore, the Arm2 design must be custom-altered for each unique patient.
