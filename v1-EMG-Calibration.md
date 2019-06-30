@@ -3,10 +3,10 @@ This chapter covers the sensor-patient EMG calibration. The calibration aims to 
 
 ## Overview of Code
 This flow diagaram describes the detection algorithm flow for one sensor (written by Bryn Davies), however, the EMG code to be uploaded (edited by Mark Wallbran and Ben Complin) for the EMG detection contains the same Flow for two sensors.
-![flow diagram detection algorithm](https://github.com/enable-medellin/general/blob/master/wiki_images/flow%20diagram%20of%20algo.jpg)
+![flow diagram detection algorithm](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/flow%20diagram%20of%20algo.jpg)
 
 Below is a flow diagram of the Octave sensor-patient calibration code (written by Ben Complin) showing the process for one sensor, however, the full callibration code is for two sensors following the same flow.
-![Flow diagram of calibration code](https://github.com/enable-medellin/general/blob/master/wiki_images/flow%20diagram%20for%20calibration%20cod.jpg)
+![Flow diagram of calibration code](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/flow%20diagram%20for%20calibration%20cod.jpg)
 # Preparation 
 _To be Carried Out Before Patient Arrival_
 ## Required Software
@@ -49,7 +49,7 @@ _**If computer is not detecting Arduino in the port, try all posible USB cable a
 2. Attach Sensor 2 to GND, 5V and ther serial connection to A2. With the masking tape and a pen, label it '2'. 
 
 An example photograph is shown below:
-![EMG Debugging Setup](https://github.com/enable-medellin/general/blob/master/wiki_images/Sensor%20Debugging%20Setup.jpg)
+![EMG Debugging Setup](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Sensor%20Debugging%20Setup.jpg)
 
 
 # Initial Sensor Functionality and Positioning
@@ -60,10 +60,10 @@ _To be Carried Out Once on Yourself Before Patient Arrival and on the Patient Up
 4.  Ask the patient to contract their forearm comofotably, but strongly, with as Little limb movement as possible. Observe the position with the greatest muscle contraction through feel and sight. Repeat if necessary.
 5. If this position is covered in hair, shave it.
 6. Position Sensor 2 here, with the audio cable flowing down the arm, and tighten with the adjustable elasticated strap provided.
-![attaching sesnsors](https://github.com/enable-medellin/general/blob/master/wiki_images/applying%20sensors%20.jpg)
+![attaching sesnsors](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/applying%20sensors%20.jpg)
 7. In the Arduino IDE, under tools, open up the 'Serial Plotter' and wait for 30 seconds for the signal to settle. It should look something like this (don`t worry about the larger, top blue signal looking similar):
 
-![Clean, flat EMG signal viewed in the serial plotter](https://github.com/enable-medellin/general/blob/master/wiki_images/clean%20emg%20signal.jpg) 
+![Clean, flat EMG signal viewed in the serial plotter](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/clean%20emg%20signal.jpg) 
 
 If it does, then there is no unwanted noise and you can skip steps 7 and 8.
 8. If the Serial Plotter does not look like this and instead looks similar to the screenshot below, there is a noisy signal coming from somewhere.
