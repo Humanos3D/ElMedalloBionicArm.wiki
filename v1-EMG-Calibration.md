@@ -68,7 +68,7 @@ _To be Carried Out Once on Yourself Before Patient Arrival and on the Patient Up
 If it does, then there is no unwanted noise and you can skip steps 7 and 8.
 8. If the Serial Plotter does not look like this and instead looks similar to the screenshot below, there is a noisy signal coming from somewhere.
 
-![Noisy EMG signal when it is supposed to be flat](https://github.com/enable-medellin/general/blob/master/wiki_images/messy%20EMG%20signal.jpg)
+![Noisy EMG signal when it is supposed to be flat](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/messy%20EMG%20signal.jpg)
 
 9. First check the EMG-skin surface connection. If there is full contact, then this is not the problem. The noise is highly likely to be from a connection issue. So ensure all audi-jack cables and wires are connected properly***.
 
@@ -76,7 +76,7 @@ _***If holding the cables or wires in place significantly reduces the noise dsip
 
 10. While observing the serial plotter, ask the patient to contract their bicep comofortably, but strongly, with as Little limb movement as posible, wait for two seconds and then do the same with the forearm. You should see a signal that looks like this****:
 
-![EMG signal after contraction at sensor 1 and then sensor 2, as viewed in the serial plotter](https://github.com/enable-medellin/general/blob/master/wiki_images/signal%20from%20sensor%201%20and%202.jpg)
+![EMG signal after contraction at sensor 1 and then sensor 2, as viewed in the serial plotter](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/signal%20from%20sensor%201%20and%202.jpg)
 
 _****However, this is a signal from a healthy volunteer with a fully functional arm, so the patient's may be weaker._
 
@@ -88,11 +88,11 @@ The signals picked up from Sensor 1 and Sensor 2 are shown as the blue and pink 
 1. Open PuTTY.
 2. In the sesión configuration window, select serial, define the COM port correctly (if you are unsure check under tools in the Arduino IDE) and set the speed to 38400.
 
-![PuTTY configuration initial screen where the COM port, serial and rate can be selected. Also where the settings are named and saved in step 4](https://github.com/enable-medellin/general/blob/master/wiki_images/PuTTY%20photo%201cropped.jpg)
+![PuTTY configuration initial screen where the COM port, serial and rate can be selected. Also where the settings are named and saved in step 4](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/PuTTY%20photo%201cropped.jpg)
 
 3. On the left hand side of the screen, open the logging options. Select All Session output and then click browse and select an appropriate location for your file to be saved and name it 'DataSet1'.
 
-![PuTTY screen two where the logging settings are set and the data name and folder is selected](https://github.com/enable-medellin/general/blob/master/wiki_images/PuTTY%20photo%202cropped.jpg)
+![PuTTY screen two where the logging settings are set and the data name and folder is selected](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/PuTTY%20photo%202cropped.jpg)
 
 4. Using the left hand menu, navigate back to the original session window, under saved sessions, name the session 'sensor calibration' and press save.
 
@@ -112,7 +112,7 @@ The signals picked up from Sensor 1 and Sensor 2 are shown as the blue and pink 
 10. Save the new file as a CSV (comma separated values) file in the same folder as before.
 11. Open the [Calibration Code](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/Development%20files/EMG%20Callibration%2C%20Octave) in Octave(GUI). For those new to Octave, the window layout is shown below:
 
-![Octave window with useful labelled sections](https://github.com/enable-medellin/general/blob/master/wiki_images/octave%20window.jpg)
+![Octave window with useful labelled sections](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/octave%20window.jpg)
  
 12. In the Octave file explorer, open the folder with the data saved as the CSV.
 13. In line 1 of the code, edit 'myfilename.csv' to 'DataSet1.csv'.
@@ -123,7 +123,7 @@ The signals picked up from Sensor 1 and Sensor 2 are shown as the blue and pink 
 15. Press run. A box will appear, and simply click 'add to path'.
 16. A graph will appear with the trasnsient signal from Sensor 1 plotted in blue and the transient signal from Sensor 2 plotted in red. There is an example shown below. Here is a good opportunity to ensure the signal is still relatively noise free, with six peaks in each color (twelve in total) rising above the noise clearly. 
 
-![Octave Plot](https://github.com/enable-medellin/general/blob/master/wiki_images/plot.jpg)
+![Octave Plot](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/plot.jpg)
 
 17. Minimise the graphs and look at the command window. Here the error messages relating to the signal are displayed if there are any. If there are errors check their meaning below and which sensor they refer to:
 * **ERROR 1**: More than the desired 6 contraction peaks have been detetced, The contraction signal is not strong enough to differentiate from general movements or other noise. These false positives will cause the hand to open/close at an undesired time. Try again with this position, stressing the importance of strong, consistent contractions. If the same error appears try a different position. However, if this is the only posible sensor location, and when observing the graph there are only 7/8 peaks then continue at your own risk and warn the patient of the error and what it physically means for the Medallo.
