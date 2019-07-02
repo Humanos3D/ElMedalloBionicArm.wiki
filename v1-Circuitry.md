@@ -1,6 +1,6 @@
 # Introduction
 
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/electronics%20outside%20forearm.JPG" width=700 align="middle">
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/electronics%20outside%20forearm.JPG" width=700 align="middle">
 
 
 This document will cover the preparation of all of the electronic components of the arm.
@@ -63,7 +63,7 @@ This layout is based on the components and PCB available to us at the time. Your
 
 <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Circuitry-PCB.png" width=800 align="middle">
 
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/circuit%20finalized.jpg" height=500 align="middle">
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/circuit%20finalized.jpg" height=500 align="middle">
 
 ### Components to Prepare
 1. Changing Connectors on Servos
@@ -88,7 +88,7 @@ This layout is based on the components and PCB available to us at the time. Your
 
 <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Circuitry-PCB.png" width=800 align="middle">
 
-<img src="https://github.com/enable-medellin/general/blob/master/wiki_images/circuit%20finalized.jpg" height=500 align="middle">
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/circuit%20finalized.jpg" height=500 align="middle">
 
 ### Instructions
 For each of these components, make sure that they are pre tinned with solder (except the arduino beetle) and then attach them to the board as shown in the graphic above. Below is our recommended order for soldering, this helps to prevent excessively heating any of sensitive electronics like the 6V regulator and Arduino. 
