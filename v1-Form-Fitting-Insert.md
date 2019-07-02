@@ -5,7 +5,7 @@ The instructions presented below are for a form fitting insert, **not a prosthet
 
 If you wish to create a proper socket that correctly interfaces with residual limb anatomies unfortunately there are no guides we feel we can recommend that are comprehensive enough. However, if you decide to undertake this task the workflow outlined below can easily be applied to produce a functional bionic-limb interface. We strongly recommend you consult professionals with specialist knowledge in prosthetic design.
 
-If you have any suggested guides/resources appropriate for this application or have experience in prosthesics and want to help, please contact us at enablemedellin@gmail.com
+If you have any suggested guides/resources appropriate for this application or have experience in prosthetics and want to help, please contact us at enablemedellin@gmail.com
 
 
 # Introduction
