@@ -51,7 +51,7 @@ Before starting please read each of the articles below to understand the full pr
 - Esteban Rojas: 3D Printing Wizard
 - Adam Armfield: Director of eNABLE Medellin
 - Vincent Nguyen: Socket Design
-- Elena ~: CAD Work and Assembly
+- Elena Guss Tarazona: CAD Work and Assembly
 - Natasha Pentin: Administration
 
 
