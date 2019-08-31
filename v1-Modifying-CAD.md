@@ -124,5 +124,8 @@ First it checks if you have the arm printing as 1 or 2 parts, then begins to sub
 
 ## 'Test' part
 
+This part exists to align the motor and battery components internally within the forearm piece. 
+More Information coming in the near future. 
+
 
 If you have any questions please email me at ovogelreed@gmail.com
