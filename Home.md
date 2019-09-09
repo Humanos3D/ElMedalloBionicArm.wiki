@@ -37,7 +37,7 @@ Before starting please read each of the articles below to understand the full pr
     1. [Development Findings for Wider Enable Community](v1-Developmental-Findings) 
     1. [Replacing Components](v1-Replacing-Components)
     1. [Modifying the Cad Design](v1-Modifying-CAD)
-    1. For eNABLE Volunteers, check our private GitHub repositories, suggestions for continued development are listed there. 
+    1. For eNABLE Groups interested in the continued development of the El Medallo, please contact us for access to our private repositories. 
 
 
 
