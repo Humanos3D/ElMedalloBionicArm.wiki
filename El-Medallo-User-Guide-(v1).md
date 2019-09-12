@@ -23,11 +23,7 @@ Once the batteries are inside simply push on the lid. To turn on your bionic arm
 
 There will be 1-2 EMG sensors attached to your residual limb that will activate the arm. If you have 2 different sensors then you will be able to use the 2 different grips, a pinch grip and a power grip. Simply flex the muscle where the EMG sensor is placed and you will activate the arm!
 
-PICTURES
-
 You can rotate the wrist 90 degree in either direction by firmly grabbing the hand and rotating it around the wrist.  
-
-PICTURE
 
 There is a switch on the top of the arm, this is the freeze switch. When this is activated the arm will hold its current position, this is useful if you are holding something for a long time and you do not want to arm to accidentally trigger. 
 
@@ -62,6 +58,6 @@ If you are not going to use the batteries for a long time fully charge them befo
 If your bionic arm become uncomfortable as your residual arm grows and changes contact the organisation you received your arm from. It is likely that you will need to re-measured and re-fit with an arm. Don't worry, this will be a relatively easy process compared to assembling a whole arm!
 
 ## Feedback
-If your El Medallo breaks during normal use, emits strange noises or behaves abnormally. Contact the e-NABLE medellin chapter at [enablemedellin@gmail.com](mailto:enablemedellin@gmail.com). 
+If your El Medallo breaks during normal use, emits strange noises or behaves abnormally. Contact the e-NABLE medellin chapter at [enablemedellin@gmail.com](mailto:enablemedellin@gmail.com) or the chapter that delivered you your prosthetic. 
 
 
