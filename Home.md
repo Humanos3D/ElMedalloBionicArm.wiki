@@ -66,7 +66,7 @@ Before starting please read each of the articles below to understand the full pr
 made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses
 you or your use.
 > - No additional restrictions — You may not apply legal terms or technological measures that legally restrict
-others from doing anything the license permits.Welcome to the Bionic Arm wiki!  Below is a link to the complete documentation for El Medallo MK 1, the world's cheapest-to-fabricate open source bionic prosthetic.
+others from doing anything the license permits.
 
 
 See the links below for more information on development:
