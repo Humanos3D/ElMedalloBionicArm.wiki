@@ -51,6 +51,7 @@ Choose which arm you will be making left or right.
 
 ### Arm Length, Forearm Circumference, and BicepCircumference:
 All are from the direct measurements take in the previous section. While these can be any numbers allow by the sliders, you will want all four sliders to be roughly aligned vertically. If the sliders do not roughly line up vertically together then the arm will likely have an unnatural look to it. Meaning you will have a child’s hand on an adult’s arm or vice versa.
+The arm length should be no less than 225 for all the components to fit comfortably. 
 
 ### Padding Thickness
 Choose the thickness of the padding that will be used to line the cuff and forearm. This thickness will contribute to the overall circumference of the forearm and the cuff.
