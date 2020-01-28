@@ -6,7 +6,7 @@ This document will walk you though using OpenSCAD to size and make printable STL
 
 # Downloading Files
 
-All the necessary files can be grabbed from [our google drive](https://drive.google.com/open?id=1ghoaJCVFFuuzt6SiooPEqW8GdD1JRBO4), the folder you want is called "OpenSCAD Files". The "development files" sub-folder can be ignored, this is for continued development of the El Medallo prosthetic within the eNABLE community and is not needed for a regular assembly. 
+All the necessary files can be grabbed from [our google drive](https://drive.google.com/open?id=1ghoaJCVFFuuzt6SiooPEqW8GdD1JRBO4), the file you want is called "OpenSCAD Files.zip". The other folders can be ignored, this is for continued development of the El Medallo prosthetic within the eNABLE community and is not needed for a regular assembly. 
 
 # Downloading and Installing OpenSCAD
 1. Download and install OpenSCAD. You need the latest development snapshot to be able to use the customizer feature. Unlike the old stable version which has a yellow program icon, the development snapshot has a blue icon. You can find it here: [http://www.openscad.org/downloads.html#snapshots](http://www.openscad.org/downloads.html#snapshots)
