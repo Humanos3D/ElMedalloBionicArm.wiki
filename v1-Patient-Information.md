@@ -20,11 +20,11 @@ There are several measurements you will need from the recipient. The circumferen
 
 **Forearm Circumference**: Measured around the forearm at its thickest point. Measured on the residual arm being fitted with the prosthesis.
 
-**Forearm Length**: Measured from the elbow crease the the wrist crease. Measured on the intact arm. If needed you can increase or reduce the length of the arm by 5-10% and it will not be noticeable. Aim to have the arm close to 230mm as this allows space for all the electronics while reducing the moment (Force x Distance) applied to the recipients residual. 
+**Forearm Length**: Measured from the elbow crease to the wrist crease. Measured on the intact arm. If needed you can increase or reduce the length of the arm by 5-10% and it will not be noticeable. Aim to have the arm close to 230mm as this allows space for all the electronics while reducing the moment (Force x Distance) applied to the recipients residual. 
  
 # 3D Scanning the Residual Limb
 
-> This 3D scan may be appropriate to create a prosthetic socket but this will not be covered in this guide. We are creating a form fitting insert that performs a similar function to the velcro straps covered by many enable mechanical arms. Please read the full disclaimer [here](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-Form-Fitting-Insert#disclaimer).
+> This 3D scan may be appropriate to create a prosthetic socket but this will not be covered in this guide. We are creating a form fitting insert that performs a similar function to the velcro straps covered by many e-ENABLE mechanical arms. Please read the full disclaimer [here](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-Form-Fitting-Insert#disclaimer).
 
 For this process we used the [Structure Scanner](https://structure.io/), but any 3D sufficiently high quality scanner can be used. For a different  though the process might change. There are even ways to make an xbox kinect work as a 3D scanner (though this may be fiddly and produce poor results). 
 
@@ -37,7 +37,7 @@ Hardware:
 
 ### Required Software:
 * Skanect Scanner app 
-* Skanect Calibrator app (For the initial calibration of the Structure Scanner to the camera on your device. You can follow the instructions in the app. 
+* Skanect Calibrator app (For the initial calibration of the Structure Scanner to the camera on your device. You can follow the instructions in the app). 
 * Skanect Computer Software Package
 
 All Skanect scanning software and hardware can be purchased and downloaded (at a cost) [here](https://skanect.occipital.com/).
@@ -56,9 +56,9 @@ All Skanect scanning software and hardware can be purchased and downloaded (at a
 1. Seat the patient on the chair. 
 1. Position the patient's residual limb where:
     1. The patient can hold it comfortably for an extended period of time without tiring or moving. 
-    1. The target surfaces of the residual limb for the socket can be rotated around easily, without the technician constorting into difficult positions (e.g. crawling beneath the residual limb).
+    1. The target surfaces of the residual limb for the socket can be rotated around easily, without the technician contorting into difficult positions (e.g. crawling beneath the residual limb).
 From our scanning experience, the optimal position for this is held directly upwards as the weight of the arm is supported through the shoulder. If needed, the limb can be supported by the second thechnician's hands in a clasping grip around the part of the limb closest to the shoulder.
-1. Open skanect scan app on the iPad (circled in the photo above).
+1. Open Skanect Scan app on the iPad (circled in the photo above).
 1. Open skanect software on computer. 
 1. Ensure the settings in the 'prepare' window are as shown below and select an appropriate file path to save the scan:
 ![comp1](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/1comp.jpg)
@@ -74,7 +74,7 @@ From our scanning experience, the optimal position for this is held directly upw
     1. Moving in a full circle around the patient one step at a time, in robotic-like movements, so that it is easy to move back to the previous position if the software instructs you to.
     1. Pausing for three seconds (count to three), this corresponds to the three second delay set earlier, after each movement. 
     1. Ensuring as much of the residual limb is imaged in Green at all times.
-    1. If the software begins to lag, does not load the next position or the FPS fall dramatically (shown by a 'slow' apeearing next to the current FPS rate at the bottom middle of the computer screen - see photograph), waiting patiently in the same position as it will sort itself out.
+    1. If the software begins to lag, does not load the next position or the FPS fall dramatically (shown by a 'slow' appearing next to the current FPS rate at the bottom middle of the computer screen - see photograph), waiting patiently in the same position as it will sort itself out.
     1. Maintaining equal distance from the limb at all times where possible.
     1. Avoiding background movement.
     1. Avoiding any movement from the patient's residual limb (MOST IMPORTANT).
