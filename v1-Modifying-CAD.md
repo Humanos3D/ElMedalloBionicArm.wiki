@@ -3,7 +3,7 @@
 This documentation covers in mild detail how the CAD design for the arm works and why the Kwawu arm and OpenSCAD were specifically selected as the foundations for the CAD modifications. 
 
 # Why the Kwawu Arm
-The current prosthetic eNABLE Medellin is pursuing for mechatronic modification is the [Kwawu (socket version)](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product) which we are modifying to contain 2-3 MG996R servos, 2-4 18650 batteries and some electronics. Below is a list of rough comparisons with the ArmPo and Unlimbited arm to communicate some of the reasons we chose the Kwawu arm over pre-existing designs. 
+The current prosthetic Humanos3D is pursuing for mechatronic modification is the [Kwawu (socket version)](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product) which we are modifying to contain 2-3 MG996R servos, 2-4 18650 batteries and some electronics. Below is a list of rough comparisons with the ArmPo and Unlimbited arm to communicate some of the reasons we chose the Kwawu arm over pre-existing designs. 
 
 ### Pros: 
 * Offers and pinch AND power grip 
