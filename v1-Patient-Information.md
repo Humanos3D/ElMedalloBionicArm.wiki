@@ -24,7 +24,7 @@ There are several measurements you will need from the recipient. The circumferen
  
 # 3D Scanning the Residual Limb
 
-> This 3D scan may be appropriate to create a prosthetic socket but this will not be covered in this guide. We are creating a form fitting insert that performs a similar function to the velcro straps covered by many e-ENABLE mechanical arms. Please read the full disclaimer [here](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-Form-Fitting-Insert#disclaimer).
+> This 3D scan may be appropriate to create a prosthetic socket but this will not be covered in this guide. We are creating a form fitting insert that performs a similar function to the velcro straps covered by many Humanos3D mechanical arms. Please read the full disclaimer [here](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-Form-Fitting-Insert#disclaimer).
 
 For this process we used the [Structure Scanner](https://structure.io/), but any 3D sufficiently high quality scanner can be used. For a different  though the process might change. There are even ways to make an xbox kinect work as a 3D scanner (though this may be fiddly and produce poor results). 
 
