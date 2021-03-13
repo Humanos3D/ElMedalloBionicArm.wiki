@@ -47,7 +47,7 @@ Before starting please read each of the articles below to understand the full pr
 - Oliver Vogel-Reed: Kwawu Arm Modifications, System Integration
 - Brynmor Davis: Sensor Research and Development of EMG Patient Protocol
 - Ben Complin: EMG Calibration Protocol and Algorithm Debugging
-- Esteban Rojas: 3D Printing Wizard
+- Esteban Rojas: CAD Design, 3D Printing Wizard
 - Adam Armfield: Director of eNABLE Medellin
 - Vincent Nguyen: Socket Design
 - Elena Guss Tarazona: CAD Work and Assembly
